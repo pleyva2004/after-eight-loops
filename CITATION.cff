@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying study if you use these results."
+title: "After eight loops: can a recurrent language model’s own dynamics tell us whether more computation will help?"
+authors:
+  - family-names: "Leyva"
+    given-names: "Pablo"
+    affiliation: "New Jersey Institute of Technology"
+repository-code: "https://github.com/pleyva2004/after-eight-loops"
+preferred-citation:
+  type: report
+  authors:
+    - family-names: "Leyva"
+      given-names: "Pablo"
+  title: "After eight loops: can a recurrent language model’s own dynamics tell us whether more computation will help?"
+  institution:
+    name: "New Jersey Institute of Technology"
+  year: 2026
+  month: 12
+  url: "https://github.com/pleyva2004/after-eight-loops/blob/main/paper/paper.pdf"

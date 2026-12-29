@@ -1,0 +1,15 @@
+{
+  "saved_sha256": "93c7c8a8443518f7530004167b6c6e675967ddb6cdf1de9b4242b29fa16a68da",
+  "subspace": "pca64",
+  "dimension": 64,
+  "training_prompts": 200,
+  "seed": 11,
+  "training_loss_depth32": 0.8413571853935718,
+  "gradient_norm": 141.7879638671875,
+  "adapter_norm": 22.684844970703125,
+  "share_of_gradient_norm_in_subspace": 0.1727334066491782,
+  "share_in_random_subspace": 0.11342476057379638,
+  "adapter_sha256": "e3ad1e3e9245360b1431593e57677a45dcc3975c5b96163cd67c8babcd198f6d",
+  "saved": "~/.cache/recurrent-dynamics/P6/edit_gradient.npz",
+  "seconds": 383.8668620586395
+}

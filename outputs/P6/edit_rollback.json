@@ -1,0 +1,9 @@
+{
+  "rows_compared": 1080,
+  "expected_rows": 1080,
+  "largest_margin_difference": 0.0,
+  "largest_nll_difference": 0.0,
+  "adapter_sha256_fresh_process": "e3ad1e3e9245360b1431593e57677a45dcc3975c5b96163cd67c8babcd198f6d",
+  "adapter_sha256_recorded_before_edit": "e3ad1e3e9245360b1431593e57677a45dcc3975c5b96163cd67c8babcd198f6d",
+  "identical": true
+}

@@ -1,0 +1,182 @@
+{
+  "held-out split": "test",
+  "counts": {
+    "training traces": 600,
+    "training states": 38400,
+    "held-out traces": 360,
+    "state width": 5280,
+    "loops": 64,
+    "prompts compared at loop 32": 120,
+    "training changes per seed": {
+      "11": 4800,
+      "23": 4800,
+      "47": 4800
+    },
+    "held-out changes": 8640,
+    "zero-length changes dropped": {
+      "training": {
+        "11": 0,
+        "23": 0,
+        "47": 0
+      },
+      "held-out": 0
+    },
+    "undefined distance ratios (original distance zero)": 0
+  },
+  "settings": {
+    "random seed": 227,
+    "principal components": 50,
+    "pca solver": "randomized",
+    "change loops": [
+      9,
+      32
+    ],
+    "subspace dimension": 10,
+    "random subspaces": 20,
+    "reference seed": 11,
+    "forecast state depth": 8,
+    "pca features": 10,
+    "penalty grid": [
+      0.001,
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0,
+      100000.0,
+      1000000.0
+    ],
+    "trajectory figure seed": 11,
+    "trajectory figure pairs per family": 2
+  },
+  "checks": {
+    "largest deviation of components from orthonormal": 8.758674736597527e-07,
+    "largest excess of projected over original distance": 0.0
+  },
+  "variance explained by number of components": {
+    "training": {
+      "1": 0.09602405353925612,
+      "2": 0.16994116736425616,
+      "3": 0.23604721715807633,
+      "5": 0.3359425850989056,
+      "10": 0.5208965486321113,
+      "20": 0.7182464442790155,
+      "50": 0.8593737390704064
+    },
+    "held-out": {
+      "1": 0.050140565763839136,
+      "2": 0.058147157848709954,
+      "3": 0.07710757423191665,
+      "5": 0.12708205291027824,
+      "10": 0.18729861895801878,
+      "20": 0.24560911689369774,
+      "50": 0.3501120368378386
+    }
+  },
+  "median projected over original distance to final state, by components then loop": {
+    "2": {
+      "1": 0.2951946933272258,
+      "2": 0.28630833521245,
+      "4": 0.2330727679200148,
+      "8": 0.08654574542083159,
+      "16": 0.07948087832587214,
+      "32": 0.06982053957884529,
+      "48": 0.03655896444018912
+    },
+    "10": {
+      "1": 0.5863551796957943,
+      "2": 0.5656041006028891,
+      "4": 0.3832522217396446,
+      "8": 0.21041544440747126,
+      "16": 0.19961991670788543,
+      "32": 0.1599350578679568,
+      "48": 0.09031780679738312
+    },
+    "50": {
+      "1": 0.729642135353836,
+      "2": 0.6897394685181306,
+      "4": 0.542817971116599,
+      "8": 0.36071251369860546,
+      "16": 0.3336159109293942,
+      "32": 0.2808179860613835,
+      "48": 0.1784758483896468
+    }
+  },
+  "median original distance to final state by loop": {
+    "1": 93.9937234295553,
+    "2": 82.93137120375764,
+    "4": 56.986113885891335,
+    "8": 24.034091863804065,
+    "16": 4.669118845116051,
+    "32": 0.23133514151916384,
+    "48": 0.02584595258839334
+  },
+  "spearman of original and projected distance to final state": {
+    "2": 0.9790939109609539,
+    "10": 0.9911114253084214
+  },
+  "spearman of original and projected distances between prompts at loop 32": {
+    "2": 0.3649478999094778,
+    "10": 0.4698173203221413,
+    "50": 0.65469560602438
+  },
+  "state changes": {
+    "overlap between seeds": {
+      "11 and 23": 0.9251911928555165,
+      "11 and 47": 0.9269797597949576,
+      "23 and 47": 0.8791020053520662
+    },
+    "overlap of seed 11 subspace with random subspaces": {
+      "mean": 0.0019511111435108902,
+      "maximum": 0.002381198333763501
+    },
+    "share of held-out change energy in the training seed 11 subspace": 0.17313893199763386,
+    "share of held-out change energy in a random subspace (mean)": 0.0019095048356639701,
+    "overlap of seed 11 subspace with the first 10 principal components": 0.02233746141151629,
+    "share of training change energy by number of singular directions, pooled seeds": {
+      "1": 0.07369497955693251,
+      "2": 0.12856064337793616,
+      "5": 0.20986816058610386,
+      "10": 0.2735733793206873
+    }
+  },
+  "predictive check": {
+    "mean absolute error of state": 0.2856859554704106,
+    "mean absolute error of state plus pcs": 0.2812341635031663,
+    "error reduction from pcs (positive means they help)": 0.004451791967244267,
+    "95 percent interval of the reduction": [
+      -0.009365830869922107,
+      0.01854555643304378
+    ],
+    "label": "uncertain",
+    "chosen penalties": {
+      "conf": 100.0,
+      "state block": 1000000.0,
+      "pca block": 1000.0
+    },
+    "dev mean absolute error by penalty of the pca block": {
+      "0.001": 0.15203612808532216,
+      "0.01": 0.1520358558706182,
+      "0.1": 0.1520331343945631,
+      "1.0": 0.15200598655255693,
+      "10.0": 0.1517484360805537,
+      "100.0": 0.14985959580155564,
+      "1000.0": 0.1475736321458036,
+      "10000.0": 0.15095785506024997,
+      "100000.0": 0.15192988072048463,
+      "1000000.0": 0.15203490274584103
+    },
+    "number of pca features": 10,
+    "training rows": 600,
+    "penalty selection rows": 240,
+    "held-out rows": 360,
+    "held-out families": 12,
+    "bootstrap": {
+      "resamples": 2000,
+      "unit": "template family",
+      "seed": 227
+    }
+  }
+}

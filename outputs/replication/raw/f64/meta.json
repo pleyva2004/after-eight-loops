@@ -1,0 +1,34 @@
+{
+ "device": "cuda",
+ "dtype": "float64",
+ "split": "test",
+ "pairs": 60,
+ "pairs_computed_in_this_call": 60,
+ "seconds": 227.2,
+ "linearity_check": {
+  "state_dtype": "torch.float64",
+  "embedding_dtype": "torch.float64",
+  "d1": 2.25075513782258e-11,
+  "d2": 4.5021653072296886e-11,
+  "ratio": 2.0002910274749666,
+  "repeat_difference": 0.0
+ },
+ "seeds": [
+  11,
+  23,
+  47
+ ],
+ "max_depth": 64,
+ "torch": "2.14.1+cu130",
+ "python": "3.13.18",
+ "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+ "tf32_matmul": false,
+ "tf32_cudnn": false,
+ "model_revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+ "double_precision_patch": true,
+ "transformers": "4.53.3",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "gpu_memory_total_gb": 85.1,
+ "gpu_peak_allocated_gb": 28.71,
+ "cuda": "13.0"
+}

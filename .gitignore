@@ -1,0 +1,15 @@
+.venv/
+.env
+.env.*
+.DS_Store
+__pycache__/
+*.py[cod]
+*.safetensors
+*.npz
+*.pt
+*.pth
+*.ckpt
+.cache/
+data/wikitext2/
+outputs/P4/controls*.jsonl
+outputs/P5/changes_after_freeze.txt

@@ -1,0 +1,65 @@
+section,quantity,k_or_loop,value
+pca,share of training variance,1,0.0960240535
+pca,share of training variance,2,0.169941167
+pca,share of training variance,3,0.236047217
+pca,share of training variance,5,0.335942585
+pca,share of training variance,10,0.520896549
+pca,share of training variance,20,0.718246444
+pca,share of training variance,50,0.859373739
+pca,share of held-out variance,1,0.0501405658
+pca,share of held-out variance,2,0.0581471578
+pca,share of held-out variance,3,0.0771075742
+pca,share of held-out variance,5,0.127082053
+pca,share of held-out variance,10,0.187298619
+pca,share of held-out variance,20,0.245609117
+pca,share of held-out variance,50,0.350112037
+distance check,median projected/original ratio at loop 1,2,0.295194693
+distance check,median projected/original ratio at loop 2,2,0.286308335
+distance check,median projected/original ratio at loop 4,2,0.233072768
+distance check,median projected/original ratio at loop 8,2,0.0865457454
+distance check,median projected/original ratio at loop 16,2,0.0794808783
+distance check,median projected/original ratio at loop 32,2,0.0698205396
+distance check,median projected/original ratio at loop 48,2,0.0365589644
+distance check,median projected/original ratio at loop 1,10,0.58635518
+distance check,median projected/original ratio at loop 2,10,0.565604101
+distance check,median projected/original ratio at loop 4,10,0.383252222
+distance check,median projected/original ratio at loop 8,10,0.210415444
+distance check,median projected/original ratio at loop 16,10,0.199619917
+distance check,median projected/original ratio at loop 32,10,0.159935058
+distance check,median projected/original ratio at loop 48,10,0.0903178068
+distance check,median projected/original ratio at loop 1,50,0.729642135
+distance check,median projected/original ratio at loop 2,50,0.689739469
+distance check,median projected/original ratio at loop 4,50,0.542817971
+distance check,median projected/original ratio at loop 8,50,0.360712514
+distance check,median projected/original ratio at loop 16,50,0.333615911
+distance check,median projected/original ratio at loop 32,50,0.280817986
+distance check,median projected/original ratio at loop 48,50,0.178475848
+distance check,median original distance to final state,1,93.9937234
+distance check,median original distance to final state,2,82.9313712
+distance check,median original distance to final state,4,56.9861139
+distance check,median original distance to final state,8,24.0340919
+distance check,median original distance to final state,16,4.66911885
+distance check,median original distance to final state,32,0.231335142
+distance check,median original distance to final state,48,0.0258459526
+distance check,"spearman, distance to final, all trace and loop points",2,0.979093911
+distance check,"spearman, distance to final, all trace and loop points",10,0.991111425
+distance check,"spearman, distances between prompts at loop 32",2,0.3649479
+distance check,"spearman, distances between prompts at loop 32",10,0.46981732
+distance check,"spearman, distances between prompts at loop 32",50,0.654695606
+state changes,overlap between seeds 11 and 23,10,0.925191193
+state changes,overlap between seeds 11 and 47,10,0.92697976
+state changes,overlap between seeds 23 and 47,10,0.879102005
+state changes,"overlap with random subspaces, mean",10,0.00195111114
+state changes,"overlap with random subspaces, maximum",10,0.00238119833
+state changes,"share of held-out change energy, training seed 11 subspace",10,0.173138932
+state changes,"share of held-out change energy, random subspaces (mean)",10,0.00190950484
+state changes,overlap with first principal components,10,0.0223374614
+state changes,"share of training change energy, pooled seeds",1,0.0736949796
+state changes,"share of training change energy, pooled seeds",2,0.128560643
+state changes,"share of training change energy, pooled seeds",5,0.209868161
+state changes,"share of training change energy, pooled seeds",10,0.273573379
+forecast,mean absolute error of state,10,0.285685955
+forecast,mean absolute error of state plus pcs,10,0.281234164
+forecast,error reduction from pcs (positive means they help),10,0.00445179197
+forecast,"95 percent interval, lower",10,-0.00936583087
+forecast,"95 percent interval, upper",10,0.0185455564

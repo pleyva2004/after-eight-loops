@@ -1,0 +1,22 @@
+{
+  "rho": 0.0005,
+  "decided_by": "largest development top-1 accuracy at depth 32 among sizes within the development control limit; ties by lower loss",
+  "subspace": "pca64",
+  "dimension": 64,
+  "seed": 11,
+  "dev_rows": 240,
+  "dev_control_items": 100,
+  "gradient_sha256": "93c7c8a8443518f7530004167b6c6e675967ddb6cdf1de9b4242b29fa16a68da",
+  "rho_grid": [
+    2e-05,
+    5e-05,
+    0.0001,
+    0.0002,
+    0.0005,
+    0.001,
+    0.002
+  ],
+  "dev_control_limit": 0.005,
+  "improves_dev_accuracy": true,
+  "improves_dev_loss": true
+}

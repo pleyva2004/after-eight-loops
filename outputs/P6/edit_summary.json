@@ -1,0 +1,803 @@
+{
+  "split": "test",
+  "rho": 0.0005,
+  "subspace": "pca64",
+  "adapter_norm": 22.684844970703125,
+  "edit_norms": {
+    "unedited": 0.0,
+    "sham": 0.0,
+    "random": 0.011342421174049377,
+    "random_subspace_gradient": 0.011342423036694527,
+    "targeted": 0.011342422105371952
+  },
+  "conditions": {
+    "sham": {
+      "ioi_pair_correct_depth8": {
+        "base": 1.0,
+        "edited": 1.0,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth8": {
+        "base": 0.9138888888888889,
+        "edited": 0.9138888888888889,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth8": {
+        "base": 0.7143136252060343,
+        "edited": 0.7143136252060343,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_pair_correct_depth16": {
+        "base": 0.9916666666666667,
+        "edited": 0.9916666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth16": {
+        "base": 0.8416666666666667,
+        "edited": 0.8416666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth16": {
+        "base": 0.8224890462754764,
+        "edited": 0.8224890462754764,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_pair_correct_depth32": {
+        "base": 0.9916666666666667,
+        "edited": 0.9916666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth32": {
+        "base": 0.8666666666666667,
+        "edited": 0.8666666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth32": {
+        "base": 0.8276640518187528,
+        "edited": 0.8276640518187528,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "control_loss_change_depth16": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 100,
+        "largest_absolute_change": 0.0
+      },
+      "control_loss_change_depth32": {
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 100,
+        "largest_absolute_change": 0.0
+      },
+      "log10_amplification_change_depth16": {
+        "base_mean_log10": -1.0388784958737949,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 144
+      },
+      "log10_amplification_change_depth32": {
+        "base_mean_log10": -2.648329234809761,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 144
+      }
+    },
+    "random": {
+      "ioi_pair_correct_depth8": {
+        "base": 1.0,
+        "edited": 1.0,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth8": {
+        "base": 0.9138888888888889,
+        "edited": 0.9138888888888889,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth8": {
+        "base": 0.7143136252060343,
+        "edited": 0.7142604657179007,
+        "difference": -5.315948813361975e-05,
+        "ci95": [
+          -0.00016826969817868197,
+          7.747964358448896e-05
+        ],
+        "n": 360
+      },
+      "ioi_pair_correct_depth16": {
+        "base": 0.9916666666666667,
+        "edited": 0.9916666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth16": {
+        "base": 0.8416666666666667,
+        "edited": 0.8416666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth16": {
+        "base": 0.8224890462754764,
+        "edited": 0.822583213198081,
+        "difference": 9.416692260469313e-05,
+        "ci95": [
+          -0.00013630579371916687,
+          0.00040772936641766505
+        ],
+        "n": 360
+      },
+      "ioi_pair_correct_depth32": {
+        "base": 0.9916666666666667,
+        "edited": 0.9916666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth32": {
+        "base": 0.8666666666666667,
+        "edited": 0.8666666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth32": {
+        "base": 0.8276640518187528,
+        "edited": 0.8278361103972833,
+        "difference": 0.00017205857853053768,
+        "ci95": [
+          -0.0001436327409468201,
+          0.0006890864574622124
+        ],
+        "n": 360
+      },
+      "control_loss_change_depth16": {
+        "difference": 6.262110929456943e-05,
+        "ci95": [
+          -6.331520164575555e-06,
+          0.00012854047696855492
+        ],
+        "n": 100,
+        "largest_absolute_change": 0.0010425746145825698
+      },
+      "control_loss_change_depth32": {
+        "difference": 5.025662109725326e-05,
+        "ci95": [
+          -2.6630440572046717e-05,
+          0.00012106082722915784
+        ],
+        "n": 100,
+        "largest_absolute_change": 0.0018572675556449703
+      },
+      "log10_amplification_change_depth16": {
+        "base_mean_log10": -1.0388784958737949,
+        "difference": 0.00018410368947737208,
+        "ci95": [
+          8.981550888497362e-05,
+          0.0002750897337389663
+        ],
+        "n": 144
+      },
+      "log10_amplification_change_depth32": {
+        "base_mean_log10": -2.648329234809761,
+        "difference": -7.87737457718821e-05,
+        "ci95": [
+          -0.0029628829721330763,
+          0.003074178302257809
+        ],
+        "n": 144
+      }
+    },
+    "random_subspace_gradient": {
+      "ioi_pair_correct_depth8": {
+        "base": 1.0,
+        "edited": 1.0,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth8": {
+        "base": 0.9138888888888889,
+        "edited": 0.95,
+        "difference": 0.03611111111111111,
+        "ci95": [
+          0.005555555555555556,
+          0.08333333333333333
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth8": {
+        "base": 0.7143136252060343,
+        "edited": 0.5925194606879368,
+        "difference": -0.1217941645180975,
+        "ci95": [
+          -0.17761835822220706,
+          -0.07231034813762319
+        ],
+        "n": 360
+      },
+      "ioi_pair_correct_depth16": {
+        "base": 0.9916666666666667,
+        "edited": 0.9916666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth16": {
+        "base": 0.8416666666666667,
+        "edited": 0.9083333333333333,
+        "difference": 0.06666666666666667,
+        "ci95": [
+          0.008333333333333333,
+          0.14166666666666666
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth16": {
+        "base": 0.8224890462754764,
+        "edited": 0.6803199782779545,
+        "difference": -0.14216906799752174,
+        "ci95": [
+          -0.22827907173325668,
+          -0.07328702227873558
+        ],
+        "n": 360
+      },
+      "ioi_pair_correct_depth32": {
+        "base": 0.9916666666666667,
+        "edited": 0.9916666666666667,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth32": {
+        "base": 0.8666666666666667,
+        "edited": 0.925,
+        "difference": 0.058333333333333334,
+        "ci95": [
+          0.016666666666666666,
+          0.10833333333333334
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth32": {
+        "base": 0.8276640518187528,
+        "edited": 0.6875111453001018,
+        "difference": -0.14015290651865087,
+        "ci95": [
+          -0.22542249036193704,
+          -0.0712877161128544
+        ],
+        "n": 360
+      },
+      "control_loss_change_depth16": {
+        "difference": 0.001525469056103057,
+        "ci95": [
+          -0.0018460528423042933,
+          0.004757587886665003
+        ],
+        "n": 100,
+        "largest_absolute_change": 0.08731944374434786
+      },
+      "control_loss_change_depth32": {
+        "difference": 0.0025146606650624046,
+        "ci95": [
+          -0.0003894310089076838,
+          0.005419006379429096
+        ],
+        "n": 100,
+        "largest_absolute_change": 0.06478809558679899
+      },
+      "log10_amplification_change_depth16": {
+        "base_mean_log10": -1.0388784958737949,
+        "difference": 0.0035863402412133812,
+        "ci95": [
+          -0.0019835588682288238,
+          0.010434380317737678
+        ],
+        "n": 144
+      },
+      "log10_amplification_change_depth32": {
+        "base_mean_log10": -2.648329234809761,
+        "difference": 0.032074389023770494,
+        "ci95": [
+          0.008774940814631597,
+          0.062042124361568064
+        ],
+        "n": 144
+      }
+    },
+    "targeted": {
+      "ioi_pair_correct_depth8": {
+        "base": 1.0,
+        "edited": 1.0,
+        "difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth8": {
+        "base": 0.9138888888888889,
+        "edited": 0.9861111111111112,
+        "difference": 0.07222222222222222,
+        "ci95": [
+          0.013888888888888888,
+          0.15833333333333333
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth8": {
+        "base": 0.7143136252060343,
+        "edited": 0.5185912564272186,
+        "difference": -0.19572236877881571,
+        "ci95": [
+          -0.28332528806762414,
+          -0.11685717523064715
+        ],
+        "n": 360
+      },
+      "ioi_pair_correct_depth16": {
+        "base": 0.9916666666666667,
+        "edited": 0.9944444444444445,
+        "difference": 0.002777777777777778,
+        "ci95": [
+          0.0,
+          0.008333333333333333
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth16": {
+        "base": 0.8416666666666667,
+        "edited": 0.9333333333333333,
+        "difference": 0.09166666666666666,
+        "ci95": [
+          0.02479166666666668,
+          0.19166666666666668
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth16": {
+        "base": 0.8224890462754764,
+        "edited": 0.6074382226980362,
+        "difference": -0.21505082357744018,
+        "ci95": [
+          -0.32630103162273955,
+          -0.11810222245459887
+        ],
+        "n": 360
+      },
+      "ioi_pair_correct_depth32": {
+        "base": 0.9916666666666667,
+        "edited": 1.0,
+        "difference": 0.008333333333333333,
+        "ci95": [
+          0.0,
+          0.025
+        ],
+        "n": 360
+      },
+      "ioi_top_correct_depth32": {
+        "base": 0.8666666666666667,
+        "edited": 0.9333333333333333,
+        "difference": 0.06666666666666667,
+        "ci95": [
+          0.008333333333333333,
+          0.13333333333333333
+        ],
+        "n": 360
+      },
+      "ioi_nll_depth32": {
+        "base": 0.8276640518187528,
+        "edited": 0.6114228341586969,
+        "difference": -0.21624121766005583,
+        "ci95": [
+          -0.32940390865278874,
+          -0.11747917817306856
+        ],
+        "n": 360
+      },
+      "control_loss_change_depth16": {
+        "difference": 0.0014117376338104836,
+        "ci95": [
+          -0.0016726874112205534,
+          0.004975648507546038
+        ],
+        "n": 100,
+        "largest_absolute_change": 0.06971225032026673
+      },
+      "control_loss_change_depth32": {
+        "difference": 0.0014969671102375904,
+        "ci95": [
+          -0.0013804248264698395,
+          0.004545711959583216
+        ],
+        "n": 100,
+        "largest_absolute_change": 0.043778722637192846
+      },
+      "log10_amplification_change_depth16": {
+        "base_mean_log10": -1.0388784958737949,
+        "difference": -0.001626274310089512,
+        "ci95": [
+          -0.014350994378536996,
+          0.010871111868687066
+        ],
+        "n": 144
+      },
+      "log10_amplification_change_depth32": {
+        "base_mean_log10": -2.648329234809761,
+        "difference": 0.031969231990242986,
+        "ci95": [
+          -0.023064485958300657,
+          0.09556279737562484
+        ],
+        "n": 144
+      }
+    }
+  },
+  "targeted_vs_random": {
+    "ioi_pair_correct_depth8": {
+      "base": 1.0,
+      "edited": 1.0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 360
+    },
+    "ioi_top_correct_depth8": {
+      "base": 0.9138888888888889,
+      "edited": 0.9861111111111112,
+      "difference": 0.07222222222222222,
+      "ci95": [
+        0.013888888888888888,
+        0.15833333333333333
+      ],
+      "n": 360
+    },
+    "ioi_nll_depth8": {
+      "base": 0.7142604657179007,
+      "edited": 0.5185912564272186,
+      "difference": -0.19566920929068207,
+      "ci95": [
+        -0.28322169048578777,
+        -0.11684479678978435
+      ],
+      "n": 360
+    },
+    "ioi_pair_correct_depth16": {
+      "base": 0.9916666666666667,
+      "edited": 0.9944444444444445,
+      "difference": 0.002777777777777778,
+      "ci95": [
+        0.0,
+        0.008333333333333333
+      ],
+      "n": 360
+    },
+    "ioi_top_correct_depth16": {
+      "base": 0.8416666666666667,
+      "edited": 0.9333333333333333,
+      "difference": 0.09166666666666666,
+      "ci95": [
+        0.02479166666666668,
+        0.19166666666666668
+      ],
+      "n": 360
+    },
+    "ioi_nll_depth16": {
+      "base": 0.822583213198081,
+      "edited": 0.6074382226980362,
+      "difference": -0.2151449905000449,
+      "ci95": [
+        -0.32670506492907253,
+        -0.11816296585257734
+      ],
+      "n": 360
+    },
+    "ioi_pair_correct_depth32": {
+      "base": 0.9916666666666667,
+      "edited": 1.0,
+      "difference": 0.008333333333333333,
+      "ci95": [
+        0.0,
+        0.025
+      ],
+      "n": 360
+    },
+    "ioi_top_correct_depth32": {
+      "base": 0.8666666666666667,
+      "edited": 0.9333333333333333,
+      "difference": 0.06666666666666667,
+      "ci95": [
+        0.008333333333333333,
+        0.13333333333333333
+      ],
+      "n": 360
+    },
+    "ioi_nll_depth32": {
+      "base": 0.8278361103972833,
+      "edited": 0.6114228341586969,
+      "difference": -0.21641327623858636,
+      "ci95": [
+        -0.32997018714338217,
+        -0.11743243630078509
+      ],
+      "n": 360
+    },
+    "control_loss_change_depth16": {
+      "difference": 0.0013491165245159142,
+      "ci95": [
+        -0.0017253389283838148,
+        0.004935764540700626
+      ],
+      "n": 100,
+      "largest_absolute_change": 0.06947269969343317
+    },
+    "control_loss_change_depth32": {
+      "difference": 0.001446710489140337,
+      "ci95": [
+        -0.0014353109437075509,
+        0.004477377730722745
+      ],
+      "n": 100,
+      "largest_absolute_change": 0.04336484422219922
+    },
+    "log10_amplification_change_depth16": {
+      "base_mean_log10": -1.0386943921843175,
+      "difference": -0.001810377999566884,
+      "ci95": [
+        -0.014606466400611176,
+        0.01069280728885758
+      ],
+      "n": 144
+    },
+    "log10_amplification_change_depth32": {
+      "base_mean_log10": -2.648408008555533,
+      "difference": 0.032048005736014865,
+      "ci95": [
+        -0.024210016100136927,
+        0.09579041752881332
+      ],
+      "n": 144
+    }
+  },
+  "targeted_vs_random_subspace_gradient": {
+    "ioi_pair_correct_depth8": {
+      "base": 1.0,
+      "edited": 1.0,
+      "difference": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 360
+    },
+    "ioi_top_correct_depth8": {
+      "base": 0.95,
+      "edited": 0.9861111111111112,
+      "difference": 0.03611111111111111,
+      "ci95": [
+        0.008333333333333333,
+        0.07222222222222222
+      ],
+      "n": 360
+    },
+    "ioi_nll_depth8": {
+      "base": 0.5925194606879368,
+      "edited": 0.5185912564272186,
+      "difference": -0.0739282042607182,
+      "ci95": [
+        -0.10826063655061748,
+        -0.04388944066323952
+      ],
+      "n": 360
+    },
+    "ioi_pair_correct_depth16": {
+      "base": 0.9916666666666667,
+      "edited": 0.9944444444444445,
+      "difference": 0.002777777777777778,
+      "ci95": [
+        0.0,
+        0.008333333333333333
+      ],
+      "n": 360
+    },
+    "ioi_top_correct_depth16": {
+      "base": 0.9083333333333333,
+      "edited": 0.9333333333333333,
+      "difference": 0.025,
+      "ci95": [
+        0.0,
+        0.05
+      ],
+      "n": 360
+    },
+    "ioi_nll_depth16": {
+      "base": 0.6803199782779545,
+      "edited": 0.6074382226980362,
+      "difference": -0.07288175557991844,
+      "ci95": [
+        -0.11156753887369346,
+        -0.03875612757363356
+      ],
+      "n": 360
+    },
+    "ioi_pair_correct_depth32": {
+      "base": 0.9916666666666667,
+      "edited": 1.0,
+      "difference": 0.008333333333333333,
+      "ci95": [
+        0.0,
+        0.025
+      ],
+      "n": 360
+    },
+    "ioi_top_correct_depth32": {
+      "base": 0.925,
+      "edited": 0.9333333333333333,
+      "difference": 0.008333333333333333,
+      "ci95": [
+        -0.016666666666666666,
+        0.041666666666666664
+      ],
+      "n": 360
+    },
+    "ioi_nll_depth32": {
+      "base": 0.6875111453001018,
+      "edited": 0.6114228341586969,
+      "difference": -0.07608831114140494,
+      "ci95": [
+        -0.11960840216023746,
+        -0.038453305830258716
+      ],
+      "n": 360
+    },
+    "control_loss_change_depth16": {
+      "difference": -0.00011373142229257339,
+      "ci95": [
+        -0.004610976631390059,
+        0.005435065925077105
+      ],
+      "n": 100,
+      "largest_absolute_change": 0.1570316940646146
+    },
+    "control_loss_change_depth32": {
+      "difference": -0.0010176935548248144,
+      "ci95": [
+        -0.0048569679684752984,
+        0.002779796331245188
+      ],
+      "n": 100,
+      "largest_absolute_change": 0.054183461348573214
+    },
+    "log10_amplification_change_depth16": {
+      "base_mean_log10": -1.0352921556325816,
+      "difference": -0.005212614551302893,
+      "ci95": [
+        -0.014699679967921413,
+        0.003502754838435933
+      ],
+      "n": 144
+    },
+    "log10_amplification_change_depth32": {
+      "base_mean_log10": -2.6162548457859907,
+      "difference": -0.00010515703352750871,
+      "ci95": [
+        -0.03702358676016298,
+        0.03855337092453782
+      ],
+      "n": 144
+    }
+  },
+  "rollback": {
+    "adapter_sha256_before": "e3ad1e3e9245360b1431593e57677a45dcc3975c5b96163cd67c8babcd198f6d",
+    "adapter_sha256_after_all_edits": "e3ad1e3e9245360b1431593e57677a45dcc3975c5b96163cd67c8babcd198f6d",
+    "weights_restored_bit_for_bit": true,
+    "baseline_rows_recomputed": 1080,
+    "largest_margin_difference_after_rollback": 0.0,
+    "largest_nll_difference_after_rollback": 0.0
+  },
+  "frozen_criteria": {
+    "target": "full-vocabulary top-1 accuracy at depth 32 improves: lower end of the 95% family-bootstrap interval above 0",
+    "target_met": true,
+    "preservation": "loss on the control sentences rises by at most 0.01 nats per token: upper end of the paired 95% interval",
+    "preservation_met": true,
+    "both_criteria_met": true,
+    "beats_random": true,
+    "beats_random_subspace_gradient": false,
+    "claim_rule": "selective improvement = both criteria met and targeted minus random above 0 (lower end of the interval); it is attributed to the selected subspace only if targeted minus random_subspace_gradient is also above 0",
+    "selective_improvement": true,
+    "attributed_to_selected_subspace": false
+  }
+}

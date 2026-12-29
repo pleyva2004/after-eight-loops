@@ -1,0 +1,24 @@
+measure,depth,value,ci_low,ci_high,n,events,upper95_if_independent
+two-candidate accuracy,4,0.908333,0.85,0.958333,360,,
+full-vocabulary top-1 accuracy,4,0.533333,0.330556,0.727778,360,,
+mean negative log likelihood (nats),4,1.83525,1.24187,2.46071,360,,
+two-candidate accuracy,8,1,1,1,360,,
+full-vocabulary top-1 accuracy,8,0.913889,0.822222,0.977847,360,,
+mean negative log likelihood (nats),8,0.714314,0.463545,0.990256,360,,
+two-candidate accuracy,16,0.991667,0.975,1,360,,
+full-vocabulary top-1 accuracy,16,0.841667,0.691667,0.966667,360,,
+mean negative log likelihood (nats),16,0.822489,0.456518,1.26424,360,,
+two-candidate accuracy,32,0.991667,0.975,1,360,,
+full-vocabulary top-1 accuracy,32,0.866667,0.749792,0.958333,360,,
+mean negative log likelihood (nats),32,0.827664,0.465024,1.27447,360,,
+two-candidate accuracy,64,0.991667,0.975,1,360,,
+full-vocabulary top-1 accuracy,64,0.866667,0.749792,0.958333,360,,
+mean negative log likelihood (nats),64,0.816656,0.459839,1.25233,360,,
+two-candidate: corrected: wrong at 8 and right at 32,8 to 32,0,0,0,360,0,0.00828695087523565
+two-candidate: regressed: right at 8 and wrong at 32,8 to 32,0.00833333,0,0.025,360,3,0.021396105004510765
+two-candidate: unchanged right,8 to 32,0.991667,0.975,1,360,357,0.9977248928397999
+two-candidate: unchanged wrong,8 to 32,0,0,0,360,0,0.00828695087523565
+full-vocabulary top-1: corrected: wrong at 8 and right at 32,8 to 32,0.0305556,0.00277778,0.0666667,360,11,0.0500699788276473
+full-vocabulary top-1: regressed: right at 8 and wrong at 32,8 to 32,0.0777778,0.0138889,0.155556,360,28,0.10508327785970158
+full-vocabulary top-1: unchanged right,8 to 32,0.836111,0.705556,0.947222,360,301,0.8674419339022394
+full-vocabulary top-1: unchanged wrong,8 to 32,0.0555556,0.00833333,0.116667,360,20,0.07970701672041189

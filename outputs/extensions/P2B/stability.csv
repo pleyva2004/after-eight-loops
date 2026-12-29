@@ -1,0 +1,61 @@
+system,eq_h1,eq_h2,method,step_size,spectrum_kind,spectrum,criterion_value,euler_step_limit,predicted,observed,nudge,final_over_initial,max_over_initial,scope
+w=0.5,0,,map,,map multiplier lambda,0.5+0i,0.5,4,stable,returns,9.9999999999999995e-07,6.2230152778604536e-61,1,brief setting
+w=0.5,0,,ode45,,flow eigenvalue lambda-1,-0.5+0i,-0.5,4,stable,returns,9.9999999999999995e-07,1.3526322420359938e-07,1,brief setting; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+w=0.5,0,,euler,1,Euler multiplier 1+D(lambda-1),0.5+0i,0.5,4,stable,returns,9.9999999999999995e-07,6.2230152778604536e-61,1,brief setting
+w=0.5,0,,euler,0.5,Euler multiplier 1+D(lambda-1),0.75+0i,0.75,4,stable,returns,9.9999999999999995e-07,1.0580479661031374e-50,1,brief setting
+w=0.5,0,,euler,0.25,Euler multiplier 1+D(lambda-1),0.875+0i,0.875,4,stable,returns,9.9999999999999995e-07,4.0405679796030039e-47,1,brief setting
+w=0.5,0,,euler,0.125,Euler multiplier 1+D(lambda-1),0.9375+0i,0.9375,4,stable,returns,9.9999999999999995e-07,1.4257462553632569e-45,1,brief setting
+w=-0.5,0,,map,,map multiplier lambda,-0.5+0i,0.5,1.3333333333333333,stable,returns,9.9999999999999995e-07,6.2230152778604536e-61,1,brief setting
+w=-0.5,0,,ode45,,flow eigenvalue lambda-1,-1.5+0i,-1.5,1.3333333333333333,stable,returns,9.9999999999999995e-07,3.4650801230583642e-07,1,brief setting; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+w=-0.5,0,,euler,1,Euler multiplier 1+D(lambda-1),-0.5+0i,0.5,1.3333333333333333,stable,returns,9.9999999999999995e-07,6.2230152778604536e-61,1,brief setting
+w=-0.5,0,,euler,0.5,Euler multiplier 1+D(lambda-1),0.25+0i,0.25,1.3333333333333333,stable,returns,9.9999999999999995e-07,1.4996968138957642e-241,1,brief setting
+w=-0.5,0,,euler,0.25,Euler multiplier 1+D(lambda-1),0.625+0i,0.625,1.3333333333333333,stable,returns,9.9999999999999995e-07,5.0584082283684454e-164,1,brief setting
+w=-0.5,0,,euler,0.125,Euler multiplier 1+D(lambda-1),0.8125+0i,0.8125,1.3333333333333333,stable,returns,9.9999999999999995e-07,5.2166468988102933e-145,1,brief setting
+w=1.5,0,,map,,map multiplier lambda,1.5+0i,1.5,0,unstable,leaves,9.9999999999999995e-07,858559.6366401104,858559.6366401104,brief setting
+w=1.5,0,,ode45,,flow eigenvalue lambda-1,0.5+0i,0.5,0,unstable,leaves,9.9999999999999995e-07,858559.63660651271,858559.6367343677,brief setting
+w=1.5,0,,euler,1,Euler multiplier 1+D(lambda-1),1.5+0i,1.5,0,unstable,leaves,9.9999999999999995e-07,858559.6366401104,858559.6366401104,brief setting
+w=1.5,0,,euler,0.5,Euler multiplier 1+D(lambda-1),1.25+0i,1.25,0,unstable,leaves,9.9999999999999995e-07,858559.63664011029,858559.63664011029,brief setting
+w=1.5,0,,euler,0.25,Euler multiplier 1+D(lambda-1),1.125+0i,1.125,0,unstable,leaves,9.9999999999999995e-07,858559.63664010982,858559.63664010982,brief setting
+w=1.5,0,,euler,0.125,Euler multiplier 1+D(lambda-1),1.0625+0i,1.0625,0,unstable,leaves,9.9999999999999995e-07,858559.6366401097,858559.6366401097,brief setting
+w=-1.5,0,,map,,map multiplier lambda,-1.5+0i,1.5,0.80000000000000004,unstable,leaves,9.9999999999999995e-07,858559.6366401104,858559.6366401104,brief setting
+w=-1.5,0,,ode45,,flow eigenvalue lambda-1,-2.5+0i,-2.5,0.80000000000000004,stable,returns,9.9999999999999995e-07,1.7730409066062018e-07,1,brief setting; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+w=-1.5,0,,euler,1,Euler multiplier 1+D(lambda-1),-1.5+0i,1.5,0.80000000000000004,unstable,leaves,9.9999999999999995e-07,858559.6366401104,858559.6366401104,brief setting
+w=-1.5,0,,euler,0.5,Euler multiplier 1+D(lambda-1),-0.25+0i,0.25,0.80000000000000004,stable,returns,9.9999999999999995e-07,1.4996968138920326e-241,1,brief setting
+w=-1.5,0,,euler,0.25,Euler multiplier 1+D(lambda-1),0.375+0i,0.375,0.80000000000000004,stable,returns,9.9999999999999995e-07,4.9406564584124654e-318,1,brief setting
+w=-1.5,0,,euler,0.125,Euler multiplier 1+D(lambda-1),0.6875+0i,0.6875,0.80000000000000004,stable,returns,9.9999999999999995e-07,4.3283662666328418e-261,1,brief setting
+w=1.5,0.85855963664011037,,map,,map multiplier lambda,0.394313+0i,0.39431302549860242,3.3020356788197454,stable,returns,9.9999999999999995e-07,0,1.0000000000287557,brief setting
+w=1.5,0.85855963664011037,,ode45,,flow eigenvalue lambda-1,-0.605687+0i,-0.60568697450139752,3.3020356788197454,stable,returns,9.9999999999999995e-07,4.911293594034305e-06,1.0000000000287557,brief setting; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+w=1.5,0.85855963664011037,,euler,1,Euler multiplier 1+D(lambda-1),0.394313+0i,0.39431302549860248,3.3020356788197454,stable,returns,9.9999999999999995e-07,0,1.0000000000287557,brief setting
+w=1.5,0.85855963664011037,,euler,0.5,Euler multiplier 1+D(lambda-1),0.697157+0i,0.69715651274930124,3.3020356788197454,stable,returns,9.9999999999999995e-07,1.1102230246251565e-10,1.0000000000287557,brief setting
+w=1.5,0.85855963664011037,,euler,0.25,Euler multiplier 1+D(lambda-1),0.848578+0i,0.84857825637465067,3.3020356788197454,stable,returns,9.9999999999999995e-07,7.7715611723760958e-10,1.0000000000287557,brief setting
+w=1.5,0.85855963664011037,,euler,0.125,Euler multiplier 1+D(lambda-1),0.924289+0i,0.92428912818732534,3.3020356788197454,stable,returns,9.9999999999999995e-07,9.9920072216264089e-10,1.0000000000287557,brief setting
+w=1.5,-0.85855963664011037,,map,,map multiplier lambda,0.394313+0i,0.39431302549860242,3.3020356788197454,stable,returns,9.9999999999999995e-07,0,1.0000000000287557,brief setting
+w=1.5,-0.85855963664011037,,ode45,,flow eigenvalue lambda-1,-0.605687+0i,-0.60568697450139752,3.3020356788197454,stable,returns,9.9999999999999995e-07,4.911293594034305e-06,1.0000000000287557,brief setting; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+w=1.5,-0.85855963664011037,,euler,1,Euler multiplier 1+D(lambda-1),0.394313+0i,0.39431302549860248,3.3020356788197454,stable,returns,9.9999999999999995e-07,0,1.0000000000287557,brief setting
+w=1.5,-0.85855963664011037,,euler,0.5,Euler multiplier 1+D(lambda-1),0.697157+0i,0.69715651274930124,3.3020356788197454,stable,returns,9.9999999999999995e-07,1.1102230246251565e-10,1.0000000000287557,brief setting
+w=1.5,-0.85855963664011037,,euler,0.25,Euler multiplier 1+D(lambda-1),0.848578+0i,0.84857825637465067,3.3020356788197454,stable,returns,9.9999999999999995e-07,7.7715611723760958e-10,1.0000000000287557,brief setting
+w=1.5,-0.85855963664011037,,euler,0.125,Euler multiplier 1+D(lambda-1),0.924289+0i,0.92428912818732534,3.3020356788197454,stable,returns,9.9999999999999995e-07,9.9920072216264089e-10,1.0000000000287557,brief setting
+contraction,0,0,map,,map multiplier lambda,0.5+0i; 0.5+0i,0.5,4,stable,returns,9.9999999999999995e-07,6.2230152778607935e-61,1,brief setting
+contraction,0,0,ode45,,flow eigenvalue lambda-1,-0.5+0i; -0.5+0i,-0.5,4,stable,returns,9.9999999999999995e-07,1.3526322420359938e-07,1,brief setting; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+contraction,0,0,euler,1,Euler multiplier 1+D(lambda-1),0.5+0i; 0.5+0i,0.5,4,stable,returns,9.9999999999999995e-07,6.2230152778607935e-61,1,brief setting
+contraction,0,0,euler,0.5,Euler multiplier 1+D(lambda-1),0.75+0i; 0.75+0i,0.75,4,stable,returns,9.9999999999999995e-07,1.0580479661031679e-50,1,brief setting
+contraction,0,0,euler,0.25,Euler multiplier 1+D(lambda-1),0.875+0i; 0.875+0i,0.875,4,stable,returns,9.9999999999999995e-07,4.040567979603123e-47,1,brief setting
+contraction,0,0,euler,0.125,Euler multiplier 1+D(lambda-1),0.9375+0i; 0.9375+0i,0.9375,4,stable,returns,9.9999999999999995e-07,1.4257462553632859e-45,1,brief setting
+nonnormal,0,0,map,,map multiplier lambda,0.7+0i; 0.7+0i,0.69999999999999996,6.6666666666666661,stable,returns,9.9999999999999995e-07,5.9782024634201241e-29,2.9599407088504286,brief setting
+nonnormal,0,0,ode45,,flow eigenvalue lambda-1,-0.3+0i; -0.3+0i,-0.30000000000000004,6.6666666666666661,stable,returns,9.9999999999999995e-07,1.5438859692820333e-07,2.4730667114079337,brief setting; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+nonnormal,0,0,euler,1,Euler multiplier 1+D(lambda-1),0.7+0i; 0.7+0i,0.69999999999999996,6.6666666666666661,stable,returns,9.9999999999999995e-07,5.9782024634201241e-29,2.9599407088504286,brief setting
+nonnormal,0,0,euler,0.5,Euler multiplier 1+D(lambda-1),0.85+0i; 0.85+0i,0.84999999999999998,6.6666666666666661,stable,returns,9.9999999999999995e-07,2.7555756086691761e-26,2.6888139231516193,brief setting
+nonnormal,0,0,euler,0.25,Euler multiplier 1+D(lambda-1),0.925+0i; 0.925+0i,0.92500000000000004,6.6666666666666661,stable,returns,9.9999999999999995e-07,3.5424653506125885e-25,2.5761299460785843,brief setting
+nonnormal,0,0,euler,0.125,Euler multiplier 1+D(lambda-1),0.9625+0i; 0.9625+0i,0.96250000000000002,6.6666666666666661,stable,returns,9.9999999999999995e-07,1.1477349305228834e-24,2.5272121462627188,brief setting
+quarter_turn,0,0,map,,map multiplier lambda,0+1.2i; 0-1.2i,1.2,0.81967213114754101,unstable,leaves,9.9999999999999995e-07,931358.14551326027,931358.14551326027,brief setting
+quarter_turn,0,0,ode45,,flow eigenvalue lambda-1,-1+1.2i; -1-1.2i,-1,0.81967213114754101,stable,returns,9.9999999999999995e-07,9.624176129869066e-08,1,brief setting; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+quarter_turn,0,0,euler,1,Euler multiplier 1+D(lambda-1),0+1.2i; 0-1.2i,1.2,0.81967213114754101,unstable,leaves,9.9999999999999995e-07,931358.14551326027,931358.14551326027,brief setting
+quarter_turn,0,0,euler,0.5,Euler multiplier 1+D(lambda-1),0.5+0.6i; 0.5-0.6i,0.78102496759066542,0.81967213114754101,stable,returns,9.9999999999999995e-07,1.1640375820672965e-43,1,brief setting
+quarter_turn,0,0,euler,0.25,Euler multiplier 1+D(lambda-1),0.75+0.3i; 0.75-0.3i,0.80777472107017556,0.81967213114754101,stable,returns,9.9999999999999995e-07,6.7952650973833495e-75,1,brief setting
+quarter_turn,0,0,euler,0.125,Euler multiplier 1+D(lambda-1),0.875+0.15i; 0.875-0.15i,0.88776404522823515,0.81967213114754101,stable,returns,9.9999999999999995e-07,1.8883527876694694e-83,1,brief setting
+w=1,0,,map,,map multiplier lambda,1+0i,1,0,borderline,slow decrease,0.10000000000000001,0.65453473091230674,1,borderline example
+w=1,0,,ode45,,flow eigenvalue lambda-1,0+0i,0,0,borderline,slow decrease,0.10000000000000001,0.65512880371469373,1,borderline example
+w=-1,0,,map,,map multiplier lambda,-1+0i,1,1,borderline,slow decrease,0.10000000000000001,0.65453473091230674,1,borderline example
+w=-1,0,,ode45,,flow eigenvalue lambda-1,-2+0i,-2,1,stable,returns,0.10000000000000001,6.5010245251538155e-13,1,borderline example; final_over_initial is at the ode45 floor (absolute size below 1e-10)
+w=-1.5,0,,euler,0.79000000000000004,Euler multiplier 1+D(lambda-1),-0.975+0i,0.97500000000000009,0.80000000000000004,stable,returns,9.9999999999999995e-07,0.001652600088667635,1,Euler boundary check (D* = 0.8)
+w=-1.5,0,,euler,0.81000000000000005,Euler multiplier 1+D(lambda-1),-1.025+0i,1.0250000000000004,0.80000000000000004,unstable,leaves,9.9999999999999995e-07,445.44412820738603,445.44412820738603,Euler boundary check (D* = 0.8)

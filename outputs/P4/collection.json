@@ -1,0 +1,28 @@
+{
+  "run_id": "p4-main-v1",
+  "model": "tomg-group-umd/huginn-0125",
+  "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+  "device": "mps",
+  "dtype": "float32",
+  "seeds": [
+    11,
+    23,
+    47
+  ],
+  "depths": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "max_depth": 64,
+  "batch": "one pair x three seeds, members share the initial state per seed",
+  "decoded": "after every loop",
+  "prompts_sha256": "9c207ed71eceb5e7e21579bae0660861c18b1eccfbda78436e3d278b5939a8e3",
+  "torch": "2.15.0",
+  "settings_tag": "7705be523e133f97",
+  "state_cache": "~/.cache/recurrent-dynamics/P4/p4-main-v1-7705be523e133f97/states",
+  "state_layout": "one file per pair: (6 sequences, 64 loops, width) float16, last position; row order in state_manifest.csv",
+  "rerun": "./run.sh python src/p4/collect.py"
+}

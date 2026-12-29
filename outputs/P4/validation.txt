@@ -1,0 +1,31 @@
+prompts: 400  pairs: 200  families: 40  split seed: 227
+
+splits:
+  train families=20 pairs=100 prompts=200  F02 F04 F05 F10 F11 F13 F14 F15 F17 F18 F19 F20 F21 F25 F30 F31 F32 F34 F37 F39
+  dev   families= 8 pairs= 40 prompts= 80  F01 F08 F12 F23 F28 F33 F36 F40
+  test  families=12 pairs= 60 prompts=120  F03 F06 F07 F09 F16 F22 F24 F26 F27 F29 F35 F38
+
+name order: female first in 100 pairs, male first in 100
+repeated_position: {'first': 200, 'second': 200}
+n_tokens (excluding special tokens): min=14 max=28 mean=19.4; default encode() adds 1 special token(s)
+final word: {'to': 370, 'for': 20, 'with': 10}
+
+checks:
+  PASS  continuation is one token
+  PASS  no merge across prompt/name boundary
+  PASS  names inside prompt are one token
+  PASS  repeated name twice, target once
+  PASS  prompt ends in to/for/with
+  PASS  pair members equal length
+  PASS  pair answers swap
+  PASS  no duplicate prompt text
+  PASS  name use within limit
+  PASS  no name pair reused
+  PASS  names distinct within family
+  PASS  family in one split
+
+names used: 80 (pairs per name; prompts = 2x)
+  Adam:5  Alex:5  Alexander:5  Alice:5  Amanda:5  Amy:5  Andrea:5  Andrew:5  Angela:5  Anna:5  Ben:5  Brian:5  Carl:5  Carol:5  Charlie:5  Chris:5  Claire:5  Daniel:5  David:5  Douglas:5  Elizabeth:5  Emily:5  Emma:5  Eric:5  George:5  Hannah:5  Harry:5  Helen:5  Henry:5  Jacob:5  Jake:5  James:5  Jane:5  Jason:5  Jennifer:5  Jerry:5  Jessica:5  Joe:5  John:5  Joseph:5  Julia:5  Julie:5  Karen:5  Kate:5  Kelly:5  Kevin:5  Laura:5  Leo:5  Lily:5  Linda:5  Lisa:5  Lucy:5  Maria:5  Martha:5  Mary:5  Mia:5  Michael:5  Monica:5  Nancy:5  Oliver:5  Olivia:5  Paul:5  Peter:5  Rachel:5  Rebecca:5  Robert:5  Ryan:5  Sam:5  Samantha:5  Samuel:5  Sarah:5  Scott:5  Simon:5  Sophie:5  Susan:5  Thomas:5  Tim:5  Tom:5  Victor:5  Victoria:5
+  distribution {pairs: names} = {5: 80}
+
+sentence-initial names: 100 prompts start with a name; not one bare token: none (ids in outputs/P4/name_tokens.jsonl)

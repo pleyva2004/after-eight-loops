@@ -1,0 +1,1006 @@
+macro,file,path,raw,formatted
+\nARows,outputs/P5/findings_numbers.json,A.rows,360,360
+\nAFamilies,outputs/P5/findings_numbers.json,A.families,12,12
+\nAYmean,outputs/P5/findings_numbers.json,A.outcome.mean,-0.11335042662027778,\ensuremath{-}0.1134
+\nAYsd,outputs/P5/findings_numbers.json,A.outcome.sd,0.5896856043049382,0.590
+\nAYmedian,outputs/P5/findings_numbers.json,A.outcome.median,0.022197514900000007,0.0222
+\nAYsharePos,outputs/P5/findings_numbers.json,A.outcome.share_positive,0.5833333333333334,58.3
+\nAYtrainMean,outputs/P5/findings_numbers.json,A.outcome.training_mean,-0.05619638952316666,\ensuremath{-}0.0562
+\nAMaeMean,outputs/P5/findings_numbers.json,A.mae.mean,0.30277295584138053,0.3028
+\nAMaeConf,outputs/P5/findings_numbers.json,A.mae.conf,0.28569438249776513,0.2857
+\nAMaeState,outputs/P5/findings_numbers.json,A.mae.state,0.2856859554704106,0.2857
+\nAMaeJoint,outputs/P5/findings_numbers.json,A.mae.joint,0.3027588833140413,0.3028
+\nAMaeFixed,outputs/P5/findings_numbers.json,A.mae.state_fixed,0.29702978048927076,0.2970
+\nASvC,outputs/P5/findings_numbers.json,A.state_vs_conf.reduction,8.427027354540595e-06,0.00001
+\nASvCLo,outputs/P5/findings_numbers.json,A.state_vs_conf.ci95[0],-2.8433877028717635e-05,\ensuremath{-}0.00003
+\nASvCHi,outputs/P5/findings_numbers.json,A.state_vs_conf.ci95[1],4.5822672630611145e-05,0.00005
+\nASvCLabel,outputs/P5/findings_numbers.json,A.state_vs_conf.label,no practical difference,no practical difference
+\nASvCFamPos,outputs/P5/findings_numbers.json,A.state_vs_conf.families_with_positive_reduction,5,5
+\nASvCLooLo,outputs/P5/findings_numbers.json,A.state_vs_conf.leave_one_family_out_range[0],-2.274578016658868e-06,\ensuremath{-}0.00000
+\nASvCLooHi,outputs/P5/findings_numbers.json,A.state_vs_conf.leave_one_family_out_range[1],1.9511855073095496e-05,0.00002
+\nACvM,outputs/P5/findings_numbers.json,A.conf_vs_mean.reduction,0.0170785733436154,0.01708
+\nACvMLo,outputs/P5/findings_numbers.json,A.conf_vs_mean.ci95[0],0.006581972566386147,0.00658
+\nACvMHi,outputs/P5/findings_numbers.json,A.conf_vs_mean.ci95[1],0.02837173224840287,0.02837
+\nACvMLabel,outputs/P5/findings_numbers.json,A.conf_vs_mean.label,supported,supported
+\nACvMFamPos,outputs/P5/findings_numbers.json,A.conf_vs_mean.families_with_positive_reduction,11,11
+\nACvMLooLo,outputs/P5/findings_numbers.json,A.conf_vs_mean.leave_one_family_out_range[0],0.013727119102559526,0.01373
+\nACvMLooHi,outputs/P5/findings_numbers.json,A.conf_vs_mean.leave_one_family_out_range[1],0.01942322342263547,0.01942
+\nASvM,outputs/P5/findings_numbers.json,A.state_vs_mean.reduction,0.01708700037096994,0.01709
+\nASvMLo,outputs/P5/findings_numbers.json,A.state_vs_mean.ci95[0],0.006588445944077174,0.00659
+\nASvMHi,outputs/P5/findings_numbers.json,A.state_vs_mean.ci95[1],0.02839398195655558,0.02839
+\nASvMLabel,outputs/P5/findings_numbers.json,A.state_vs_mean.label,supported,supported
+\nASvMFamPos,outputs/P5/findings_numbers.json,A.state_vs_mean.families_with_positive_reduction,11,11
+\nASvMLooLo,outputs/P5/findings_numbers.json,A.state_vs_mean.leave_one_family_out_range[0],0.013734329994932348,0.01373
+\nASvMLooHi,outputs/P5/findings_numbers.json,A.state_vs_mean.leave_one_family_out_range[1],0.019436782607690828,0.01944
+\nAJvC,outputs/P5/findings_numbers.json,A.joint_vs_conf.reduction,-0.017064500816276196,\ensuremath{-}0.01706
+\nAJvCLo,outputs/P5/findings_numbers.json,A.joint_vs_conf.ci95[0],-0.028345774918024286,\ensuremath{-}0.02835
+\nAJvCHi,outputs/P5/findings_numbers.json,A.joint_vs_conf.ci95[1],-0.006574491862042065,\ensuremath{-}0.00657
+\nAJvCLabel,outputs/P5/findings_numbers.json,A.joint_vs_conf.label,unfavorable,unfavorable
+\nAJvCFamPos,outputs/P5/findings_numbers.json,A.joint_vs_conf.families_with_positive_reduction,1,1
+\nAJvCLooLo,outputs/P5/findings_numbers.json,A.joint_vs_conf.leave_one_family_out_range[0],-0.01940104123780889,\ensuremath{-}0.01940
+\nAJvCLooHi,outputs/P5/findings_numbers.json,A.joint_vs_conf.leave_one_family_out_range[1],-0.013711449343272064,\ensuremath{-}0.01371
+\nAFvC,outputs/P5/findings_numbers.json,A.state_fixed_vs_conf.reduction,-0.011335397991505625,\ensuremath{-}0.01134
+\nAFvCLo,outputs/P5/findings_numbers.json,A.state_fixed_vs_conf.ci95[0],-0.029496878856523218,\ensuremath{-}0.02950
+\nAFvCHi,outputs/P5/findings_numbers.json,A.state_fixed_vs_conf.ci95[1],0.00954454587169296,0.00954
+\nAFvCLabel,outputs/P5/findings_numbers.json,A.state_fixed_vs_conf.label,uncertain,uncertain
+\nAFvCFamPos,outputs/P5/findings_numbers.json,A.state_fixed_vs_conf.families_with_positive_reduction,5,5
+\nAFvCLooLo,outputs/P5/findings_numbers.json,A.state_fixed_vs_conf.leave_one_family_out_range[0],-0.01737647889819466,\ensuremath{-}0.01738
+\nAFvCLooHi,outputs/P5/findings_numbers.json,A.state_fixed_vs_conf.leave_one_family_out_range[1],-0.007382458916411372,\ensuremath{-}0.00738
+\nAMaxDiff,outputs/P5/findings_numbers.json,A.largest_abs_difference_between_state_and_conf_forecasts,0.0003935790893059288,3.9\times 10^{-4}
+\nAAlphaConf,outputs/P5/findings_numbers.json,A.alphas.conf,100.0,1\times 10^{2}
+\nAAlphaState,outputs/P5/findings_numbers.json,A.alphas.state,1000000.0,1\times 10^{6}
+\nAAlphaJoint,outputs/P5/findings_numbers.json,A.alphas.joint,1000000.0,1\times 10^{6}
+\nAEarlyYmean,outputs/P5/findings_numbers.json,A.early_horizon.outcome.mean,1.007584665228889,1.008
+\nAEarlySharePos,outputs/P5/findings_numbers.json,A.early_horizon.outcome.share_positive,0.8388888888888889,83.9
+\nAEarlyMaeJoint,outputs/P5/findings_numbers.json,A.early_horizon.mae.joint,0.9537952556832395,0.954
+\nAEarlyJvC,outputs/P5/findings_numbers.json,A.early_horizon.joint_vs_conf.reduction,-0.0767745625493923,\ensuremath{-}0.0768
+\nAEarlyJvCLo,outputs/P5/findings_numbers.json,A.early_horizon.joint_vs_conf.ci95[0],-0.16907614965999146,\ensuremath{-}0.1691
+\nAEarlyJvCHi,outputs/P5/findings_numbers.json,A.early_horizon.joint_vs_conf.ci95[1],0.009049378686980596,0.0090
+\nAEarlyJvCLabel,outputs/P5/findings_numbers.json,A.early_horizon.joint_vs_conf.label,uncertain,uncertain
+\nAEarlyMaeMean,outputs/P5/findings_numbers.json,A.early_horizon.mae.mean,1.0341838959187444,1.034
+\nAEarlyMaeConf,outputs/P5/findings_numbers.json,A.early_horizon.mae.conf,0.8770206931338472,0.877
+\nAEarlyMaeState,outputs/P5/findings_numbers.json,A.early_horizon.mae.state,0.880375602710719,0.880
+\nAEarlySvC,outputs/P5/findings_numbers.json,A.early_horizon.state_vs_conf.reduction,-0.0033549095768717896,\ensuremath{-}0.0034
+\nAEarlySvCLo,outputs/P5/findings_numbers.json,A.early_horizon.state_vs_conf.ci95[0],-0.007896814669979543,\ensuremath{-}0.0079
+\nAEarlySvCHi,outputs/P5/findings_numbers.json,A.early_horizon.state_vs_conf.ci95[1],0.002062813732745541,0.0021
+\nAEarlySvCLabel,outputs/P5/findings_numbers.json,A.early_horizon.state_vs_conf.label,uncertain,uncertain
+\nAEarlyCvM,outputs/P5/findings_numbers.json,A.early_horizon.conf_vs_mean.reduction,0.15716320278489715,0.1572
+\nAEarlyCvMLo,outputs/P5/findings_numbers.json,A.early_horizon.conf_vs_mean.ci95[0],0.03845223756259758,0.0385
+\nAEarlyCvMHi,outputs/P5/findings_numbers.json,A.early_horizon.conf_vs_mean.ci95[1],0.2742146974229282,0.2742
+\nAEarlyCvMLabel,outputs/P5/findings_numbers.json,A.early_horizon.conf_vs_mean.label,supported,supported
+\nATanhW,outputs/P5/findings_numbers.json,A.scalar_tanh.w,3.505819842019518,3.51
+\nATanhB,outputs/P5/findings_numbers.json,A.scalar_tanh.b,-1.307160711392478,\ensuremath{-}1.31
+\nATanhOneMae,outputs/P5/findings_numbers.json,A.scalar_tanh.one_step.mae_tanh,0.025773217679841795,0.0258
+\nATanhOnePersist,outputs/P5/findings_numbers.json,A.scalar_tanh.one_step.mae_persistence,0.004682005380506934,0.0047
+\nATanhOneLabel,outputs/P5/findings_numbers.json,A.scalar_tanh.one_step.label,unfavorable,unfavorable
+\nATanhLongMae,outputs/P5/findings_numbers.json,A.scalar_tanh.depth8_to_32.mae_tanh,0.044885555247608504,0.0449
+\nATanhLongPersist,outputs/P5/findings_numbers.json,A.scalar_tanh.depth8_to_32.mae_persistence,0.031225359939604205,0.0312
+\nATanhLongLabel,outputs/P5/findings_numbers.json,A.scalar_tanh.depth8_to_32.label,unfavorable,unfavorable
+\nBRuns,outputs/P5/findings_numbers.json,B.runs,144,144
+\nBPrompts,outputs/P5/findings_numbers.json,B.prompts,48,48
+\nBFailed,outputs/P5/findings_numbers.json,B.failed_doses,0,0
+\nBShamDist,outputs/P5/findings_numbers.json,B.sham_largest_distance,0.0,0
+\nBEarlierPos,outputs/P5/findings_numbers.json,B.earlier_positions_largest_difference,0.0,0
+\nBExpect,outputs/P5/findings_numbers.json,B.expectation_small_perturbations_shrink_by_32,met,met
+\nBAmpSmallSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=16].geometric_mean_amplification",0.09214163075974607,0.0921
+\nBAmpSmallSixteenLo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=16].ci95[0]",0.08275681321563798,0.0828
+\nBAmpSmallSixteenHi,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=16].ci95[1]",0.10349416243940758,0.103
+\nBRecovSmallSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=16].share_recovered",1.0,100.0
+\nBFlipsSmallSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=16].flips",0,0
+\nBNSmallSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=16].n",432,432
+\nBAmpMaxSmallSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=16].amplification_max",0.296097578,0.296
+\nBLogitSmallSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=16].largest_logit_change",0.00169563293,0.0017
+\nBAmpSmallThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=32].geometric_mean_amplification",0.005375595124055083,0.00538
+\nBAmpSmallThirtyTwoLo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=32].ci95[0]",0.004437092148392344,0.00444
+\nBAmpSmallThirtyTwoHi,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=32].ci95[1]",0.006826230222340308,0.00683
+\nBRecovSmallThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=32].share_recovered",1.0,100.0
+\nBFlipsSmallThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=32].flips",0,0
+\nBNSmallThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=32].n",432,432
+\nBAmpMaxSmallThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=32].amplification_max",0.319362619,0.319
+\nBLogitSmallThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.001,depth=32].largest_logit_change",0.00189065933,0.00189
+\nBAmpMidSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=16].geometric_mean_amplification",0.09206023648468326,0.0921
+\nBAmpMidSixteenLo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=16].ci95[0]",0.08265481535274183,0.0827
+\nBAmpMidSixteenHi,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=16].ci95[1]",0.10347093679614551,0.103
+\nBRecovMidSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=16].share_recovered",1.0,100.0
+\nBFlipsMidSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=16].flips",0,0
+\nBNMidSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=16].n",432,432
+\nBAmpMaxMidSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=16].amplification_max",0.293194919,0.293
+\nBLogitMidSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=16].largest_logit_change",0.0174427032,0.0174
+\nBAmpMidThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=32].geometric_mean_amplification",0.0022788129125928766,0.00228
+\nBAmpMidThirtyTwoLo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=32].ci95[0]",0.0014974263668979231,0.0015
+\nBAmpMidThirtyTwoHi,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=32].ci95[1]",0.0035250370992415247,0.00353
+\nBRecovMidThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=32].share_recovered",1.0,100.0
+\nBFlipsMidThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=32].flips",0,0
+\nBNMidThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=32].n",432,432
+\nBAmpMaxMidThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=32].amplification_max",0.309517874,0.31
+\nBLogitMidThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.01,depth=32].largest_logit_change",0.0183095932,0.0183
+\nBAmpLargeSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=16].geometric_mean_amplification",0.09221479353552037,0.0922
+\nBAmpLargeSixteenLo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=16].ci95[0]",0.08276221838744957,0.0828
+\nBAmpLargeSixteenHi,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=16].ci95[1]",0.10358298510919674,0.104
+\nBRecovLargeSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=16].share_recovered",1.0,100.0
+\nBFlipsLargeSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=16].flips",0,0
+\nBNLargeSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=16].n",432,432
+\nBAmpMaxLargeSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=16].amplification_max",0.272782536,0.273
+\nBLogitLargeSixteen,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=16].largest_logit_change",0.190210819,0.19
+\nBAmpLargeThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=32].geometric_mean_amplification",0.0020614464291176687,0.00206
+\nBAmpLargeThirtyTwoLo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=32].ci95[0]",0.001294388153763941,0.00129
+\nBAmpLargeThirtyTwoHi,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=32].ci95[1]",0.0033308134559370587,0.00333
+\nBRecovLargeThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=32].share_recovered",1.0,100.0
+\nBFlipsLargeThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=32].flips",0,0
+\nBNLargeThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=32].n",432,432
+\nBAmpMaxLargeThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=32].amplification_max",0.259639643,0.26
+\nBLogitLargeThirtyTwo,outputs/P5/findings_numbers.json,"B.by_size_and_depth[size=0.1,depth=32].largest_logit_change",0.159764767,0.16
+\nCPrompts,outputs/P5/findings_numbers.json,C.prompts,12,12
+\nCSigmaFullEight,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=8].median",9.372179034999998,9.4
+\nCSigmaFullEightMin,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=8].min",7.94631052,7.9
+\nCSigmaFullEightMax,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=8].max",14.0383129,14.0
+\nCEigFullEight,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=8].largest_size_median",0.9791339545000001,0.979
+\nCEigFullEightMin,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=8].min",0.817384501,0.817
+\nCEigFullEightMax,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=8].max",1.20090794,1.201
+\nCEigFullEightNear,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=8].at_or_above_threshold",6,6
+\nCSigmaFullSixteen,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=16].median",9.272529604999999,9.3
+\nCSigmaFullSixteenMin,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=16].min",8.49472332,8.5
+\nCSigmaFullSixteenMax,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=16].max",14.6066694,14.6
+\nCEigFullSixteen,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=16].largest_size_median",0.8785303314999999,0.879
+\nCEigFullSixteenMin,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=16].min",0.832899449,0.833
+\nCEigFullSixteenMax,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=16].max",1.59111395,1.591
+\nCEigFullSixteenNear,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=16].at_or_above_threshold",1,1
+\nCSigmaFullThirtyTwo,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=32].median",9.27554941,9.3
+\nCSigmaFullThirtyTwoMin,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=32].min",8.40577412,8.4
+\nCSigmaFullThirtyTwoMax,outputs/P5/findings_numbers.json,"C.sigma_max[block=full,depth=32].max",14.8883934,14.9
+\nCEigFullThirtyTwo,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=32].largest_size_median",0.876035903,0.876
+\nCEigFullThirtyTwoMin,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=32].min",0.836707568,0.837
+\nCEigFullThirtyTwoMax,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=32].max",1.08195708,1.082
+\nCEigFullThirtyTwoNear,outputs/P5/findings_numbers.json,"C.eigenvalue[block=full,depth=32].at_or_above_threshold",1,1
+\nCSigmaLastEight,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=8].median",6.583774805,6.6
+\nCSigmaLastEightMin,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=8].min",5.89963961,5.9
+\nCSigmaLastEightMax,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=8].max",9.0207386,9.0
+\nCEigLastEight,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=8].largest_size_median",0.88177808,0.882
+\nCEigLastEightMin,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=8].min",0.748411258,0.748
+\nCEigLastEightMax,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=8].max",1.2009092,1.201
+\nCEigLastEightNear,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=8].at_or_above_threshold",4,4
+\nCSigmaLastSixteen,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=16].median",6.824871065,6.8
+\nCSigmaLastSixteenMin,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=16].min",6.19594669,6.2
+\nCSigmaLastSixteenMax,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=16].max",9.39555836,9.4
+\nCEigLastSixteen,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=16].largest_size_median",0.820009292,0.820
+\nCEigLastSixteenMin,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=16].min",0.775794802,0.776
+\nCEigLastSixteenMax,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=16].max",0.972798894,0.973
+\nCEigLastSixteenNear,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=16].at_or_above_threshold",0,0
+\nCSigmaLastThirtyTwo,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=32].median",6.90450573,6.9
+\nCSigmaLastThirtyTwoMin,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=32].min",6.19777918,6.2
+\nCSigmaLastThirtyTwoMax,outputs/P5/findings_numbers.json,"C.sigma_max[block=last,depth=32].max",9.35406494,9.4
+\nCEigLastThirtyTwo,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=32].largest_size_median",0.8147563870000001,0.815
+\nCEigLastThirtyTwoMin,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=32].min",0.770691565,0.771
+\nCEigLastThirtyTwoMax,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=32].max",0.964218645,0.964
+\nCEigLastThirtyTwoNear,outputs/P5/findings_numbers.json,"C.eigenvalue[block=last,depth=32].at_or_above_threshold",0,0
+\nCProdSixteen,outputs/P5/findings_numbers.json,"C.product[from=8,to=16].median",3.745877265,3.75
+\nCProdSixteenMin,outputs/P5/findings_numbers.json,"C.product[from=8,to=16].min",2.16766167,2.17
+\nCProdSixteenMax,outputs/P5/findings_numbers.json,"C.product[from=8,to=16].max",12.3353672,12.3
+\nCProdSixteenAbove,outputs/P5/findings_numbers.json,"C.product[from=8,to=16].above_one",12,12
+\nCProdSixteenConv,outputs/P5/findings_numbers.json,"C.product[from=8,to=16].converged",10,10
+\nCProdSixteenResid,outputs/P5/findings_numbers.json,"C.product[from=8,to=16].residual_max",0.028816860169172287,0.029
+\nCProdThirtyTwo,outputs/P5/findings_numbers.json,"C.product[from=8,to=32].median",0.1371835245,0.137
+\nCProdThirtyTwoMin,outputs/P5/findings_numbers.json,"C.product[from=8,to=32].min",0.0472539589,0.0473
+\nCProdThirtyTwoMax,outputs/P5/findings_numbers.json,"C.product[from=8,to=32].max",3.17119098,3.17
+\nCProdThirtyTwoAbove,outputs/P5/findings_numbers.json,"C.product[from=8,to=32].above_one",2,2
+\nCProdThirtyTwoConv,outputs/P5/findings_numbers.json,"C.product[from=8,to=32].converged",12,12
+\nCProdThirtyTwoResid,outputs/P5/findings_numbers.json,"C.product[from=8,to=32].residual_max",0.016648737713694572,0.017
+\nCFdMax,outputs/P5/findings_numbers.json,C.finite_difference_check.largest_relative_difference,0.000740992903,7.4\times 10^{-4}
+\nCFdN,outputs/P5/findings_numbers.json,C.finite_difference_check.n,96,96
+\nCRatioSmallSixteen,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.001,depth=16].geometric_mean_ratio_observed_over_predicted",1.001391835605339,1.001
+\nCRankSmallSixteen,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.001,depth=16].spearman",0.9994851994851994,0.999
+\nCRatioSmallThirtyTwo,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.001,depth=32].geometric_mean_ratio_observed_over_predicted",2.1737838742771576,2.174
+\nCRankSmallThirtyTwo,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.001,depth=32].spearman",0.9778635778635779,0.978
+\nCRatioMidSixteen,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.01,depth=16].geometric_mean_ratio_observed_over_predicted",0.9990332153072063,0.999
+\nCRankMidSixteen,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.01,depth=16].spearman",0.9981981981981983,0.998
+\nCRatioMidThirtyTwo,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.01,depth=32].geometric_mean_ratio_observed_over_predicted",1.061818500518119,1.062
+\nCRankMidThirtyTwo,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.01,depth=32].spearman",0.9951093951093951,0.995
+\nCRatioLargeSixteen,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.1,depth=16].geometric_mean_ratio_observed_over_predicted",0.9889129578559793,0.989
+\nCRankLargeSixteen,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.1,depth=16].spearman",0.9855855855855857,0.986
+\nCRatioLargeThirtyTwo,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.1,depth=32].geometric_mean_ratio_observed_over_predicted",0.9830617026093309,0.983
+\nCRankLargeThirtyTwo,outputs/P5/findings_numbers.json,"C.predicted_vs_observed[size=0.1,depth=32].spearman",0.9866151866151867,0.987
+\nCRateObs,outputs/P5/findings_numbers.json,C.late_rate.median_observed_full,0.8902805867740885,0.890
+\nCRateEig,outputs/P5/findings_numbers.json,C.late_rate.median_eigen_full,0.876035903,0.876
+\nCRateGap,outputs/P5/findings_numbers.json,C.late_rate.largest_abs_difference_full,0.08798004660091041,0.088
+\nCExtAgree,outputs/P5/findings_numbers.json,C.extremes_agree,8,8
+\nCExtN,outputs/P5/findings_numbers.json,C.extremes_n,8,8
+\nCExtUnknown,outputs/P5/findings_numbers.json,C.extremes_without_eigenvalue,0,0
+\nCExpectSettle,outputs/P5/findings_numbers.json,C.expectation_eigenvalue_tells_settling,met,met
+\nCExpectLinear,outputs/P5/findings_numbers.json,C.expectation_small_growth_is_linear,met,met
+\nDSubspace,outputs/P5/findings_numbers.json,D.subspace,pca64,pca64
+\nDPairs,outputs/P5/findings_numbers.json,D.pairs,60,60
+\nDRows,outputs/P5/findings_numbers.json,D.rows_per_condition,360,360
+\nDExpect,outputs/P5/findings_numbers.json,D.expectation_one_time_patch_fades,met,met
+\nDTargetEight,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=8].effect",0.8083876494993525,0.808
+\nDTargetEightLo,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=8].ci95[0]",0.7815068210451234,0.782
+\nDTargetEightHi,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=8].ci95[1]",0.8342411689788285,0.834
+\nDTargetEightDonor,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=8].prefers_donor_answer",354,354
+\nDTargetEightOf,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=8].of_rows_clean_correct",360,360
+\nDTargetEightPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=8].two_candidate_accuracy",0.016666666666666666,1.7
+\nDTargetEightNll,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=8].mean_nll_target",4.470133023694444,4.47
+\nDTargetSixteen,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=16].effect",-0.002245156709029301,\ensuremath{-}0.002
+\nDTargetSixteenLo,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=16].ci95[0]",-0.004102027059057645,\ensuremath{-}0.004
+\nDTargetSixteenHi,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=16].ci95[1]",-0.00018781814256514203,\ensuremath{-}0.000
+\nDTargetSixteenDonor,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=16].prefers_donor_answer",0,0
+\nDTargetSixteenOf,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=16].of_rows_clean_correct",357,357
+\nDTargetSixteenPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=16].two_candidate_accuracy",0.9916666666666667,99.2
+\nDTargetSixteenNll,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=16].mean_nll_target",0.8237850131072223,0.82
+\nDTargetThirtyTwo,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=32].effect",0.00021402268266865548,0.000
+\nDTargetThirtyTwoLo,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=32].ci95[0]",-0.0005688453843178735,\ensuremath{-}0.001
+\nDTargetThirtyTwoHi,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=32].ci95[1]",0.00109284919119877,0.001
+\nDTargetThirtyTwoDonor,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=32].prefers_donor_answer",0,0
+\nDTargetThirtyTwoOf,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=32].of_rows_clean_correct",357,357
+\nDTargetThirtyTwoPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=32].two_candidate_accuracy",0.9916666666666667,99.2
+\nDTargetThirtyTwoNll,outputs/P5/findings_numbers.json,"D.effects[condition=target,depth=32].mean_nll_target",0.8278194408972221,0.83
+\nDFullEight,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=8].effect",1.0235886189340124,1.024
+\nDFullEightLo,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=8].ci95[0]",1.0107193623449195,1.011
+\nDFullEightHi,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=8].ci95[1]",1.0353976917336691,1.035
+\nDFullEightDonor,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=8].prefers_donor_answer",360,360
+\nDFullEightOf,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=8].of_rows_clean_correct",360,360
+\nDFullEightPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=8].two_candidate_accuracy",0.0,0.0
+\nDFullEightNll,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=8].mean_nll_target",6.2217162553888885,6.22
+\nDFullSixteen,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=16].effect",-0.002144025260136254,\ensuremath{-}0.002
+\nDFullSixteenLo,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=16].ci95[0]",-0.003911251789121849,\ensuremath{-}0.004
+\nDFullSixteenHi,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=16].ci95[1]",1.5411735275881276e-05,0.000
+\nDFullSixteenDonor,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=16].prefers_donor_answer",0,0
+\nDFullSixteenOf,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=16].of_rows_clean_correct",357,357
+\nDFullSixteenPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=16].two_candidate_accuracy",0.9916666666666667,99.2
+\nDFullSixteenNll,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=16].mean_nll_target",0.8245555368074999,0.82
+\nDFullThirtyTwo,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=32].effect",0.00011903324716569397,0.000
+\nDFullThirtyTwoLo,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=32].ci95[0]",-0.00040769330142426975,\ensuremath{-}0.000
+\nDFullThirtyTwoHi,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=32].ci95[1]",0.0006731102225758279,0.001
+\nDFullThirtyTwoDonor,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=32].prefers_donor_answer",0,0
+\nDFullThirtyTwoOf,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=32].of_rows_clean_correct",357,357
+\nDFullThirtyTwoPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=32].two_candidate_accuracy",0.9916666666666667,99.2
+\nDFullThirtyTwoNll,outputs/P5/findings_numbers.json,"D.effects[condition=full,depth=32].mean_nll_target",0.8276881992125,0.83
+\nDRandomEight,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=8].effect",0.010264994632045247,0.010
+\nDRandomEightLo,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=8].ci95[0]",0.008706903841620576,0.009
+\nDRandomEightHi,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=8].ci95[1]",0.01191057546223104,0.012
+\nDRandomEightDonor,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=8].prefers_donor_answer",0,0
+\nDRandomEightOf,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=8].of_rows_clean_correct",360,360
+\nDRandomEightPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=8].two_candidate_accuracy",1.0,100.0
+\nDRandomEightNll,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=8].mean_nll_target",0.7332338604686112,0.73
+\nDRandomSixteen,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=16].effect",-0.00018467981454440256,\ensuremath{-}0.000
+\nDRandomSixteenLo,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=16].ci95[0]",-0.0005212996874675469,\ensuremath{-}0.001
+\nDRandomSixteenHi,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=16].ci95[1]",0.00014309052454203843,0.000
+\nDRandomSixteenDonor,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=16].prefers_donor_answer",0,0
+\nDRandomSixteenOf,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=16].of_rows_clean_correct",357,357
+\nDRandomSixteenPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=16].two_candidate_accuracy",0.9916666666666667,99.2
+\nDRandomSixteenNll,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=16].mean_nll_target",0.8226000368694445,0.82
+\nDRandomThirtyTwo,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=32].effect",-9.275220736691338e-05,\ensuremath{-}0.000
+\nDRandomThirtyTwoLo,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=32].ci95[0]",-0.0003097395299835691,\ensuremath{-}0.000
+\nDRandomThirtyTwoHi,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=32].ci95[1]",3.1006667998818425e-05,0.000
+\nDRandomThirtyTwoDonor,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=32].prefers_donor_answer",0,0
+\nDRandomThirtyTwoOf,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=32].of_rows_clean_correct",357,357
+\nDRandomThirtyTwoPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=32].two_candidate_accuracy",0.9916666666666667,99.2
+\nDRandomThirtyTwoNll,outputs/P5/findings_numbers.json,"D.effects[condition=random,depth=32].mean_nll_target",0.8275785945747222,0.83
+\nDMatchedEight,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=8].effect",0.08289263607001733,0.083
+\nDMatchedEightLo,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=8].ci95[0]",0.07368538407021714,0.074
+\nDMatchedEightHi,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=8].ci95[1]",0.09268760776887948,0.093
+\nDMatchedEightDonor,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=8].prefers_donor_answer",0,0
+\nDMatchedEightOf,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=8].of_rows_clean_correct",360,360
+\nDMatchedEightPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=8].two_candidate_accuracy",1.0,100.0
+\nDMatchedEightNll,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=8].mean_nll_target",0.9355021699288888,0.94
+\nDMatchedSixteen,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=16].effect",-0.0012561444158779226,\ensuremath{-}0.001
+\nDMatchedSixteenLo,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=16].ci95[0]",-0.003711816686797593,\ensuremath{-}0.004
+\nDMatchedSixteenHi,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=16].ci95[1]",0.001305380216750448,0.001
+\nDMatchedSixteenDonor,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=16].prefers_donor_answer",0,0
+\nDMatchedSixteenOf,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=16].of_rows_clean_correct",357,357
+\nDMatchedSixteenPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=16].two_candidate_accuracy",0.9916666666666667,99.2
+\nDMatchedSixteenNll,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=16].mean_nll_target",0.8219346828455556,0.82
+\nDMatchedThirtyTwo,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=32].effect",-0.00024270064254938871,\ensuremath{-}0.000
+\nDMatchedThirtyTwoLo,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=32].ci95[0]",-0.001115552247204533,\ensuremath{-}0.001
+\nDMatchedThirtyTwoHi,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=32].ci95[1]",0.0002420784667533783,0.000
+\nDMatchedThirtyTwoDonor,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=32].prefers_donor_answer",0,0
+\nDMatchedThirtyTwoOf,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=32].of_rows_clean_correct",357,357
+\nDMatchedThirtyTwoPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=32].two_candidate_accuracy",0.9916666666666667,99.2
+\nDMatchedThirtyTwoNll,outputs/P5/findings_numbers.json,"D.effects[condition=random_matched,depth=32].mean_nll_target",0.8273561050144445,0.83
+\nDSustainedEight,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=8].effect",0.8083876494993525,0.808
+\nDSustainedEightLo,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=8].ci95[0]",0.7815068210451234,0.782
+\nDSustainedEightHi,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=8].ci95[1]",0.8342411689788285,0.834
+\nDSustainedEightDonor,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=8].prefers_donor_answer",354,354
+\nDSustainedEightOf,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=8].of_rows_clean_correct",360,360
+\nDSustainedEightPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=8].two_candidate_accuracy",0.016666666666666666,1.7
+\nDSustainedEightNll,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=8].mean_nll_target",4.470133023694444,4.47
+\nDSustainedSixteen,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=16].effect",0.6951741136734627,0.695
+\nDSustainedSixteenLo,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=16].ci95[0]",0.6707127407864962,0.671
+\nDSustainedSixteenHi,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=16].ci95[1]",0.7225244753354945,0.723
+\nDSustainedSixteenDonor,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=16].prefers_donor_answer",334,334
+\nDSustainedSixteenOf,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=16].of_rows_clean_correct",357,357
+\nDSustainedSixteenPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=16].two_candidate_accuracy",0.06388888888888888,6.4
+\nDSustainedSixteenNll,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=16].mean_nll_target",3.7044980122611113,3.70
+\nDSustainedThirtyTwo,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=32].effect",0.6944773314967648,0.694
+\nDSustainedThirtyTwoLo,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=32].ci95[0]",0.670304823557659,0.670
+\nDSustainedThirtyTwoHi,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=32].ci95[1]",0.7224965869597899,0.722
+\nDSustainedThirtyTwoDonor,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=32].prefers_donor_answer",333,333
+\nDSustainedThirtyTwoOf,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=32].of_rows_clean_correct",357,357
+\nDSustainedThirtyTwoPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=32].two_candidate_accuracy",0.06666666666666667,6.7
+\nDSustainedThirtyTwoNll,outputs/P5/findings_numbers.json,"D.effects[condition=target_sustained,depth=32].mean_nll_target",3.698591538394445,3.70
+\nDSelfEight,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=8].effect",-6.506522049350277e-08,\ensuremath{-}0.000
+\nDSelfEightLo,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=8].ci95[0]",-1.4517769335612384e-07,\ensuremath{-}0.000
+\nDSelfEightHi,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=8].ci95[1]",5.421551854119468e-09,0.000
+\nDSelfEightDonor,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=8].prefers_donor_answer",0,0
+\nDSelfEightOf,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=8].of_rows_clean_correct",360,360
+\nDSelfEightPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=8].two_candidate_accuracy",1.0,100.0
+\nDSelfEightNll,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=8].mean_nll_target",0.7143136049044445,0.71
+\nDSelfSixteen,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=16].effect",-8.102803454623963e-08,\ensuremath{-}0.000
+\nDSelfSixteenLo,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=16].ci95[0]",-2.091047754691935e-07,\ensuremath{-}0.000
+\nDSelfSixteenHi,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=16].ci95[1]",1.2560513107494122e-08,0.000
+\nDSelfSixteenDonor,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=16].prefers_donor_answer",0,0
+\nDSelfSixteenOf,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=16].of_rows_clean_correct",357,357
+\nDSelfSixteenPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=16].two_candidate_accuracy",0.9916666666666667,99.2
+\nDSelfSixteenNll,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=16].mean_nll_target",0.8224887046111111,0.82
+\nDSelfThirtyTwo,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=32].effect",2.3762242102896433e-08,0.000
+\nDSelfThirtyTwoLo,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=32].ci95[0]",-1.1118636768515888e-07,\ensuremath{-}0.000
+\nDSelfThirtyTwoHi,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=32].ci95[1]",1.5073970841642735e-07,0.000
+\nDSelfThirtyTwoDonor,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=32].prefers_donor_answer",0,0
+\nDSelfThirtyTwoOf,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=32].of_rows_clean_correct",357,357
+\nDSelfThirtyTwoPairAcc,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=32].two_candidate_accuracy",0.9916666666666667,99.2
+\nDSelfThirtyTwoNll,outputs/P5/findings_numbers.json,"D.effects[condition=self,depth=32].mean_nll_target",0.8276636602961112,0.83
+\nDTmR,outputs/P5/findings_numbers.json,D.target_minus_random_depth32.difference,0.00030677489003556885,0.0003
+\nDTmRLo,outputs/P5/findings_numbers.json,D.target_minus_random_depth32.ci95[0],-0.0002996446062998936,\ensuremath{-}0.0003
+\nDTmRHi,outputs/P5/findings_numbers.json,D.target_minus_random_depth32.ci95[1],0.0011388316450078038,0.0011
+\nDTmRLabel,outputs/P5/findings_numbers.json,D.target_minus_random_depth32.label,uncertain,uncertain
+\nDTmM,outputs/P5/findings_numbers.json,D.target_minus_random_matched_depth32.difference,0.00045672332521804414,0.0005
+\nDTmMLo,outputs/P5/findings_numbers.json,D.target_minus_random_matched_depth32.ci95[0],-6.121102647476187e-05,\ensuremath{-}0.0001
+\nDTmMHi,outputs/P5/findings_numbers.json,D.target_minus_random_matched_depth32.ci95[1],0.001205592024425601,0.0012
+\nDTmMLabel,outputs/P5/findings_numbers.json,D.target_minus_random_matched_depth32.label,uncertain,uncertain
+\nDNegGap,outputs/P5/findings_numbers.json,D.share_of_rows_with_negative_gap,1.0,100
+\nDDevEffect,outputs/P5/d_selection.json,effect_at_deciding_depth,0.8064034588024682,0.806
+\nDDevLo,outputs/P5/d_selection.json,ci95_over_development_families[0],0.7842948773801377,0.784
+\nDDevHi,outputs/P5/d_selection.json,ci95_over_development_families[1],0.836271247034582,0.836
+\nDDevPairs,outputs/P5/d_selection.json,pairs,40,40
+\nDCtlRandomSixteen,outputs/P5/findings_numbers.json,"D.controls[condition=random,depth=16].mean_loss_change",0.0002613792073167,0.00026
+\nDCtlRandomSixteenLo,outputs/P5/findings_numbers.json,"D.controls[condition=random,depth=16].ci95[0]",-0.00030049836782029246,\ensuremath{-}0.00030
+\nDCtlRandomSixteenHi,outputs/P5/findings_numbers.json,"D.controls[condition=random,depth=16].ci95[1]",0.0008268831360448822,0.00083
+\nDCtlRandomThirtyTwo,outputs/P5/findings_numbers.json,"D.controls[condition=random,depth=32].mean_loss_change",3.2773224690848e-05,0.00003
+\nDCtlRandomThirtyTwoLo,outputs/P5/findings_numbers.json,"D.controls[condition=random,depth=32].ci95[0]",-6.142089357438875e-05,\ensuremath{-}0.00006
+\nDCtlRandomThirtyTwoHi,outputs/P5/findings_numbers.json,"D.controls[condition=random,depth=32].ci95[1]",0.00012888786325967105,0.00013
+\nDCtlMatchedSixteen,outputs/P5/findings_numbers.json,"D.controls[condition=random_matched,depth=16].mean_loss_change",0.000851385502546,0.00085
+\nDCtlMatchedSixteenLo,outputs/P5/findings_numbers.json,"D.controls[condition=random_matched,depth=16].ci95[0]",-0.0006402891893577499,\ensuremath{-}0.00064
+\nDCtlMatchedSixteenHi,outputs/P5/findings_numbers.json,"D.controls[condition=random_matched,depth=16].ci95[1]",0.002351539821274396,0.00235
+\nDCtlMatchedThirtyTwo,outputs/P5/findings_numbers.json,"D.controls[condition=random_matched,depth=32].mean_loss_change",5.0857871218430024e-05,0.00005
+\nDCtlMatchedThirtyTwoLo,outputs/P5/findings_numbers.json,"D.controls[condition=random_matched,depth=32].ci95[0]",-6.007057838678375e-05,\ensuremath{-}0.00006
+\nDCtlMatchedThirtyTwoHi,outputs/P5/findings_numbers.json,"D.controls[condition=random_matched,depth=32].ci95[1]",0.00015734726012604357,0.00016
+\nDCtlTargetSixteen,outputs/P5/findings_numbers.json,"D.controls[condition=target,depth=16].mean_loss_change",3.068244738400005e-05,0.0000
+\nDCtlTargetSixteenLo,outputs/P5/findings_numbers.json,"D.controls[condition=target,depth=16].ci95[0]",-0.001693012443174825,\ensuremath{-}0.0017
+\nDCtlTargetSixteenHi,outputs/P5/findings_numbers.json,"D.controls[condition=target,depth=16].ci95[1]",0.0019295194385117486,0.0019
+\nDCtlTargetThirtyTwo,outputs/P5/findings_numbers.json,"D.controls[condition=target,depth=32].mean_loss_change",7.377312906499993e-06,0.0000
+\nDCtlTargetThirtyTwoLo,outputs/P5/findings_numbers.json,"D.controls[condition=target,depth=32].ci95[0]",-0.00012431446740145997,\ensuremath{-}0.0001
+\nDCtlTargetThirtyTwoHi,outputs/P5/findings_numbers.json,"D.controls[condition=target,depth=32].ci95[1]",0.000122961026596585,0.0001
+\nDCtlSustainedSixteen,outputs/P5/findings_numbers.json,"D.controls[condition=target_sustained,depth=16].mean_loss_change",0.0196589353291,0.0197
+\nDCtlSustainedSixteenLo,outputs/P5/findings_numbers.json,"D.controls[condition=target_sustained,depth=16].ci95[0]",0.006093550474779752,0.0061
+\nDCtlSustainedSixteenHi,outputs/P5/findings_numbers.json,"D.controls[condition=target_sustained,depth=16].ci95[1]",0.03422559428376849,0.0342
+\nDCtlSustainedThirtyTwo,outputs/P5/findings_numbers.json,"D.controls[condition=target_sustained,depth=32].mean_loss_change",0.02127351318435,0.0213
+\nDCtlSustainedThirtyTwoLo,outputs/P5/findings_numbers.json,"D.controls[condition=target_sustained,depth=32].ci95[0]",0.00705074685669225,0.0071
+\nDCtlSustainedThirtyTwoHi,outputs/P5/findings_numbers.json,"D.controls[condition=target_sustained,depth=32].ci95[1]",0.03706029474235299,0.0371
+\nDCtlFullSixteen,outputs/P5/findings_numbers.json,"D.controls[condition=full,depth=16].mean_loss_change",0.00984837713325,0.0098
+\nDCtlFullSixteenLo,outputs/P5/findings_numbers.json,"D.controls[condition=full,depth=16].ci95[0]",0.0009050994575287498,0.0009
+\nDCtlFullSixteenHi,outputs/P5/findings_numbers.json,"D.controls[condition=full,depth=16].ci95[1]",0.020092282506382498,0.0201
+\nDCtlFullThirtyTwo,outputs/P5/findings_numbers.json,"D.controls[condition=full,depth=32].mean_loss_change",0.0047285652351161,0.0047
+\nDCtlFullThirtyTwoLo,outputs/P5/findings_numbers.json,"D.controls[condition=full,depth=32].ci95[0]",-0.00036163722464134735,\ensuremath{-}0.0004
+\nDCtlFullThirtyTwoHi,outputs/P5/findings_numbers.json,"D.controls[condition=full,depth=32].ci95[1]",0.01451733173876447,0.0145
+\nDSustainShare,outputs/P5/findings_numbers.json,D.fade.target_sustained.share_remaining,0.8590894874839637,86
+\nSRuns,outputs/P5/findings_numbers.json,settling.runs,360,360
+\nSNon,outputs/P5/findings_numbers.json,settling.non_settling,32,32
+\nSShare,outputs/P5/findings_numbers.json,settling.share_non_settling,0.08888888888888889,8.9
+\nSShareLo,outputs/P5/findings_numbers.json,settling.ci95[0],0.022222222222222223,2.2
+\nSShareHi,outputs/P5/findings_numbers.json,settling.ci95[1],0.18888888888888888,18.9
+\nSStepMedian,outputs/P5/findings_numbers.json,settling.step64_quantiles_5_50_95_max[1],2.4174192700000002e-05,2.4\times 10^{-5}
+\nSStepMax,outputs/P5/findings_numbers.json,settling.step64_quantiles_5_50_95_max[3],0.0481801592,0.048
+\nSYNon,outputs/P5/findings_numbers.json,settling.outcome_y.non_settling_mean,-0.06248846532187499,\ensuremath{-}0.0625
+\nSYSet,outputs/P5/findings_numbers.json,settling.outcome_y.settling_mean,-0.11831256918597563,\ensuremath{-}0.1183
+\nSAbsNon,outputs/P5/findings_numbers.json,settling.abs_nll64_minus_nll32.non_settling_mean,0.038322274381249986,0.038
+\nSAbsSet,outputs/P5/findings_numbers.json,settling.abs_nll64_minus_nll32.settling_mean,0.012850686143597556,0.013
+\nSAbsDiff,outputs/P5/findings_numbers.json,settling.abs_nll64_minus_nll32.difference,0.02547158823765243,0.025
+\nSAbsDiffLo,outputs/P5/findings_numbers.json,settling.abs_nll64_minus_nll32.ci95[0],-0.003203556412739239,\ensuremath{-}0.003
+\nSAbsDiffHi,outputs/P5/findings_numbers.json,settling.abs_nll64_minus_nll32.ci95[1],0.2045199637634866,0.205
+\nSStepNon,outputs/P5/findings_numbers.json,settling.step64.non_settling_mean,0.017167622670406252,0.0172
+\nSStepSet,outputs/P5/findings_numbers.json,settling.step64.settling_mean,0.0006899003139438111,0.00069
+\nSStepDiffLo,outputs/P5/findings_numbers.json,settling.step64.ci95[0],0.01101207041302113,0.011
+\nSStepDiffHi,outputs/P5/findings_numbers.json,settling.step64.ci95[1],0.024121853400662037,0.024
+\nSYDiffLo,outputs/P5/findings_numbers.json,settling.outcome_y.ci95[0],-1.1109960403949815,\ensuremath{-}1.1110
+\nSYDiffHi,outputs/P5/findings_numbers.json,settling.outcome_y.ci95[1],0.429796936166429,0.4298
+\nPRuns,outputs/P6/positions_summary.json,runs,360,360
+\nPNon,outputs/P6/positions_summary.json,non_settling.runs,32,32
+\nPNonOrigin,outputs/P6/positions_summary.json,non_settling.with_a_first_unsettled_position,32,32
+\nPNonShared,outputs/P6/positions_summary.json,non_settling.first_unsettled_position_in_shared_prefix,22,22
+\nPNonLast,outputs/P6/positions_summary.json,non_settling.first_unsettled_position_is_last_position,4,4
+\nPNonAlt,outputs/P6/positions_summary.json,non_settling.first_unsettled_position_alternates,29,29
+\nPNonAllLater,outputs/P6/positions_summary.json,non_settling.every_later_position_also_unsettled,21,21
+\nPSus,outputs/P6/positions_summary.json,sustained_alternation.runs_with_such_a_position,36,36
+\nPSusNon,outputs/P6/positions_summary.json,sustained_alternation.of_them_non_settling,29,29
+\nPSusPrompts,outputs/P6/positions_summary.json,sustained_alternation.prompts,12,12
+\nPSusAllSeeds,outputs/P6/positions_summary.json,sustained_alternation.prompts_with_all_three_seeds,12,12
+\nPSusSamePlace,outputs/P6/positions_summary.json,sustained_alternation.prompts_with_the_same_first_position_in_every_such_seed,10,10
+\nPSetUnsettled,outputs/P6/positions_summary.json,settling.with_an_unsettled_position,6,6
+\nPPairGap,outputs/P6/positions_summary.json,checks.largest relative difference between the prompts of a pair before their first different token,0.0,0
+\nPRerunGap,outputs/P6/positions_summary.json,checks.largest relative difference of whole-prefix steps from P4,4.676055195550616e-09,4.7\times 10^{-9}
+\nGVarTrainTwo,outputs/P6/geometry_summary.json,variance explained by number of components.training.2,0.16994116736425616,17.0
+\nGVarHeldTwo,outputs/P6/geometry_summary.json,variance explained by number of components.held-out.2,0.058147157848709954,5.8
+\nGVarTrainTen,outputs/P6/geometry_summary.json,variance explained by number of components.training.10,0.5208965486321113,52.1
+\nGVarHeldTen,outputs/P6/geometry_summary.json,variance explained by number of components.held-out.10,0.18729861895801878,18.7
+\nGVarTrainFifty,outputs/P6/geometry_summary.json,variance explained by number of components.training.50,0.8593737390704064,85.9
+\nGVarHeldFifty,outputs/P6/geometry_summary.json,variance explained by number of components.held-out.50,0.3501120368378386,35.0
+\nGTrainRuns,outputs/P6/geometry_summary.json,counts.training traces,600,600
+\nGHeldRuns,outputs/P6/geometry_summary.json,counts.held-out traces,360,360
+\nGRankFinalTwo,outputs/P6/geometry_summary.json,spearman of original and projected distance to final state.2,0.9790939109609539,0.979
+\nGRankPromptsTwo,outputs/P6/geometry_summary.json,spearman of original and projected distances between prompts at loop 32.2,0.3649478999094778,0.365
+\nGRatioThirtyTwoTwo,outputs/P6/geometry_summary.json,"median projected over original distance to final state, by components then loop.2.32",0.06982053957884529,0.07
+\nGRankFinalTen,outputs/P6/geometry_summary.json,spearman of original and projected distance to final state.10,0.9911114253084214,0.991
+\nGRankPromptsTen,outputs/P6/geometry_summary.json,spearman of original and projected distances between prompts at loop 32.10,0.4698173203221413,0.470
+\nGRatioThirtyTwoTen,outputs/P6/geometry_summary.json,"median projected over original distance to final state, by components then loop.10.32",0.1599350578679568,0.16
+\nGOverlapA,outputs/P6/geometry_summary.json,state changes.overlap between seeds.11 and 23,0.9251911928555165,0.925
+\nGOverlapB,outputs/P6/geometry_summary.json,state changes.overlap between seeds.11 and 47,0.9269797597949576,0.927
+\nGOverlapC,outputs/P6/geometry_summary.json,state changes.overlap between seeds.23 and 47,0.8791020053520662,0.879
+\nGOverlapRandom,outputs/P6/geometry_summary.json,state changes.overlap of seed 11 subspace with random subspaces.mean,0.0019511111435108902,0.0020
+\nGChangeShare,outputs/P6/geometry_summary.json,state changes.share of held-out change energy in the training seed 11 subspace,0.17313893199763386,17.3
+\nGChangeShareRandom,outputs/P6/geometry_summary.json,state changes.share of held-out change energy in a random subspace (mean),0.0019095048356639701,0.19
+\nGOverlapPca,outputs/P6/geometry_summary.json,state changes.overlap of seed 11 subspace with the first 10 principal components,0.02233746141151629,0.022
+\nGPcRed,outputs/P6/geometry_summary.json,predictive check.error reduction from pcs (positive means they help),0.004451791967244267,0.0045
+\nGPcLo,outputs/P6/geometry_summary.json,predictive check.95 percent interval of the reduction[0],-0.009365830869922107,\ensuremath{-}0.0094
+\nGPcHi,outputs/P6/geometry_summary.json,predictive check.95 percent interval of the reduction[1],0.01854555643304378,0.0185
+\nGPcLabel,outputs/P6/geometry_summary.json,predictive check.label,uncertain,uncertain
+\nTRuns,outputs/P6/topology_summary.json,counts.traces,360,360
+\nTSettling,outputs/P6/topology_summary.json,counts.settling,328,328
+\nTNon,outputs/P6/topology_summary.json,counts.non_settling,32,32
+\nTOutAll,outputs/P6/topology_summary.json,main_null.all.n_exceeding_all_null_clouds,0,0
+\nTOutAllN,outputs/P6/topology_summary.json,main_null.all.count,360,360
+\nTOutAllShare,outputs/P6/topology_summary.json,main_null.all.share_exceeding_all_null_clouds,0.0,0.0
+\nTOutAllLo,outputs/P6/topology_summary.json,main_null.all.share_ci95_over_families[0],0.0,0.0
+\nTOutAllHi,outputs/P6/topology_summary.json,main_null.all.share_ci95_over_families[1],0.0,0.0
+\nTOutAllExpect,outputs/P6/topology_summary.json,main_null.all.expectation_no_loop_beyond_null,met,met
+\nTMedianAll,outputs/P6/topology_summary.json,main_null.all.median_max_h1,2.4311339075211436e-06,2.4\times 10^{-6}
+\nTLargestAll,outputs/P6/topology_summary.json,main_null.all.largest_max_h1,0.013953223824501038,0.014
+\nTNullMedianAll,outputs/P6/topology_summary.json,main_null.all.median_null_max_h1,0.04113461822271347,0.041
+\nTOutSet,outputs/P6/topology_summary.json,main_null.settling.n_exceeding_all_null_clouds,0,0
+\nTOutSetN,outputs/P6/topology_summary.json,main_null.settling.count,328,328
+\nTOutSetShare,outputs/P6/topology_summary.json,main_null.settling.share_exceeding_all_null_clouds,0.0,0.0
+\nTOutSetLo,outputs/P6/topology_summary.json,main_null.settling.share_ci95_over_families[0],0.0,0.0
+\nTOutSetHi,outputs/P6/topology_summary.json,main_null.settling.share_ci95_over_families[1],0.0,0.0
+\nTOutSetExpect,outputs/P6/topology_summary.json,main_null.settling.expectation_no_loop_beyond_null,met,met
+\nTMedianSet,outputs/P6/topology_summary.json,main_null.settling.median_max_h1,2.078611942124553e-06,2.1\times 10^{-6}
+\nTLargestSet,outputs/P6/topology_summary.json,main_null.settling.largest_max_h1,0.013953223824501038,0.014
+\nTNullMedianSet,outputs/P6/topology_summary.json,main_null.settling.median_null_max_h1,0.04112335294485092,0.041
+\nTOutNon,outputs/P6/topology_summary.json,main_null.non_settling.n_exceeding_all_null_clouds,0,0
+\nTOutNonN,outputs/P6/topology_summary.json,main_null.non_settling.count,32,32
+\nTOutNonShare,outputs/P6/topology_summary.json,main_null.non_settling.share_exceeding_all_null_clouds,0.0,0.0
+\nTOutNonLo,outputs/P6/topology_summary.json,main_null.non_settling.share_ci95_over_families[0],0.0,0.0
+\nTOutNonHi,outputs/P6/topology_summary.json,main_null.non_settling.share_ci95_over_families[1],0.0,0.0
+\nTOutNonExpect,outputs/P6/topology_summary.json,main_null.non_settling.expectation_no_loop_beyond_null,met,met
+\nTMedianNon,outputs/P6/topology_summary.json,main_null.non_settling.median_max_h1,0.0005724550283048302,5.7\times 10^{-4}
+\nTLargestNon,outputs/P6/topology_summary.json,main_null.non_settling.largest_max_h1,0.011733731720596552,0.012
+\nTNullMedianNon,outputs/P6/topology_summary.json,main_null.non_settling.median_null_max_h1,0.0412864089012146,0.041
+\nTLateN,outputs/P6/topology_summary.json,late_window_null_resolved_only.all.count,192,192
+\nTLateOut,outputs/P6/topology_summary.json,late_window_null_resolved_only.all.n_exceeding_all_null_clouds,20,20
+\nTLateShare,outputs/P6/topology_summary.json,late_window_null_resolved_only.all.share_exceeding_all_null_clouds,0.10416666666666667,10.4
+\nTLateLo,outputs/P6/topology_summary.json,late_window_null_resolved_only.all.share_ci95_over_families[0],0.0,0.0
+\nTLateHi,outputs/P6/topology_summary.json,late_window_null_resolved_only.all.share_ci95_over_families[1],0.24316118573413603,24.3
+\nTLateSetN,outputs/P6/topology_summary.json,late_window_null_resolved_only.settling.count,160,160
+\nTLateSetOut,outputs/P6/topology_summary.json,late_window_null_resolved_only.settling.n_exceeding_all_null_clouds,7,7
+\nTLateSetShare,outputs/P6/topology_summary.json,late_window_null_resolved_only.settling.share_exceeding_all_null_clouds,0.04375,4.4
+\nTLateSetLo,outputs/P6/topology_summary.json,late_window_null_resolved_only.settling.share_ci95_over_families[0],0.0,0.0
+\nTLateSetHi,outputs/P6/topology_summary.json,late_window_null_resolved_only.settling.share_ci95_over_families[1],0.12346315387552496,12.3
+\nTLateSetLargest,outputs/P6/topology_summary.json,late_window_null_resolved_only.settling.largest_max_h1,0.2723812311887741,0.27
+\nTLateNonN,outputs/P6/topology_summary.json,late_window_null_resolved_only.non_settling.count,32,32
+\nTLateNonOut,outputs/P6/topology_summary.json,late_window_null_resolved_only.non_settling.n_exceeding_all_null_clouds,13,13
+\nTLateNonShare,outputs/P6/topology_summary.json,late_window_null_resolved_only.non_settling.share_exceeding_all_null_clouds,0.40625,40.6
+\nTLateNonLo,outputs/P6/topology_summary.json,late_window_null_resolved_only.non_settling.share_ci95_over_families[0],0.0,0.0
+\nTLateNonHi,outputs/P6/topology_summary.json,late_window_null_resolved_only.non_settling.share_ci95_over_families[1],0.65,65.0
+\nTLateNonLargest,outputs/P6/topology_summary.json,late_window_null_resolved_only.non_settling.largest_max_h1,0.43651221692562103,0.44
+\nTAltNon,outputs/P6/topology_summary.json,alternation.non_settling.n_alternating_resolved,29,29
+\nTAltNonResolved,outputs/P6/topology_summary.json,alternation.non_settling.with_resolved_steps,32,32
+\nTAltNonMedian,outputs/P6/topology_summary.json,alternation.non_settling.median_index_resolved,-0.9990805575890781,\ensuremath{-}0.999
+\nTAltSet,outputs/P6/topology_summary.json,alternation.settling.n_alternating_resolved,18,18
+\nTAltSetResolved,outputs/P6/topology_summary.json,alternation.settling.with_resolved_steps,31,31
+\nTAltExpect,outputs/P6/topology_summary.json,alternation.expectation_non_settling_runs_alternate,met,met
+\nTCalCircle,outputs/P6/topology_summary.json,calibration.circle.max_h1,0.7385765612125397,0.739
+\nTCalContraction,outputs/P6/topology_summary.json,calibration.contraction.max_h1,0.0,0.000
+\nTCalSpiral,outputs/P6/topology_summary.json,calibration.spiral.max_h1,0.00040382915176451206,0.0004
+\nTCalPeriodFour,outputs/P6/topology_summary.json,calibration.period4.max_h1,0.23514431715011597,0.235
+\nERho,outputs/P6/edit_summary.json,rho,0.0005,5\times 10^{-4}
+\nEAdapterNorm,outputs/P6/edit_summary.json,adapter_norm,22.684844970703125,22.68
+\nEEditNorm,outputs/P6/edit_summary.json,edit_norms.targeted,0.011342422105371952,0.0113
+\nETargetTop,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth32.difference,0.06666666666666667,0.0667
+\nETargetTopLo,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth32.ci95[0],0.008333333333333333,0.0083
+\nETargetTopHi,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth32.ci95[1],0.13333333333333333,0.1333
+\nETargetNll,outputs/P6/edit_summary.json,conditions.targeted.ioi_nll_depth32.difference,-0.21624121766005583,\ensuremath{-}0.2162
+\nETargetNllLo,outputs/P6/edit_summary.json,conditions.targeted.ioi_nll_depth32.ci95[0],-0.32940390865278874,\ensuremath{-}0.3294
+\nETargetNllHi,outputs/P6/edit_summary.json,conditions.targeted.ioi_nll_depth32.ci95[1],-0.11747917817306856,\ensuremath{-}0.1175
+\nETargetCtl,outputs/P6/edit_summary.json,conditions.targeted.control_loss_change_depth32.difference,0.0014969671102375904,0.0015
+\nETargetCtlLo,outputs/P6/edit_summary.json,conditions.targeted.control_loss_change_depth32.ci95[0],-0.0013804248264698395,\ensuremath{-}0.0014
+\nETargetCtlHi,outputs/P6/edit_summary.json,conditions.targeted.control_loss_change_depth32.ci95[1],0.004545711959583216,0.0045
+\nETargetAmp,outputs/P6/edit_summary.json,conditions.targeted.log10_amplification_change_depth32.difference,0.031969231990242986,0.032
+\nETargetAmpLo,outputs/P6/edit_summary.json,conditions.targeted.log10_amplification_change_depth32.ci95[0],-0.023064485958300657,\ensuremath{-}0.023
+\nETargetAmpHi,outputs/P6/edit_summary.json,conditions.targeted.log10_amplification_change_depth32.ci95[1],0.09556279737562484,0.096
+\nERandomTop,outputs/P6/edit_summary.json,conditions.random.ioi_top_correct_depth32.difference,0.0,0.0000
+\nERandomTopLo,outputs/P6/edit_summary.json,conditions.random.ioi_top_correct_depth32.ci95[0],0.0,0.0000
+\nERandomTopHi,outputs/P6/edit_summary.json,conditions.random.ioi_top_correct_depth32.ci95[1],0.0,0.0000
+\nERandomNll,outputs/P6/edit_summary.json,conditions.random.ioi_nll_depth32.difference,0.00017205857853053768,0.0002
+\nERandomNllLo,outputs/P6/edit_summary.json,conditions.random.ioi_nll_depth32.ci95[0],-0.0001436327409468201,\ensuremath{-}0.0001
+\nERandomNllHi,outputs/P6/edit_summary.json,conditions.random.ioi_nll_depth32.ci95[1],0.0006890864574622124,0.0007
+\nERandomCtl,outputs/P6/edit_summary.json,conditions.random.control_loss_change_depth32.difference,5.025662109725326e-05,0.0001
+\nERandomCtlLo,outputs/P6/edit_summary.json,conditions.random.control_loss_change_depth32.ci95[0],-2.6630440572046717e-05,\ensuremath{-}0.0000
+\nERandomCtlHi,outputs/P6/edit_summary.json,conditions.random.control_loss_change_depth32.ci95[1],0.00012106082722915784,0.0001
+\nERandomAmp,outputs/P6/edit_summary.json,conditions.random.log10_amplification_change_depth32.difference,-7.87737457718821e-05,\ensuremath{-}0.000
+\nERandomAmpLo,outputs/P6/edit_summary.json,conditions.random.log10_amplification_change_depth32.ci95[0],-0.0029628829721330763,\ensuremath{-}0.003
+\nERandomAmpHi,outputs/P6/edit_summary.json,conditions.random.log10_amplification_change_depth32.ci95[1],0.003074178302257809,0.003
+\nERandSubTop,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.ioi_top_correct_depth32.difference,0.058333333333333334,0.0583
+\nERandSubTopLo,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.ioi_top_correct_depth32.ci95[0],0.016666666666666666,0.0167
+\nERandSubTopHi,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.ioi_top_correct_depth32.ci95[1],0.10833333333333334,0.1083
+\nERandSubNll,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.ioi_nll_depth32.difference,-0.14015290651865087,\ensuremath{-}0.1402
+\nERandSubNllLo,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.ioi_nll_depth32.ci95[0],-0.22542249036193704,\ensuremath{-}0.2254
+\nERandSubNllHi,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.ioi_nll_depth32.ci95[1],-0.0712877161128544,\ensuremath{-}0.0713
+\nERandSubCtl,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.control_loss_change_depth32.difference,0.0025146606650624046,0.0025
+\nERandSubCtlLo,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.control_loss_change_depth32.ci95[0],-0.0003894310089076838,\ensuremath{-}0.0004
+\nERandSubCtlHi,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.control_loss_change_depth32.ci95[1],0.005419006379429096,0.0054
+\nERandSubAmp,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.log10_amplification_change_depth32.difference,0.032074389023770494,0.032
+\nERandSubAmpLo,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.log10_amplification_change_depth32.ci95[0],0.008774940814631597,0.009
+\nERandSubAmpHi,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.log10_amplification_change_depth32.ci95[1],0.062042124361568064,0.062
+\nETopBase,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth32.base,0.8666666666666667,86.7
+\nETopEdited,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth32.edited,0.9333333333333333,93.3
+\nENllBase,outputs/P6/edit_summary.json,conditions.targeted.ioi_nll_depth32.base,0.8276640518187528,0.828
+\nENllEdited,outputs/P6/edit_summary.json,conditions.targeted.ioi_nll_depth32.edited,0.6114228341586969,0.611
+\nETopN,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth32.n,360,360
+\nECtlN,outputs/P6/edit_summary.json,conditions.targeted.control_loss_change_depth32.n,100,100
+\nETvRTop,outputs/P6/edit_summary.json,targeted_vs_random.ioi_top_correct_depth32.difference,0.06666666666666667,0.0667
+\nETvRTopLo,outputs/P6/edit_summary.json,targeted_vs_random.ioi_top_correct_depth32.ci95[0],0.008333333333333333,0.0083
+\nETvRTopHi,outputs/P6/edit_summary.json,targeted_vs_random.ioi_top_correct_depth32.ci95[1],0.13333333333333333,0.1333
+\nETvRNll,outputs/P6/edit_summary.json,targeted_vs_random.ioi_nll_depth32.difference,-0.21641327623858636,\ensuremath{-}0.2164
+\nETvRNllLo,outputs/P6/edit_summary.json,targeted_vs_random.ioi_nll_depth32.ci95[0],-0.32997018714338217,\ensuremath{-}0.3300
+\nETvRNllHi,outputs/P6/edit_summary.json,targeted_vs_random.ioi_nll_depth32.ci95[1],-0.11743243630078509,\ensuremath{-}0.1174
+\nETvSTop,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_top_correct_depth32.difference,0.008333333333333333,0.0083
+\nETvSTopLo,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_top_correct_depth32.ci95[0],-0.016666666666666666,\ensuremath{-}0.0167
+\nETvSTopHi,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_top_correct_depth32.ci95[1],0.041666666666666664,0.0417
+\nETvSNll,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_nll_depth32.difference,-0.07608831114140494,\ensuremath{-}0.0761
+\nETvSNllLo,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_nll_depth32.ci95[0],-0.11960840216023746,\ensuremath{-}0.1196
+\nETvSNllHi,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_nll_depth32.ci95[1],-0.038453305830258716,\ensuremath{-}0.0385
+\nETargetMet,outputs/P6/edit_summary.json,frozen_criteria.target_met,True,met
+\nEPreserveMet,outputs/P6/edit_summary.json,frozen_criteria.preservation_met,True,met
+\nEBothMet,outputs/P6/edit_summary.json,frozen_criteria.both_criteria_met,True,yes
+\nEBeatsRandom,outputs/P6/edit_summary.json,frozen_criteria.beats_random,True,yes
+\nEBeatsRandSub,outputs/P6/edit_summary.json,frozen_criteria.beats_random_subspace_gradient,False,no
+\nESelective,outputs/P6/edit_summary.json,frozen_criteria.selective_improvement,True,yes
+\nEAttributed,outputs/P6/edit_summary.json,frozen_criteria.attributed_to_selected_subspace,False,no
+\nETargetTopEight,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth8.difference,0.07222222222222222,0.0722
+\nETargetTopEightLo,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth8.ci95[0],0.013888888888888888,0.0139
+\nETargetTopEightHi,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth8.ci95[1],0.15833333333333333,0.1583
+\nETopEightBase,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth8.base,0.9138888888888889,91.4
+\nETopEightEdited,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth8.edited,0.9861111111111112,98.6
+\nETargetTopSixteen,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth16.difference,0.09166666666666666,0.0917
+\nETargetTopSixteenLo,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth16.ci95[0],0.02479166666666668,0.0248
+\nETargetTopSixteenHi,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth16.ci95[1],0.19166666666666668,0.1917
+\nETopSixteenBase,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth16.base,0.8416666666666667,84.2
+\nETopSixteenEdited,outputs/P6/edit_summary.json,conditions.targeted.ioi_top_correct_depth16.edited,0.9333333333333333,93.3
+\nEPairThirtyTwoBase,outputs/P6/edit_summary.json,conditions.targeted.ioi_pair_correct_depth32.base,0.9916666666666667,99.2
+\nEPairThirtyTwoEdited,outputs/P6/edit_summary.json,conditions.targeted.ioi_pair_correct_depth32.edited,1.0,100.0
+\nETargetAmpSixteen,outputs/P6/edit_summary.json,conditions.targeted.log10_amplification_change_depth16.difference,-0.001626274310089512,\ensuremath{-}0.002
+\nETargetAmpSixteenLo,outputs/P6/edit_summary.json,conditions.targeted.log10_amplification_change_depth16.ci95[0],-0.014350994378536996,\ensuremath{-}0.014
+\nETargetAmpSixteenHi,outputs/P6/edit_summary.json,conditions.targeted.log10_amplification_change_depth16.ci95[1],0.010871111868687066,0.011
+\nERandSubAmpSixteen,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.log10_amplification_change_depth16.difference,0.0035863402412133812,0.004
+\nERandSubAmpSixteenLo,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.log10_amplification_change_depth16.ci95[0],-0.0019835588682288238,\ensuremath{-}0.002
+\nERandSubAmpSixteenHi,outputs/P6/edit_summary.json,conditions.random_subspace_gradient.log10_amplification_change_depth16.ci95[1],0.010434380317737678,0.010
+\nETvSTopEight,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_top_correct_depth8.difference,0.03611111111111111,0.0361
+\nETvSTopEightLo,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_top_correct_depth8.ci95[0],0.008333333333333333,0.0083
+\nETvSTopEightHi,outputs/P6/edit_summary.json,targeted_vs_random_subspace_gradient.ioi_top_correct_depth8.ci95[1],0.07222222222222222,0.0722
+\nERandomAmpSixteen,outputs/P6/edit_summary.json,conditions.random.log10_amplification_change_depth16.difference,0.00018410368947737208,0.0002
+\nERandomAmpSixteenLo,outputs/P6/edit_summary.json,conditions.random.log10_amplification_change_depth16.ci95[0],8.981550888497362e-05,0.0001
+\nERandomAmpSixteenHi,outputs/P6/edit_summary.json,conditions.random.log10_amplification_change_depth16.ci95[1],0.0002750897337389663,0.0003
+\nTLateWinOut,outputs/P6/topology_summary.json,late_window_null.all.n_exceeding_all_null_clouds,20,20
+\nTLateWinN,outputs/P6/topology_summary.json,late_window_null.all.count,360,360
+\nTLateWinSetOut,outputs/P6/topology_summary.json,late_window_null.settling.n_exceeding_all_null_clouds,7,7
+\nTLateWinSetN,outputs/P6/topology_summary.json,late_window_null.settling.count,328,328
+\nTSeedOutA,outputs/P6/topology_summary.json,by_seed.11.all.n_exceeding_all_null_clouds,0,0
+\nTSeedOutB,outputs/P6/topology_summary.json,by_seed.23.all.n_exceeding_all_null_clouds,0,0
+\nTSeedOutC,outputs/P6/topology_summary.json,by_seed.47.all.n_exceeding_all_null_clouds,0,0
+\nTVarEveryTwoLargest,outputs/P6/topology_summary.json,variants_max_h1.every2.all.max,0.009794141165912151,0.010
+\nTVarEveryTwoMedian,outputs/P6/topology_summary.json,variants_max_h1.every2.all.median,0.0,0.0\times 10^{0}
+\nTVarFromNineLargest,outputs/P6/topology_summary.json,variants_max_h1.from9.all.max,0.06031912565231323,0.060
+\nTVarFromNineMedian,outputs/P6/topology_summary.json,variants_max_h1.from9.all.median,1.1053583875764161e-05,1.1\times 10^{-5}
+\nTVarMedianScaleLargest,outputs/P6/topology_summary.json,variants_max_h1.median.all.max,0.30927538871765137,0.309
+\nTVarMedianScaleMedian,outputs/P6/topology_summary.json,variants_max_h1.median.all.median,8.77708662301302e-05,8.8\times 10^{-5}
+\nTVarPcaLargest,outputs/P6/topology_summary.json,variants_max_h1.pca10.all.max,0.021849989891052246,0.022
+\nTVarPcaMedian,outputs/P6/topology_summary.json,variants_max_h1.pca10.all.median,0.0001041823998093605,1.0\times 10^{-4}
+\nTVarFullLargest,outputs/P6/topology_summary.json,variants_max_h1.full.all.max,0.013953223824501038,0.014
+\nTNullLargestAll,outputs/P6/topology_summary.json,main_null.all.largest_null_max_h1,0.1175207793712616,0.118
+\nERollbackBit,outputs/P6/edit_summary.json,rollback.weights_restored_bit_for_bit,True,yes
+\nERollbackRows,outputs/P6/edit_summary.json,rollback.baseline_rows_recomputed,1080,"1,080"
+\nERollbackDiff,outputs/P6/edit_summary.json,rollback.largest_nll_difference_after_rollback,0.0,0
+\nRSeed,outputs/P6/edit_replication.json,seed,71,71
+\nRReplicated,outputs/P6/edit_replication.json,replicated,True,yes
+\nRTargetMet,outputs/P6/edit_replication.json,verdicts.target_met,True,met
+\nRPreserveMet,outputs/P6/edit_replication.json,verdicts.preservation_met,True,met
+\nRTop,outputs/P6/edit_replication.json,targeted.ioi_top_correct_depth32.difference,0.06666666666666667,0.0667
+\nRTopLo,outputs/P6/edit_replication.json,targeted.ioi_top_correct_depth32.ci95[0],0.008333333333333333,0.0083
+\nRTopHi,outputs/P6/edit_replication.json,targeted.ioi_top_correct_depth32.ci95[1],0.13333333333333333,0.1333
+\nRNll,outputs/P6/edit_replication.json,targeted.ioi_nll_depth32.difference,-0.2171172506190081,\ensuremath{-}0.2171
+\nRNllLo,outputs/P6/edit_replication.json,targeted.ioi_nll_depth32.ci95[0],-0.3315100377463687,\ensuremath{-}0.3315
+\nRNllHi,outputs/P6/edit_replication.json,targeted.ioi_nll_depth32.ci95[1],-0.1175787425654981,\ensuremath{-}0.1176
+\nFreshIdentical,outputs/P6/edit_rollback.json,identical,True,yes
+\nFreshRows,outputs/P6/edit_rollback.json,rows_compared,1080,"1,080"
+\nFreshDiff,outputs/P6/edit_rollback.json,largest_nll_difference,0.0,0
+\nSelRho,outputs/P6/edit_selection.json,rho,0.0005,5\times 10^{-4}
+\nSelSubspace,outputs/P5/d_selection.json,candidate,pca64,pca64
+\nSelEffect,outputs/P5/d_selection.json,effect_at_deciding_depth,0.8064034588024682,0.806
+\nSelDecidedBy,outputs/P5/d_selection.json,decided_by,effect_depth8,effect\_depth8
+\nGradShare,outputs/P6/edit_gradient.json,share_of_gradient_norm_in_subspace,0.1727334066491782,17.3
+\nGradShareRandom,outputs/P6/edit_gradient.json,share_in_random_subspace,0.11342476057379638,11.3
+\nGradTrainLoss,outputs/P6/edit_gradient.json,training_loss_depth32,0.8413571853935718,0.841
+\nAFvCAbs,outputs/P5/findings_numbers.json,A.state_fixed_vs_conf.reduction: absolute value,0.011335397991505625,0.01134
+\nDepthPairFour,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=4; column=value,0.908333,90.8
+\nDepthPairFourLo,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=4; column=ci_low,0.85,85.0
+\nDepthPairFourHi,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=4; column=ci_high,0.958333,95.8
+\nDepthTopFour,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=4; column=value,0.533333,53.3
+\nDepthTopFourLo,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=4; column=ci_low,0.330556,33.1
+\nDepthTopFourHi,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=4; column=ci_high,0.727778,72.8
+\nDepthNllFour,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=4; column=value,1.83525,1.835
+\nDepthNllFourLo,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=4; column=ci_low,1.24187,1.242
+\nDepthNllFourHi,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=4; column=ci_high,2.46071,2.461
+\nDepthPairEight,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=8; column=value,1,100.0
+\nDepthPairEightLo,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=8; column=ci_low,1,100.0
+\nDepthPairEightHi,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=8; column=ci_high,1,100.0
+\nDepthTopEight,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=8; column=value,0.913889,91.4
+\nDepthTopEightLo,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=8; column=ci_low,0.822222,82.2
+\nDepthTopEightHi,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=8; column=ci_high,0.977847,97.8
+\nDepthNllEight,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=8; column=value,0.714314,0.714
+\nDepthNllEightLo,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=8; column=ci_low,0.463545,0.464
+\nDepthNllEightHi,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=8; column=ci_high,0.990256,0.990
+\nDepthPairSixteen,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=16; column=value,0.991667,99.2
+\nDepthPairSixteenLo,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=16; column=ci_low,0.975,97.5
+\nDepthPairSixteenHi,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=16; column=ci_high,1,100.0
+\nDepthTopSixteen,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=16; column=value,0.841667,84.2
+\nDepthTopSixteenLo,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=16; column=ci_low,0.691667,69.2
+\nDepthTopSixteenHi,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=16; column=ci_high,0.966667,96.7
+\nDepthNllSixteen,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=16; column=value,0.822489,0.822
+\nDepthNllSixteenLo,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=16; column=ci_low,0.456518,0.457
+\nDepthNllSixteenHi,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=16; column=ci_high,1.26424,1.264
+\nDepthPairThirtyTwo,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=32; column=value,0.991667,99.2
+\nDepthPairThirtyTwoLo,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=32; column=ci_low,0.975,97.5
+\nDepthPairThirtyTwoHi,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=32; column=ci_high,1,100.0
+\nDepthTopThirtyTwo,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=32; column=value,0.866667,86.7
+\nDepthTopThirtyTwoLo,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=32; column=ci_low,0.749792,75.0
+\nDepthTopThirtyTwoHi,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=32; column=ci_high,0.958333,95.8
+\nDepthNllThirtyTwo,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=32; column=value,0.827664,0.828
+\nDepthNllThirtyTwoLo,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=32; column=ci_low,0.465024,0.465
+\nDepthNllThirtyTwoHi,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=32; column=ci_high,1.27447,1.274
+\nDepthPairSixtyFour,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=64; column=value,0.991667,99.2
+\nDepthPairSixtyFourLo,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=64; column=ci_low,0.975,97.5
+\nDepthPairSixtyFourHi,outputs/P5/forecast_by_depth.csv,measure=two-candidate accuracy; depth=64; column=ci_high,1,100.0
+\nDepthTopSixtyFour,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=64; column=value,0.866667,86.7
+\nDepthTopSixtyFourLo,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=64; column=ci_low,0.749792,75.0
+\nDepthTopSixtyFourHi,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1 accuracy; depth=64; column=ci_high,0.958333,95.8
+\nDepthNllSixtyFour,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=64; column=value,0.816656,0.817
+\nDepthNllSixtyFourLo,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=64; column=ci_low,0.459839,0.460
+\nDepthNllSixtyFourHi,outputs/P5/forecast_by_depth.csv,measure=mean negative log likelihood (nats); depth=64; column=ci_high,1.25233,1.252
+\nChgPairCorrected,outputs/P5/forecast_by_depth.csv,measure=two-candidate: corrected: wrong at 8 and right at 32; depth=8 to 32; column=events,0,0
+\nChgPairCorrectedBound,outputs/P5/forecast_by_depth.csv,measure=two-candidate: corrected: wrong at 8 and right at 32; depth=8 to 32; column=upper95_if_independent,0.00828695087523565,0.8
+\nChgPairRegressed,outputs/P5/forecast_by_depth.csv,measure=two-candidate: regressed: right at 8 and wrong at 32; depth=8 to 32; column=events,3,3
+\nChgPairRegressedBound,outputs/P5/forecast_by_depth.csv,measure=two-candidate: regressed: right at 8 and wrong at 32; depth=8 to 32; column=upper95_if_independent,0.021396105004510765,2.1
+\nChgPairRight,outputs/P5/forecast_by_depth.csv,measure=two-candidate: unchanged right; depth=8 to 32; column=events,357,357
+\nChgPairRightBound,outputs/P5/forecast_by_depth.csv,measure=two-candidate: unchanged right; depth=8 to 32; column=upper95_if_independent,0.9977248928397999,99.8
+\nChgPairWrong,outputs/P5/forecast_by_depth.csv,measure=two-candidate: unchanged wrong; depth=8 to 32; column=events,0,0
+\nChgPairWrongBound,outputs/P5/forecast_by_depth.csv,measure=two-candidate: unchanged wrong; depth=8 to 32; column=upper95_if_independent,0.00828695087523565,0.8
+\nChgTopCorrected,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1: corrected: wrong at 8 and right at 32; depth=8 to 32; column=events,11,11
+\nChgTopCorrectedBound,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1: corrected: wrong at 8 and right at 32; depth=8 to 32; column=upper95_if_independent,0.0500699788276473,5.0
+\nChgTopRegressed,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1: regressed: right at 8 and wrong at 32; depth=8 to 32; column=events,28,28
+\nChgTopRegressedBound,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1: regressed: right at 8 and wrong at 32; depth=8 to 32; column=upper95_if_independent,0.10508327785970158,10.5
+\nChgTopRight,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1: unchanged right; depth=8 to 32; column=events,301,301
+\nChgTopRightBound,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1: unchanged right; depth=8 to 32; column=upper95_if_independent,0.8674419339022394,86.7
+\nChgTopWrong,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1: unchanged wrong; depth=8 to 32; column=events,20,20
+\nChgTopWrongBound,outputs/P5/forecast_by_depth.csv,measure=full-vocabulary top-1: unchanged wrong; depth=8 to 32; column=upper95_if_independent,0.07970701672041189,8.0
+\nFamN,outputs/P5/forecast.csv,number of families,12,12
+\nFamPos,outputs/P5/forecast.csv,families whose mean of y is above 0,8,8
+\nFamNeg,outputs/P5/forecast.csv,families whose mean of y is 0 or below,4,4
+\nFamPosMin,outputs/P5/forecast.csv,smallest positive family mean of y,0.030331064656666667,0.03
+\nFamPosMax,outputs/P5/forecast.csv,largest family mean of y,0.13769638513333332,0.14
+\nFamNegMin,outputs/P5/forecast.csv,most negative family mean of y,-0.9673727889333333,\ensuremath{-}0.97
+\nFamNegMax,outputs/P5/forecast.csv,least negative family mean of y,-0.15143618483333335,\ensuremath{-}0.15
+\nYBelowMinusOne,outputs/P5/forecast.csv,rows with y below -1,22,22
+\nYBelowMinusOneFamilies,outputs/P5/forecast.csv,families that hold a row with y below -1,3,3
+\nYAbovePlusOne,outputs/P5/forecast.csv,rows with y above 1,2,2
+\nYMin,outputs/P5/forecast.csv,smallest y,-3.57047613,\ensuremath{-}3.57
+\nYMax,outputs/P5/forecast.csv,largest y,1.19290412,1.19
+\nACvMShare,outputs/P5/forecast.csv,(mean of err_mean - mean of err_conf) / mean of err_mean,0.056407196089576846,5.6
+\nGeoProbEight,outputs/P5/forecast_by_depth.csv,exp(-mean NLL at depth 8),0.48952781271727475,0.49
+\nGeoProbThirtyTwo,outputs/P5/forecast_by_depth.csv,exp(-mean NLL at depth 32),0.4370690881191363,0.44
+\nXLoopN,outputs/P6/persistence.csv,non-settling runs whose late window exceeds all its null clouds,13,13
+\nXLoopTopFamily,outputs/P6/persistence.csv,family with the most of those runs,F29,F29
+\nXLoopTopFamilyN,outputs/P6/persistence.csv,its count,12,12
+\nXLoopFamilies,outputs/P6/persistence.csv,families those runs come from,2,2
+\nXLateOutFamilies,outputs/P6/persistence.csv,families of all runs (settling or not) whose resolved late window exceeds all its null clouds,2,2
+\nXLateOutFamA,outputs/P6/persistence.csv,the family with the most such runs,F29,F29
+\nXLateOutFamAN,outputs/P6/persistence.csv,its count,14,14
+\nXLateOutFamB,outputs/P6/persistence.csv,the family with the second most,F35,F35
+\nXLateOutFamBN,outputs/P6/persistence.csv,its count,6,6
+\nXLateSetOutFamBN,outputs/P6/persistence.csv,settling runs among those of the second family,5,5
+\nXUnresolvedN,outputs/P6/persistence.csv,runs whose late window is below the half-precision resolution rule,168,168
+\nXUnresolvedSettling,outputs/P6/persistence.csv,of them settling,168,168
+\nXFlatN,outputs/P6/persistence.csv,non-settling runs whose late window does not,19,19
+\nXLoopAltMedian,outputs/P6/persistence.csv,median back-and-forth index of the first group,-0.9927273940967486,\ensuremath{-}0.993
+\nXLoopAltMin,outputs/P6/persistence.csv,smallest index of the first group,-0.9986896749158065,\ensuremath{-}0.999
+\nXLoopAltMax,outputs/P6/persistence.csv,largest index of the first group,-0.5988525475880045,\ensuremath{-}0.599
+\nXFlatAltMedian,outputs/P6/persistence.csv,median back-and-forth index of the second group,-0.9999342830763485,\ensuremath{-}0.9999
+\nXFlatExact,outputs/P6/persistence.csv,runs of the second group with index below -0.999,16,16
+\nXFlatDrift,outputs/P6/persistence.csv,runs of the second group with index above 0.9 (steady drift),2,2
+\nSFamilies,outputs/P5/findings_numbers.json,settling.by_family: families with a non-settling run,6,6
+\nSTopFamily,outputs/P5/findings_numbers.json,settling.by_family: family with the most,F29,F29
+\nSTopFamilyN,outputs/P5/findings_numbers.json,its count,17,17
+\nBRealMin,outputs/P5/findings_numbers.json,B.by_size_and_depth: smallest realized_over_nominal_min,0.9999991650000001,0.999999
+\nBRealMax,outputs/P5/findings_numbers.json,B.by_size_and_depth: largest realized_over_nominal_max,1.000001,1.000001
+\nBTopChanges,outputs/P5/findings_numbers.json,B.by_size_and_depth: sum of top_token_changes,0,0
+\nBAmpMaxAll,outputs/P5/findings_numbers.json,B.by_size_and_depth: largest amplification_max,0.319362619,0.32
+\nCOneLoopConv,outputs/P5/findings_numbers.json,C.sigma_max and C.eigenvalue: sum of converged,144,144
+\nCOneLoopN,outputs/P5/findings_numbers.json,C.sigma_max and C.eigenvalue: sum of n,144,144
+\nCNearN,outputs/P5/findings_numbers.json,C.late_rate.per_prompt: prompts with eigen_full >= 0.98,1,1
+\nCNearPrompt,outputs/P5/findings_numbers.json,that prompt,Q0281,Q0281
+\nCNearEig,outputs/P5/findings_numbers.json,its eigen_full,1.08196,1.082
+\nCNearRatio,outputs/P5/findings_numbers.json,its step_ratio_64_over_48,0.95719,0.957
+\nCNearObs,outputs/P5/findings_numbers.json,its observed_full (median late ratio of successive steps),0.99398,0.994
+\nCExtHighN,outputs/P5/findings_numbers.json,C.extremes: non-settling runs,4,4
+\nCExtLowN,outputs/P5/findings_numbers.json,C.extremes: settling runs,4,4
+\nCExtHighFamilies,outputs/P5/findings_numbers.json,C.extremes: distinct families among the non-settling runs,2,2
+\nCExtFamilies,outputs/P5/findings_numbers.json,C.extremes: distinct families among the eight runs,5,5
+\nCExtHighFlip,outputs/P5/findings_numbers.json,non-settling runs whose leading eigenvalue of J_32 and of J_48 (full) is real and negative,3,3
+\nCExtFlipMin,outputs/P5/findings_numbers.json,smallest size of those eigenvalues,1.02124,1.021
+\nCExtFlipMax,outputs/P5/findings_numbers.json,largest size of those eigenvalues,1.036,1.036
+\nCExtFlipTwoMin,outputs/P5/findings_numbers.json,smallest two-loop eigenvalue size of those runs,1.0430805,1.043
+\nCExtFlipTwoMax,outputs/P5/findings_numbers.json,largest two-loop eigenvalue size of those runs,1.07993347,1.080
+\nCExtHighOther,outputs/P5/findings_numbers.json,the remaining non-settling runs,1,1
+\nCExtHighLastBelow,outputs/P5/findings_numbers.json,non-settling runs whose leading eigenvalue size of J_32 at the last position is below 0.98,3,3
+\nCExtPairs,outputs/P5/findings_numbers.json,distinct matched pairs among the eight runs (pair of each prompt from outputs/P4/prompts.jsonl),6,6
+\nCExtOtherPrompt,outputs/P5/findings_numbers.json,the remaining run,Q0286,Q0286
+\nCExtOtherTwoA,outputs/P5/findings_numbers.json,its two-loop eigenvalue size from loop 32,0.874786965,0.875
+\nCExtOtherTwoB,outputs/P5/findings_numbers.json,its two-loop eigenvalue size from loop 48,0.860600382,0.861
+\nCExtOtherEigA,outputs/P5/findings_numbers.json,leading eigenvalue size of J_32 (full) of the remaining run,1.02376866,1.024
+\nCExtOtherEigB,outputs/P5/findings_numbers.json,leading eigenvalue size of J_48 (full) of the remaining run,0.876297253,0.876
+\nCExtOtherComplex,outputs/P5/findings_numbers.json,1 if its leading eigenvalue of J_32 is complex,1,1
+\nCExtLowMin,outputs/P5/findings_numbers.json,"settling runs: smallest of max(J_32, J_48) leading eigenvalue sizes",0.827076376,0.827
+\nCExtLowMax,outputs/P5/findings_numbers.json,settling runs: largest of the same,0.847959779,0.848
+\nCExtHighMin,outputs/P5/findings_numbers.json,"non-settling runs: smallest of max(J_32, J_48) leading eigenvalue sizes",1.02376866,1.024
+\nCExtHighMax,outputs/P5/findings_numbers.json,non-settling runs: largest of the same,1.03600167,1.036
+\nCExtSigmaMin,outputs/P5/findings_numbers.json,smallest sigma_full_32 of the eight runs,8.37194157,8.4
+\nCExtSigmaMax,outputs/P5/findings_numbers.json,largest sigma_full_32 of the eight runs,14.5749559,14.6
+\nPNonWithLater,outputs/P6/positions_summary.json,runs_detail: non-settling runs whose first unsettled position has later positions,28,28
+\nPNonAllLaterReal,outputs/P6/positions_summary.json,of those: every later position unsettled,17,17
+\nPSusPairs,outputs/P6/positions_summary.json,runs_detail: distinct pairs among runs with a sustained alternation,7,7
+\nPSusFamilies,outputs/P6/positions_summary.json,runs_detail: distinct families among runs with a sustained alternation,4,4
+\nPNonBeforeMoving,outputs/P6/positions_summary.json,"runs_detail: non-settling runs with an earlier position whose step at loop 64 is at or above the floor 1e-5 (still moving, but shrinking)",19,19
+\nADevMaeState,outputs/P5/a_selection.json,dev_mae_by_alpha.state: smallest value,0.15204666650394616,0.15205
+\nADevMaeStateNext,outputs/P5/a_selection.json,dev_mae_by_alpha.state: second smallest value,0.15219663844144177,0.15220
+\nADevStateMargin,outputs/P5/a_selection.json,their difference,0.00014997193749560767,0.00015
+\nADevMaeConf,outputs/P5/a_selection.json,dev_mae_by_alpha.conf: smallest value,0.15202979142313097,0.15203
+\nADevStateVsConf,outputs/P5/a_selection.json,smallest state value minus smallest conf value (positive: the state block made the development error larger),1.6875080815187404e-05,0.000017
+\nADevMaeMean,outputs/P5/a_selection.json,dev_mae_training_mean,0.15356022802243752,0.15356
+\nADevRows,outputs/P5/a_selection.json,rows.dev,240,240
+\nADevYsd,outputs/P5/findings_numbers_dev.json,A.outcome.sd,0.2166772650723485,0.217
+\nADevYmean,outputs/P5/findings_numbers_dev.json,A.outcome.mean,0.001150938870416666,0.0012
+\nExPrompt,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; its text (outputs/P4/prompts.jsonl)","Before Angela and Jason left the studio, Jason showed the latest sketch to","Before Angela and Jason left the studio, Jason showed the latest sketch to"
+\nExTarget,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; correct next word",Angela,Angela
+\nExId,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47",Q0058,Q0058
+\nExSeed,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47",47,47
+\nExFamily,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47",F06,F06
+\nExY,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; nll(8) - nll(32)",-3.57047613,\ensuremath{-}3.57
+\nExNllEight,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; nll at t = 8",1.20445744,1.20
+\nExNllThirtyTwo,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; nll at t = 32",4.77493357,4.77
+\nExProbEight,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; exp(-nll) at t = 8",0.2998546445228506,30
+\nExProbThirtyTwo,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; exp(-nll) at t = 32",0.008438644647996275,0.8
+\nExTopEight,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; top token at t = 8",Angela,Angela
+\nExTopThirtyTwo,outputs/P4/loops.csv,"run with the smallest nll(8) - nll(32) in the test split: prompt Q0058, seed 47; top token at t = 32",the,the
+\nSpoiledN,outputs/P4/loops.csv,rows whose top token is the correct name at t = 8 and not at t = 32,28,28
+\nSpoiledWord,outputs/P4/loops.csv,most frequent top token at t = 32 among those rows,the,the
+\nSpoiledWordN,outputs/P4/loops.csv,how many of those rows have it,20,20
+\nSpoiledFamilies,outputs/P4/loops.csv,families those rows come from,4,4
+\nRepSGpu,outputs/replication/replication_summary.json,f32.meta.gpu,NVIDIA A100-SXM4-80GB,NVIDIA A100-SXM4-80GB
+\nRepSTorch,outputs/replication/replication_summary.json,f32.meta.torch,2.14.1+cu130,2.14.1+cu130
+\nRepSCuda,outputs/replication/replication_summary.json,f32.meta.cuda,13.0,13.0
+\nRepSPairs,outputs/replication/replication_summary.json,f32.meta.pairs,200,200
+\nRepSRuns,outputs/replication/replication_summary.json,f32.runs,1200,"1,200"
+\nRepSSeconds,outputs/replication/replication_summary.json,f32.meta.seconds,703.4,703
+\nRepSPeakGb,outputs/replication/replication_summary.json,f32.meta.gpu_peak_allocated_gb,14.37,14.4
+\nRepSLinRatio,outputs/replication/replication_summary.json,f32.meta.linearity_check.ratio,nan,n/a
+\nRepSLinOne,outputs/replication/replication_summary.json,f32.meta.linearity_check.d1,0.0,0.0\times 10^{0}
+\nRepSLogitEight,outputs/replication/replication_summary.json,f32.by_depth[depth=8].largest_abs_logit_difference,6.38988647470029e-05,6.4\times 10^{-5}
+\nRepSLogitMedEight,outputs/replication/replication_summary.json,f32.by_depth[depth=8].median_abs_logit_difference,1.1398461913891822e-05,1.1\times 10^{-5}
+\nRepSNllEight,outputs/replication/replication_summary.json,f32.by_depth[depth=8].largest_abs_nll_difference,6.639933266772147e-05,6.6\times 10^{-5}
+\nRepSTopEight,outputs/replication/replication_summary.json,f32.by_depth[depth=8].top_token_agrees,1200,"1,200"
+\nRepSPrefEight,outputs/replication/replication_summary.json,f32.by_depth[depth=8].preference_agrees,1200,"1,200"
+\nRepSNEight,outputs/replication/replication_summary.json,f32.by_depth[depth=8].n,1200,"1,200"
+\nRepSStepMedEight,outputs/replication/replication_summary.json,f32.by_depth[depth=8].median_relative_step_difference,7.286666877656729e-07,7.3\times 10^{-7}
+\nRepSLogitThirtyTwo,outputs/replication/replication_summary.json,f32.by_depth[depth=32].largest_abs_logit_difference,9.34648437507235e-05,9.3\times 10^{-5}
+\nRepSLogitMedThirtyTwo,outputs/replication/replication_summary.json,f32.by_depth[depth=32].median_abs_logit_difference,1.148212890722533e-05,1.1\times 10^{-5}
+\nRepSNllThirtyTwo,outputs/replication/replication_summary.json,f32.by_depth[depth=32].largest_abs_nll_difference,5.248410732816566e-05,5.2\times 10^{-5}
+\nRepSTopThirtyTwo,outputs/replication/replication_summary.json,f32.by_depth[depth=32].top_token_agrees,1200,"1,200"
+\nRepSPrefThirtyTwo,outputs/replication/replication_summary.json,f32.by_depth[depth=32].preference_agrees,1200,"1,200"
+\nRepSNThirtyTwo,outputs/replication/replication_summary.json,f32.by_depth[depth=32].n,1200,"1,200"
+\nRepSStepMedThirtyTwo,outputs/replication/replication_summary.json,f32.by_depth[depth=32].median_relative_step_difference,0.0001230871016053818,1.2\times 10^{-4}
+\nRepSLogitSixtyFour,outputs/replication/replication_summary.json,f32.by_depth[depth=64].largest_abs_logit_difference,0.0005636479248050108,5.6\times 10^{-4}
+\nRepSLogitMedSixtyFour,outputs/replication/replication_summary.json,f32.by_depth[depth=64].median_abs_logit_difference,1.1477685546879002e-05,1.1\times 10^{-5}
+\nRepSNllSixtyFour,outputs/replication/replication_summary.json,f32.by_depth[depth=64].largest_abs_nll_difference,0.0005549345207453982,5.5\times 10^{-4}
+\nRepSTopSixtyFour,outputs/replication/replication_summary.json,f32.by_depth[depth=64].top_token_agrees,1200,"1,200"
+\nRepSPrefSixtyFour,outputs/replication/replication_summary.json,f32.by_depth[depth=64].preference_agrees,1200,"1,200"
+\nRepSNSixtyFour,outputs/replication/replication_summary.json,f32.by_depth[depth=64].n,1200,"1,200"
+\nRepSStepMedSixtyFour,outputs/replication/replication_summary.json,f32.by_depth[depth=64].median_relative_step_difference,0.008963799470261043,9.0\times 10^{-3}
+\nRepSYCorr,outputs/replication/replication_summary.json,f32.benefit_y.correlation,0.9999999996695627,1.000000
+\nRepSYMaxDiff,outputs/replication/replication_summary.json,f32.benefit_y.largest_abs_difference,6.754731169555939e-05,6.8\times 10^{-5}
+\nRepSYMedDiff,outputs/replication/replication_summary.json,f32.benefit_y.median_abs_difference,4.847662348761439e-06,4.8\times 10^{-6}
+\nRepSYMean,outputs/replication/replication_summary.json,f32.benefit_y.mean,-0.06187323432405403,\ensuremath{-}0.0619
+\nRepSYMeanStudy,outputs/replication/replication_summary.json,f32.benefit_y.mean_mac,-0.06187313497358333,\ensuremath{-}0.0619
+\nRepSNon,outputs/replication/replication_summary.json,f32.settling_test.non_settling,32,32
+\nRepSNonStudy,outputs/replication/replication_summary.json,f32.settling_test.non_settling_mac,32,32
+\nRepSNonBoth,outputs/replication/replication_summary.json,f32.settling_test.both,32,32
+\nRepSSetRuns,outputs/replication/replication_summary.json,f32.settling_test.runs,360,360
+\nRepSSus,outputs/replication/replication_summary.json,f32.positions.sustained_runs_here,48,48
+\nRepSSusStudy,outputs/replication/replication_summary.json,f32.positions.sustained_runs_mac,48,48
+\nRepSSusBoth,outputs/replication/replication_summary.json,f32.positions.sustained_runs_both,48,48
+\nRepSSusSamePlace,outputs/replication/replication_summary.json,f32.positions.same_first_position_in_both,48,48
+\nRepSPosRuns,outputs/replication/replication_summary.json,f32.positions.compared_runs,600,600
+\nRepSRestN,outputs/replication/replication_summary.json,f32.positions.positions_at_rest_in_mac.n,8475,"8,475"
+\nRepSRestStudy,outputs/replication/replication_summary.json,f32.positions.positions_at_rest_in_mac.step64_mac_median,3.11761005e-06,3.1\times 10^{-6}
+\nRepSRestHere,outputs/replication/replication_summary.json,f32.positions.positions_at_rest_in_mac.step64_here_median,2.1531188849621685e-06,2.2\times 10^{-6}
+\nRepSRestHereMax,outputs/replication/replication_summary.json,f32.positions.positions_at_rest_in_mac.step64_here_max,1.3434563697956037e-05,1.3\times 10^{-5}
+\nRepSRestAlt,outputs/replication/replication_summary.json,f32.positions.positions_at_rest_in_mac.alternation_here_median,-0.3343196724142347,\ensuremath{-}0.33
+\nRepSStudyNonN,outputs/replication/replication_summary.json,f32.non_settling_test_runs_of_the_study.n,32,32
+\nRepSStudyNonStill,outputs/replication/replication_summary.json,f32.non_settling_test_runs_of_the_study.still_non_settling_here,32,32
+\nRepSAPrimary,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.conf_minus_state,8.427254336140777e-06,0.00001
+\nRepSAPrimaryLo,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.conf_minus_state_ci95[0],-2.843341540249289e-05,\ensuremath{-}0.00003
+\nRepSAPrimaryHi,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.conf_minus_state_ci95[1],4.582267402790037e-05,0.00005
+\nRepSACvM,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.mean_minus_conf,0.017078799087737018,0.0171
+\nRepSACvMLo,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.mean_minus_conf_ci95[0],0.006582296503478029,0.0066
+\nRepSACvMHi,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.mean_minus_conf_ci95[1],0.02837196657878691,0.0284
+\nRepSAPenConf,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.penalty_conf,100.0,1\times 10^{2}
+\nRepSAPenState,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.penalty_state_block,1000000.0,1\times 10^{6}
+\nRepSAMaeMean,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.mae_mean,0.3027738094965277,0.3028
+\nRepSAMaeConf,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.mae_conf,0.2856950104087907,0.2857
+\nRepSAMaeState,outputs/replication/replication_summary.json,f32.experiment_a_rerun.here.mae_state,0.28568658315445455,0.2857
+\nRepDGpu,outputs/replication/replication_summary.json,f64.meta.gpu,NVIDIA A100-SXM4-80GB,NVIDIA A100-SXM4-80GB
+\nRepDTorch,outputs/replication/replication_summary.json,f64.meta.torch,2.14.1+cu130,2.14.1+cu130
+\nRepDCuda,outputs/replication/replication_summary.json,f64.meta.cuda,13.0,13.0
+\nRepDPairs,outputs/replication/replication_summary.json,f64.meta.pairs,60,60
+\nRepDRuns,outputs/replication/replication_summary.json,f64.runs,360,360
+\nRepDSeconds,outputs/replication/replication_summary.json,f64.meta.seconds,227.2,227
+\nRepDPeakGb,outputs/replication/replication_summary.json,f64.meta.gpu_peak_allocated_gb,28.71,28.7
+\nRepDLinRatio,outputs/replication/replication_summary.json,f64.meta.linearity_check.ratio,2.0002910274749666,2.000291
+\nRepDLinOne,outputs/replication/replication_summary.json,f64.meta.linearity_check.d1,2.25075513782258e-11,2.3\times 10^{-11}
+\nRepDLogitEight,outputs/replication/replication_summary.json,f64.by_depth[depth=8].largest_abs_logit_difference,6.294666015627115e-05,6.3\times 10^{-5}
+\nRepDLogitMedEight,outputs/replication/replication_summary.json,f64.by_depth[depth=8].median_abs_logit_difference,1.3336938476271598e-05,1.3\times 10^{-5}
+\nRepDNllEight,outputs/replication/replication_summary.json,f64.by_depth[depth=8].largest_abs_nll_difference,4.4467778705037375e-05,4.4\times 10^{-5}
+\nRepDTopEight,outputs/replication/replication_summary.json,f64.by_depth[depth=8].top_token_agrees,360,360
+\nRepDPrefEight,outputs/replication/replication_summary.json,f64.by_depth[depth=8].preference_agrees,360,360
+\nRepDNEight,outputs/replication/replication_summary.json,f64.by_depth[depth=8].n,360,360
+\nRepDStepMedEight,outputs/replication/replication_summary.json,f64.by_depth[depth=8].median_relative_step_difference,6.443817951696536e-07,6.4\times 10^{-7}
+\nRepDLogitThirtyTwo,outputs/replication/replication_summary.json,f64.by_depth[depth=32].largest_abs_logit_difference,7.820600585617399e-05,7.8\times 10^{-5}
+\nRepDLogitMedThirtyTwo,outputs/replication/replication_summary.json,f64.by_depth[depth=32].median_abs_logit_difference,1.237539672871435e-05,1.2\times 10^{-5}
+\nRepDNllThirtyTwo,outputs/replication/replication_summary.json,f64.by_depth[depth=32].largest_abs_nll_difference,4.707111695889665e-05,4.7\times 10^{-5}
+\nRepDTopThirtyTwo,outputs/replication/replication_summary.json,f64.by_depth[depth=32].top_token_agrees,360,360
+\nRepDPrefThirtyTwo,outputs/replication/replication_summary.json,f64.by_depth[depth=32].preference_agrees,360,360
+\nRepDNThirtyTwo,outputs/replication/replication_summary.json,f64.by_depth[depth=32].n,360,360
+\nRepDStepMedThirtyTwo,outputs/replication/replication_summary.json,f64.by_depth[depth=32].median_relative_step_difference,0.00012782199219405104,1.3\times 10^{-4}
+\nRepDLogitSixtyFour,outputs/replication/replication_summary.json,f64.by_depth[depth=64].largest_abs_logit_difference,0.00027754562988491216,2.8\times 10^{-4}
+\nRepDLogitMedSixtyFour,outputs/replication/replication_summary.json,f64.by_depth[depth=64].median_abs_logit_difference,1.3394482420991949e-05,1.3\times 10^{-5}
+\nRepDNllSixtyFour,outputs/replication/replication_summary.json,f64.by_depth[depth=64].largest_abs_nll_difference,0.00027391790330533183,2.7\times 10^{-4}
+\nRepDTopSixtyFour,outputs/replication/replication_summary.json,f64.by_depth[depth=64].top_token_agrees,360,360
+\nRepDPrefSixtyFour,outputs/replication/replication_summary.json,f64.by_depth[depth=64].preference_agrees,360,360
+\nRepDNSixtyFour,outputs/replication/replication_summary.json,f64.by_depth[depth=64].n,360,360
+\nRepDStepMedSixtyFour,outputs/replication/replication_summary.json,f64.by_depth[depth=64].median_relative_step_difference,0.01450715540387871,1.5\times 10^{-2}
+\nRepDYCorr,outputs/replication/replication_summary.json,f64.benefit_y.correlation,0.9999999997162669,1.000000
+\nRepDYMaxDiff,outputs/replication/replication_summary.json,f64.benefit_y.largest_abs_difference,6.494355141017927e-05,6.5\times 10^{-5}
+\nRepDYMedDiff,outputs/replication/replication_summary.json,f64.benefit_y.median_abs_difference,5.059103186266789e-06,5.1\times 10^{-6}
+\nRepDYMean,outputs/replication/replication_summary.json,f64.benefit_y.mean,-0.11334896099051069,\ensuremath{-}0.1133
+\nRepDYMeanStudy,outputs/replication/replication_summary.json,f64.benefit_y.mean_mac,-0.11335042662027778,\ensuremath{-}0.1134
+\nRepDNon,outputs/replication/replication_summary.json,f64.settling_test.non_settling,32,32
+\nRepDNonStudy,outputs/replication/replication_summary.json,f64.settling_test.non_settling_mac,32,32
+\nRepDNonBoth,outputs/replication/replication_summary.json,f64.settling_test.both,32,32
+\nRepDSetRuns,outputs/replication/replication_summary.json,f64.settling_test.runs,360,360
+\nRepDSus,outputs/replication/replication_summary.json,f64.positions.sustained_runs_here,36,36
+\nRepDSusStudy,outputs/replication/replication_summary.json,f64.positions.sustained_runs_mac,36,36
+\nRepDSusBoth,outputs/replication/replication_summary.json,f64.positions.sustained_runs_both,36,36
+\nRepDSusSamePlace,outputs/replication/replication_summary.json,f64.positions.same_first_position_in_both,36,36
+\nRepDPosRuns,outputs/replication/replication_summary.json,f64.positions.compared_runs,360,360
+\nRepDRestN,outputs/replication/replication_summary.json,f64.positions.positions_at_rest_in_mac.n,5012,"5,012"
+\nRepDRestStudy,outputs/replication/replication_summary.json,f64.positions.positions_at_rest_in_mac.step64_mac_median,3.05440142e-06,3.1\times 10^{-6}
+\nRepDRestHere,outputs/replication/replication_summary.json,f64.positions.positions_at_rest_in_mac.step64_here_median,1.438336586887435e-07,1.4\times 10^{-7}
+\nRepDRestHereMax,outputs/replication/replication_summary.json,f64.positions.positions_at_rest_in_mac.step64_here_max,1.0122583789877495e-05,1.0\times 10^{-5}
+\nRepDRestAlt,outputs/replication/replication_summary.json,f64.positions.positions_at_rest_in_mac.alternation_here_median,0.5000289843752368,0.50
+\nRepDStudyNonN,outputs/replication/replication_summary.json,f64.non_settling_test_runs_of_the_study.n,32,32
+\nRepDStudyNonStill,outputs/replication/replication_summary.json,f64.non_settling_test_runs_of_the_study.still_non_settling_here,32,32
+\nRepFloorN,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.n,5034,"5,034"
+\nRepFloorSingle,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.float32_step64_median,2.0777558802365093e-06,2.1\times 10^{-6}
+\nRepFloorDouble,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.float64_step64_median,1.4512750341398944e-07,1.5\times 10^{-7}
+\nRepFloorDoubleLo,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.float64_step64_quantiles_5_95[0],3.9220366741157966e-16,3.9\times 10^{-16}
+\nRepFloorDoubleHi,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.float64_step64_quantiles_5_95[1],5.915307814635446e-06,5.9\times 10^{-6}
+\nRepFloorBelow,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.float64_below_1e-7,2313,"2,313"
+\nRepFloorRatio,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.float64_ratio_median,0.0233375634971602,0.023
+\nRepFloorIndexDouble,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.float64_index_median,0.4994278399860062,0.50
+\nRepFloorIndexSingle,outputs/replication/replication_summary.json,float64_against_float32_same_machine.at_rest_in_float32.float32_index_median,-0.34485968521663124,\ensuremath{-}0.34
+\nRepMovN,outputs/replication/replication_summary.json,float64_against_float32_same_machine.moving_in_float32.n,2418,"2,418"
+\nRepMovStep,outputs/replication/replication_summary.json,float64_against_float32_same_machine.moving_in_float32.median_relative_difference_of_step64,0.003053110787887314,0.3
+\nRepMovIndex,outputs/replication/replication_summary.json,float64_against_float32_same_machine.moving_in_float32.median_abs_difference_of_index,0.0005490525488710818,5.5\times 10^{-4}
+\nRepSusDouble,outputs/replication/replication_summary.json,float64_against_float32_same_machine.sustained_alternation_runs.float64,36,36
+\nRepSusSingle,outputs/replication/replication_summary.json,float64_against_float32_same_machine.sustained_alternation_runs.float32,36,36
+\nRepSusBothPrec,outputs/replication/replication_summary.json,float64_against_float32_same_machine.sustained_alternation_runs.both,36,36
+\nRepSusSamePrec,outputs/replication/replication_summary.json,float64_against_float32_same_machine.sustained_alternation_runs.same_first_position,36,36
+\nRepNonDouble,outputs/replication/replication_summary.json,float64_against_float32_same_machine.non_settling_runs_float64.n,32,32
+\nRepKindTwo,outputs/replication/replication_summary.json,float64_against_float32_same_machine.non_settling_runs_float64.by_kind[two places...].runs,12,12
+\nRepKindSlowTurn,outputs/replication/replication_summary.json,float64_against_float32_same_machine.non_settling_runs_float64.by_kind[back and forth...].runs,16,16
+\nRepKindTurning,outputs/replication/replication_summary.json,float64_against_float32_same_machine.non_settling_runs_float64.by_kind[turning...].runs,2,2
+\nRepKindDrift,outputs/replication/replication_summary.json,float64_against_float32_same_machine.non_settling_runs_float64.by_kind[drifting...].runs,2,2
+\nXaRuns,outputs/extensions/P1A/branches.csv,rows,3003,"3,003"
+\nXaWeights,outputs/extensions/P1A/branches.csv,distinct w,1001,"1,001"
+\nXaUnresolved,outputs/extensions/P1A/branches.csv,rows with resolved == False,4,4
+\nXaUnresolvedAbs,outputs/extensions/P1A/branches.csv,largest |final_even| among unresolved rows,0.006546524820858772,0.0065
+\nXaBranchNear,outputs/extensions/P1A/branches.csv,branch_a at w = 1.01,0.1716617792793336,0.172
+\nXaBranchOneFive,outputs/extensions/P1A/branches.csv,branch_a at w = 1.5,0.8585596366401104,0.8586
+\nXaSlopeOneFive,outputs/extensions/P1A/branches.csv,multiplier at w = 1.5,0.3943130254986024,0.3943
+\nXaTwoStep,outputs/extensions/P1A/branches.csv,two-step multiplier at w = -1.5,0.1554827620778615,0.1555
+\nXaMaxSteps,outputs/extensions/P1A/branches.csv,largest step count among resolved rows,1935,"1,935"
+\nXbPeakStep,outputs/extensions/P2A/comparison.csv,"start (0, 0.01): t of the largest x_closed_form",3,3
+\nXbPeakLinear,outputs/extensions/P2A/comparison.csv,"start (0, 0.01): x_closed_form at that t",0.029399999999999996,0.0294
+\nXbPeakTanh,outputs/extensions/P2A/comparison.csv,"start (0, 0.01): x_nonlinear at that t",0.02938471370240595,0.02938
+\nXbNormLinear,outputs/extensions/P2A/comparison.csv,"start (0, 0.01): largest norm_linear / 0.01",2.959940708865635,2.960
+\nXbNormTanh,outputs/extensions/P2A/comparison.csv,"start (0, 0.01): largest norm_nonlinear / 0.01",2.9584212588733023,2.958
+\nXbErrSmall,outputs/extensions/P2A/comparison.csv,"start (0, 0.01): largest abs_error_state",1.7771146957360682e-05,1.8\times 10^{-5}
+\nXbErrLarge,outputs/extensions/P2A/comparison.csv,"start (0.9, 0.9): largest abs_error_state",2.0685590098610986,2.07
+\nXcMapEnd,outputs/extensions/P2B/trajectories.csv,"w = -1.5, x0 = 0.01: |h1| of the map at the last time",0.8585596366401103,0.8586
+\nXcFlowEnd,outputs/extensions/P2B/trajectories.csv,"w = -1.5, x0 = 0.01: |h1| of the ode45 run at the last time",3.3360585364952334e-13,3\times 10^{-13}
+\nXcEulerLimit,outputs/extensions/P2B/stability.csv,euler_step_limit for system w=-1.5,0.8,0.8
+\nXcStabilityRows,outputs/extensions/P2B/stability.csv,rows,60,60
+\nXcGrowMap,outputs/extensions/P2B/trajectories.csv,"nonnormal, start (0, 0.01): largest |h| / 0.01 of the map",2.9584212588733023,2.958
+\nXcGrowFlow,outputs/extensions/P2B/trajectories.csv,"nonnormal, start (0, 0.01): largest |h| / 0.01 of the flow at integer times",2.4719813362765635,2.472
+\nXcQuarterMapEnd,outputs/extensions/P2B/trajectories.csv,"quarter turn, axis start: |h| of the map at the last time",0.6585696604057536,0.659
+\nXcQuarterFlowEnd,outputs/extensions/P2B/trajectories.csv,"quarter turn, axis start: |h| of the ode45 run at the last time",6.894105958053069e-13,7\times 10^{-13}
+\nXcOdeCheck,outputs/extensions/P2B/trajectories.csv,largest discrepancy_from_ode among ode45 rows (base against tighter tolerances),6.201172908504304e-11,6.2\times 10^{-11}
+\nXfContinued,outputs/extensions/P5F/policies.csv,"confidence, cap 100: continued",69,69
+\nXfMeanLoops,outputs/extensions/P5F/policies.csv,"confidence, cap 100: mean_loops",12.6,12.6
+\nXfLoss,outputs/extensions/P5F/policies.csv,"confidence, cap 100: mean_loss",0.7038412854,0.7038
+\nXfLossStop,outputs/extensions/P5F/policies.csv,always_stop: mean_loss,0.7143136252,0.7143
+\nXfLossContinue,outputs/extensions/P5F/policies.csv,always_continue: mean_loss,0.8276640519,0.8277
+\nXfGain,outputs/extensions/P5F/policies.csv,"confidence, cap 100: -loss_minus_stop (the fall in loss)",0.01047233982,0.0105
+\nXfGainLo,outputs/extensions/P5F/policies.csv,its lower end,0.003103383857,0.0031
+\nXfGainHi,outputs/extensions/P5F/policies.csv,its upper end,0.0188123265,0.0188
+\nXfYmean,outputs/extensions/P5F/policies.csv,always_stop: loss_minus_continue (= mean of Y),-0.1133504266,\ensuremath{-}0.113
+\nXfYmeanLo,outputs/extensions/P5F/policies.csv,its lower end,-0.3160426984,\ensuremath{-}0.316
+\nXfYmeanHi,outputs/extensions/P5F/policies.csv,its upper end,0.04187609278,0.042
+\nXfDiff,outputs/extensions/P5F/policies.csv,"confidence, cap 100: loss_minus_stop",-0.01047233982,\ensuremath{-}0.0105
+\nXfDiffLo,outputs/extensions/P5F/policies.csv,its lower end,-0.0188123265,\ensuremath{-}0.0188
+\nXfDiffHi,outputs/extensions/P5F/policies.csv,its upper end,-0.003103383857,\ensuremath{-}0.0031
+\nXfAcc,outputs/extensions/P5F/policies.csv,"confidence, cap 100: top1_accuracy",0.9138888889,91.4
+\nXfAccStop,outputs/extensions/P5F/policies.csv,always_stop: top1_accuracy,0.9138888889,91.4
+\nXfAccContinue,outputs/extensions/P5F/policies.csv,always_continue: top1_accuracy,0.8666666667,86.7
+\nXfVsContinue,outputs/extensions/P5F/policies.csv,"confidence, cap 100: loss_minus_continue",-0.1238227664,\ensuremath{-}0.124
+\nXfVsContinueLo,outputs/extensions/P5F/policies.csv,its lower end,-0.3240340158,\ensuremath{-}0.324
+\nXfVsContinueHi,outputs/extensions/P5F/policies.csv,its upper end,0.03010059429,0.030
+\nXfVsRandom,outputs/extensions/P5F/policies.csv,"confidence, cap 100: loss_minus_random",-0.03219783825,\ensuremath{-}0.0322
+\nXfVsRandomLo,outputs/extensions/P5F/policies.csv,its lower end,-0.07148090027,\ensuremath{-}0.0715
+\nXfVsRandomHi,outputs/extensions/P5F/policies.csv,its upper end,-0.001656173492,\ensuremath{-}0.0017
+\nXfOracleGain,outputs/extensions/P5F/policies.csv,"oracle_matched_count, cap 100: -loss_minus_stop",0.06131578809,0.0613
+\nXfMotionSame,outputs/extensions/P5F/policies.csv,caps at which confidence_plus_motion has the same mean_loss and count as confidence,9,9
+\nXfCaps,outputs/extensions/P5F/policies.csv,number of caps,9,9
+\nXfChosenPositive,outputs/extensions/P5F/decisions.csv,"confidence, cap 100: chosen runs with y > 0",56,56
+\nXfTopFamilyN,outputs/extensions/P5F/decisions.csv,"confidence, cap 100: chosen runs from the family with the most",30,30
+\nXfTopFamily,outputs/extensions/P5F/decisions.csv,that family,F03,F03
+\nXfChosenFamilies,outputs/extensions/P5F/decisions.csv,families with at least one chosen run,5,5
+\nXeScalarFirst,outputs/extensions/P5E/rates.csv,"P1, w = 1.5, x0 = 0.01: rate at horizon 1",0.40524011654515824,0.405
+\nXeScalarLast,outputs/extensions/P5E/rates.csv,"P1, w = 1.5, x0 = 0.01: rate at horizon 50",-0.6341025747191885,\ensuremath{-}0.634
+\nXeScalarLimit,outputs/extensions/P5E/rates.csv,its limit_rate,-0.9306102041562228,\ensuremath{-}0.931
+\nXeModelShortMedian,outputs/extensions/P5E/rates.csv,"model rows, horizon 8: median rate",0.1805415352598015,0.181
+\nXeModelShortMin,outputs/extensions/P5E/rates.csv,"model rows, horizon 8: smallest rate",0.10810977142841531,0.108
+\nXeModelShortMax,outputs/extensions/P5E/rates.csv,"model rows, horizon 8: largest rate",0.3140588148110469,0.314
+\nXeModelShortPositive,outputs/extensions/P5E/rates.csv,"model rows, horizon 8: rows with rate > 0",10,10
+\nXeModelShortN,outputs/extensions/P5E/rates.csv,"model rows, horizon 8: eligible rows",10,10
+\nXeModelShortAll,outputs/extensions/P5E/rates.csv,"model rows, horizon 8: all rows",12,12
+\nXeModelShortAllPositive,outputs/extensions/P5E/rates.csv,"model rows, horizon 8: all rows with rate > 0",12,12
+\nXeModelLongMedian,outputs/extensions/P5E/rates.csv,"model rows, horizon 24: median rate",-0.08277882242562706,\ensuremath{-}0.083
+\nXeModelLongMin,outputs/extensions/P5E/rates.csv,"model rows, horizon 24: smallest rate",-0.12717578509620295,\ensuremath{-}0.127
+\nXeModelLongMax,outputs/extensions/P5E/rates.csv,"model rows, horizon 24: largest rate",0.04808780086668102,0.048
+\nXeModelLongPositive,outputs/extensions/P5E/rates.csv,"model rows, horizon 24: rows with rate > 0",2,2
+\nXeModelLongN,outputs/extensions/P5E/rates.csv,"model rows, horizon 24: eligible rows",12,12
+\nXeModelLongAll,outputs/extensions/P5E/rates.csv,"model rows, horizon 24: all rows",12,12
+\nXeModelLongAllPositive,outputs/extensions/P5E/rates.csv,"model rows, horizon 24: all rows with rate > 0",2,2
+\nXeRhoShort,outputs/extensions/P5E/sensitivity.csv,"horizon 8, no family omitted: spearman",-0.2121212121212121,\ensuremath{-}0.21
+\nXeRhoShortN,outputs/extensions/P5E/sensitivity.csv,"horizon 8, no family omitted: n",10,10
+\nXeRhoShortLooMin,outputs/extensions/P5E/sensitivity.csv,"horizon 8, one family omitted: smallest spearman",-0.33333333333333337,\ensuremath{-}0.33
+\nXeRhoShortLooMax,outputs/extensions/P5E/sensitivity.csv,"horizon 8, one family omitted: largest spearman",0.016666666666666666,0.02
+\nXeRhoLong,outputs/extensions/P5E/sensitivity.csv,"horizon 24, no family omitted: spearman",-0.1188811188811189,\ensuremath{-}0.12
+\nXeRhoLongN,outputs/extensions/P5E/sensitivity.csv,"horizon 24, no family omitted: n",12,12
+\nXeRhoLongLooMin,outputs/extensions/P5E/sensitivity.csv,"horizon 24, one family omitted: smallest spearman",-0.36363636363636365,\ensuremath{-}0.36
+\nXeRhoLongLooMax,outputs/extensions/P5E/sensitivity.csv,"horizon 24, one family omitted: largest spearman",0.018181818181818184,0.02

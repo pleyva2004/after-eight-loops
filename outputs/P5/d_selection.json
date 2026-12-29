@@ -1,0 +1,29 @@
+{
+  "candidate": "pca64",
+  "decided_by": "effect_depth8",
+  "effect_at_deciding_depth": 0.8064034588024682,
+  "ci95_over_development_families": [
+    0.7842948773801377,
+    0.836271247034582
+  ],
+  "site_found": true,
+  "persists_to_depth32": false,
+  "share_of_rows_with_negative_gap": 1.0,
+  "pairs": 40,
+  "seed": 11,
+  "split": "dev",
+  "subspace_info": {
+    "pairs": 100,
+    "differences": 300,
+    "energy_share": {
+      "pca1": 0.3457624174158389,
+      "pca2": 0.4514104700553681,
+      "pca4": 0.4996780541147621,
+      "pca8": 0.5712125882611684,
+      "pca16": 0.6715881073571657,
+      "pca32": 0.7931036701885898,
+      "pca64": 0.9188740388255033
+    },
+    "cos_dm1_pca1": 0.9995370019512493
+  }
+}

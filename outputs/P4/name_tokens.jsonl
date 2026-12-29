@@ -1,0 +1,80 @@
+{"name": "Adam", "spaced_ids": [16125], "bare_ids": [21242], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Alex", "spaced_ids": [7827], "bare_ids": [17282], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Alexander", "spaced_ids": [18343], "bare_ids": [41390], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Alice", "spaced_ids": [7506], "bare_ids": [20980], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "Amanda", "spaced_ids": [58599], "bare_ids": [65, 46530], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Amy", "spaced_ids": [37018], "bare_ids": [65, 3580], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Andrea", "spaced_ids": [59367], "bare_ids": [4329, 7618], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Andrew", "spaced_ids": [26489], "bare_ids": [51689], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Angela", "spaced_ids": [56690], "bare_ids": [24785, 15291], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Anna", "spaced_ids": [24836], "bare_ids": [48480], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "Ben", "spaced_ids": [9266], "bare_ids": [11868], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Brian", "spaced_ids": [31074], "bare_ids": [59085], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Carl", "spaced_ids": [24536], "bare_ids": [36727], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Carol", "spaced_ids": [23187], "bare_ids": [54600], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Charlie", "spaced_ids": [21523], "bare_ids": [40268], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Chris", "spaced_ids": [10255], "bare_ids": [24543], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "Claire", "spaced_ids": [50135], "bare_ids": [8828, 2931], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Daniel", "spaced_ids": [23767], "bare_ids": [39970], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "David", "spaced_ids": [13811], "bare_ids": [23154], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Douglas", "spaced_ids": [38111], "bare_ids": [52653], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Elizabeth", "spaced_ids": [35181], "bare_ids": [11963, 463, 29623], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Emily", "spaced_ids": [14590], "bare_ids": [33670], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "Emma", "spaced_ids": [20356], "bare_ids": [44818], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "Eric", "spaced_ids": [29320], "bare_ids": [59982], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "George", "spaced_ids": [18806], "bare_ids": [41375], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Hannah", "spaced_ids": [54528], "bare_ids": [72, 37469], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Harry", "spaced_ids": [23900], "bare_ids": [48808], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Helen", "spaced_ids": [60239], "bare_ids": [18019, 267], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Henry", "spaced_ids": [25345], "bare_ids": [49571], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Jacob", "spaced_ids": [25260], "bare_ids": [41100], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Jake", "spaced_ids": [19636], "bare_ids": [44558], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "James", "spaced_ids": [12822], "bare_ids": [23910], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Jane", "spaced_ids": [18885], "bare_ids": [27939], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Jason", "spaced_ids": [28933], "bare_ids": [54265], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Jennifer", "spaced_ids": [50912], "bare_ids": [74, 42906], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Jerry", "spaced_ids": [32490], "bare_ids": [61531], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Jessica", "spaced_ids": [39179], "bare_ids": [53559, 12223], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Joe", "spaced_ids": [25241], "bare_ids": [47036], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "John", "spaced_ids": [6341], "bare_ids": [9681], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Joseph", "spaced_ids": [21457], "bare_ids": [49499], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Julia", "spaced_ids": [17746], "bare_ids": [52158], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Julie", "spaced_ids": [59476], "bare_ids": [37496, 863], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Karen", "spaced_ids": [41667], "bare_ids": [75, 12846], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Kate", "spaced_ids": [45709], "bare_ids": [75, 449], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Kelly", "spaced_ids": [37747], "bare_ids": [54082], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Kevin", "spaced_ids": [28905], "bare_ids": [60112], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Laura", "spaced_ids": [44234], "bare_ids": [36219, 288], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Leo", "spaced_ids": [34308], "bare_ids": [54891], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Lily", "spaced_ids": [16276], "bare_ids": [39946], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Linda", "spaced_ids": [46162], "bare_ids": [13929, 429], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Lisa", "spaced_ids": [30152], "bare_ids": [76, 15115], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Lucy", "spaced_ids": [31145], "bare_ids": [12154, 948], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Maria", "spaced_ids": [20178], "bare_ids": [43568], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "Martha", "spaced_ids": [34476], "bare_ids": [77, 29483], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Mary", "spaced_ids": [16063], "bare_ids": [32463], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "Mia", "spaced_ids": [22190], "bare_ids": [53245], "pairs": 5, "prompts_starting_with_name": 4}
+{"name": "Michael", "spaced_ids": [15629], "bare_ids": [29983], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Monica", "spaced_ids": [56887], "bare_ids": [77, 38255], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Nancy", "spaced_ids": [50569], "bare_ids": [78, 9624], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Oliver", "spaced_ids": [33665], "bare_ids": [60106], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Olivia", "spaced_ids": [42857], "bare_ids": [60277, 1375], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Paul", "spaced_ids": [16877], "bare_ids": [30121], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Peter", "spaced_ids": [17079], "bare_ids": [33714], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Rachel", "spaced_ids": [26635], "bare_ids": [59683], "pairs": 5, "prompts_starting_with_name": 6}
+{"name": "Rebecca", "spaced_ids": [59426], "bare_ids": [1412, 49629], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Robert", "spaced_ids": [19823], "bare_ids": [40501], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Ryan", "spaced_ids": [31365], "bare_ids": [55850], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Sam", "spaced_ids": [11803], "bare_ids": [21859], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Samantha", "spaced_ids": [42288], "bare_ids": [9949, 36042], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Samuel", "spaced_ids": [34891], "bare_ids": [57528], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Sarah", "spaced_ids": [9151], "bare_ids": [22207], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Scott", "spaced_ids": [22874], "bare_ids": [38432], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Simon", "spaced_ids": [27621], "bare_ids": [28238], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Sophie", "spaced_ids": [48923], "bare_ids": [2553, 38412], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Susan", "spaced_ids": [36674], "bare_ids": [23300, 309], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Thomas", "spaced_ids": [16960], "bare_ids": [27229], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Tim", "spaced_ids": [13146], "bare_ids": [19861], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Tom", "spaced_ids": [11722], "bare_ids": [21155], "pairs": 5, "prompts_starting_with_name": 2}
+{"name": "Victor", "spaced_ids": [23299], "bare_ids": [61409], "pairs": 5, "prompts_starting_with_name": 0}
+{"name": "Victoria", "spaced_ids": [44522], "bare_ids": [61409, 1375], "pairs": 5, "prompts_starting_with_name": 0}

@@ -1,0 +1,689 @@
+set,split,family,pair,prompt,seed,quantity,block,depth_from,depth_to,direction,value,iterations,residual,converged,note
+fixed,test,F03,P011,Q0021,11,sigma_max,last,8,9,,6.57982731,12,0.004838796332478523,True,
+fixed,test,F03,P011,Q0021,11,sigma_max,full,8,9,,9.39698124,30,0.007889486849308014,True,
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,8,9,rank1,0.892730258,117,2.6901241862039466e-06,True,real -0.612738 imag -0.649245
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,8,9,rank2,0.892730258,117,2.6901241862039466e-06,True,real -0.612738 imag 0.649245
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,8,9,rank3,0.808737444,117,0.00020191377239472873,True,real 0.599842 imag -0.542445
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,8,9,rank1,0.892730288,101,2.6932900251142226e-06,True,real -0.612738 imag -0.649245
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,8,9,rank2,0.892730288,101,2.6932900251142226e-06,True,real -0.612738 imag 0.649245
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,8,9,rank3,0.851316851,101,0.0002990213329738184,True,real 0.840056 imag -0.138007
+fixed,test,F03,P011,Q0021,11,sigma_max,last,16,17,,6.92213631,21,0.007388914003968239,True,
+fixed,test,F03,P011,Q0021,11,sigma_max,full,16,17,,9.41439342,22,0.007433766033500433,True,
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,16,17,rank1,0.786758771,65,0.00011907369316249008,True,real -0.771281 imag -0.155288
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,16,17,rank2,0.786758771,65,0.00011907369316249008,True,real -0.771281 imag 0.155288
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,16,17,rank3,0.782822341,65,4.586144454138842e-05,True,real -0.498386 imag -0.603674
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,16,17,rank1,0.84721753,85,0.0009436269295686995,True,real 0.819607 imag -0.214529
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,16,17,rank2,0.84721753,85,0.0009436269295686995,True,real 0.819607 imag 0.214529
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,16,17,rank3,0.818928166,85,0.0004397454802805004,True,real -0.576854 imag -0.581277
+fixed,test,F03,P011,Q0021,11,sigma_max,last,32,33,,7.00483608,20,0.006719924509525299,True,
+fixed,test,F03,P011,Q0021,11,sigma_max,full,32,33,,9.39963818,24,0.00667644152417779,True,
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,32,33,rank1,0.792333053,83,0.00012429970671661686,True,real -0.252947 imag -0.750873
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,32,33,rank2,0.792333053,83,0.00012429970671661686,True,real -0.252947 imag 0.750873
+fixed,test,F03,P011,Q0021,11,eigenvalue,last,32,33,rank3,0.788231079,83,3.1815387312365017e-06,True,real -0.510769 imag -0.600353
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,32,33,rank1,0.87654785,101,2.7539589293105695e-06,True,real -0.636689 imag -0.602464
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,32,33,rank2,0.87654785,101,2.7539589293105695e-06,True,real -0.636689 imag 0.602464
+fixed,test,F03,P011,Q0021,11,eigenvalue,full,32,33,rank3,0.835129013,101,0.0006120664653226065,True,real 0.806454 imag -0.216963
+fixed,test,F03,P011,Q0021,11,fd_check,last,8,9,top,0.000170086046,,,,autodiff 6.57983 finite difference 6.57871 eps 0.001 of the state length
+fixed,test,F03,P011,Q0021,11,fd_check,last,8,9,random1,3.49149409e-05,,,,autodiff 0.708463 finite difference 0.708487 eps 0.001 of the state length
+fixed,test,F03,P011,Q0021,11,fd_check,last,8,9,random2,5.99909073e-05,,,,autodiff 0.690525 finite difference 0.690567 eps 0.001 of the state length
+fixed,test,F03,P011,Q0021,11,fd_check,last,8,9,random3,5.70732889e-06,,,,autodiff 0.668386 finite difference 0.66839 eps 0.001 of the state length
+fixed,test,F03,P011,Q0021,11,fd_check,last,16,17,top,0.000334991829,,,,autodiff 6.92214 finite difference 6.91982 eps 0.001 of the state length
+fixed,test,F03,P011,Q0021,11,fd_check,last,16,17,random1,8.27669325e-05,,,,autodiff 0.702867 finite difference 0.702925 eps 0.001 of the state length
+fixed,test,F03,P011,Q0021,11,fd_check,last,16,17,random2,7.52971019e-05,,,,autodiff 0.690269 finite difference 0.690217 eps 0.001 of the state length
+fixed,test,F03,P011,Q0021,11,fd_check,last,16,17,random3,9.8312159e-06,,,,autodiff 0.666907 finite difference 0.666901 eps 0.001 of the state length
+fixed,test,F03,P011,Q0021,11,sigma_max_product,last,8,16,,4.60976315,6,0.008196723647415638,True,
+fixed,test,F03,P011,Q0021,11,gain_of_top_direction,last,8,16,top of J_8,1.56988144,,,,
+fixed,test,F03,P011,Q0021,11,sigma_max_product,last,8,32,,0.101237752,7,0.015267658047378063,True,
+fixed,test,F03,P011,Q0021,11,gain_of_top_direction,last,8,32,top of J_8,0.0276953448,,,,
+fixed,test,F03,P011,Q0021,11,predicted_amplification,last,8,16,random1,0.126985305,,,,
+fixed,test,F03,P011,Q0021,11,predicted_amplification,last,8,32,random1,0.00272507742,,,,
+fixed,test,F03,P011,Q0021,11,predicted_amplification,last,8,16,random2,0.0971369936,,,,
+fixed,test,F03,P011,Q0021,11,predicted_amplification,last,8,32,random2,0.00221301325,,,,
+fixed,test,F03,P011,Q0021,11,predicted_amplification,last,8,16,random3,0.0876429338,,,,
+fixed,test,F03,P011,Q0021,11,predicted_amplification,last,8,32,random3,0.0017579044,,,,
+fixed,test,F06,P026,Q0051,11,sigma_max,last,8,9,,6.65600634,17,0.00501239113509655,True,
+fixed,test,F06,P026,Q0051,11,sigma_max,full,8,9,,9.33375168,12,0.005171853583306074,True,
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,8,9,rank1,0.774445599,104,6.284273520854214e-05,True,real -0.241091 imag -0.735963
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,8,9,rank2,0.774445599,104,6.284273520854214e-05,True,real -0.241091 imag 0.735963
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,8,9,rank3,0.750629573,104,0.0003609404973940944,True,real -0.150129 imag -0.735463
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,8,9,rank1,1.08966464,84,1.9326257367821482e-06,True,real 1.08966 imag 0
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,8,9,rank2,0.810802346,84,0.0006162510357702358,True,real -0.70786 imag 0.395391
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,8,9,rank3,0.810802346,84,0.0006162510357702358,True,real -0.70786 imag -0.395391
+fixed,test,F06,P026,Q0051,11,sigma_max,last,16,17,,6.62126637,19,0.005885355174541473,True,
+fixed,test,F06,P026,Q0051,11,sigma_max,full,16,17,,9.16174889,15,0.005728662479668856,True,
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,16,17,rank1,0.836645989,65,8.709693300223083e-06,True,real -0.836646 imag 0
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,16,17,rank2,0.778934144,65,0.0005638183762462681,True,real -0.239507 imag 0.741198
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,16,17,rank3,0.778934144,65,0.0005638183762462681,True,real -0.239507 imag -0.741198
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,16,17,rank1,0.902708179,66,0.0003331133986551346,True,real 0.902708 imag 0
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,16,17,rank2,0.841147282,66,0.0005857489710721971,True,real -0.742749 imag 0.394782
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,16,17,rank3,0.841147282,66,0.0005857489710721971,True,real -0.742749 imag -0.394782
+fixed,test,F06,P026,Q0051,11,sigma_max,last,32,33,,6.72036886,27,0.005073453765362501,True,
+fixed,test,F06,P026,Q0051,11,sigma_max,full,32,33,,8.92678642,16,0.007035840768367052,True,
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,32,33,rank1,0.863426351,65,4.4931234167497966e-06,True,real -0.863426 imag 0
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,32,33,rank2,0.799956082,65,0.00015643626036830185,True,real -0.250743 imag 0.759643
+fixed,test,F06,P026,Q0051,11,eigenvalue,last,32,33,rank3,0.799956082,65,0.00015643626036830185,True,real -0.250743 imag -0.759643
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,32,33,rank1,0.863425347,142,2.364141919100881e-06,True,real -0.863425 imag 0
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,32,33,rank2,0.828613407,142,0.00023508038931013066,True,real 0.61315 imag 0.557357
+fixed,test,F06,P026,Q0051,11,eigenvalue,full,32,33,rank3,0.828613407,142,0.00023508038931013066,True,real 0.61315 imag -0.557357
+fixed,test,F06,P026,Q0051,11,fd_check,last,8,9,top,0.000147292107,,,,autodiff 6.65601 finite difference 6.65503 eps 0.001 of the state length
+fixed,test,F06,P026,Q0051,11,fd_check,last,8,9,random1,1.00790509e-06,,,,autodiff 0.650509 finite difference 0.650508 eps 0.001 of the state length
+fixed,test,F06,P026,Q0051,11,fd_check,last,8,9,random2,6.17246643e-05,,,,autodiff 0.695271 finite difference 0.695228 eps 0.001 of the state length
+fixed,test,F06,P026,Q0051,11,fd_check,last,8,9,random3,2.06893717e-05,,,,autodiff 0.659733 finite difference 0.659719 eps 0.001 of the state length
+fixed,test,F06,P026,Q0051,11,fd_check,last,16,17,top,0.0001471287,,,,autodiff 6.62127 finite difference 6.62029 eps 0.001 of the state length
+fixed,test,F06,P026,Q0051,11,fd_check,last,16,17,random1,4.0841964e-05,,,,autodiff 0.646513 finite difference 0.646539 eps 0.001 of the state length
+fixed,test,F06,P026,Q0051,11,fd_check,last,16,17,random2,9.08093363e-05,,,,autodiff 0.699035 finite difference 0.698972 eps 0.001 of the state length
+fixed,test,F06,P026,Q0051,11,fd_check,last,16,17,random3,8.01731369e-05,,,,autodiff 0.643083 finite difference 0.643135 eps 0.001 of the state length
+fixed,test,F06,P026,Q0051,11,sigma_max_product,last,8,16,,3.49490809,6,0.005835734773427248,True,
+fixed,test,F06,P026,Q0051,11,gain_of_top_direction,last,8,16,top of J_8,1.27513969,,,,
+fixed,test,F06,P026,Q0051,11,sigma_max_product,last,8,32,,0.280154049,4,6.096724519011332e-06,True,
+fixed,test,F06,P026,Q0051,11,gain_of_top_direction,last,8,32,top of J_8,0.0285698157,,,,
+fixed,test,F06,P026,Q0051,11,predicted_amplification,last,8,16,random1,0.123335812,,,,
+fixed,test,F06,P026,Q0051,11,predicted_amplification,last,8,32,random1,0.00739404108,,,,
+fixed,test,F06,P026,Q0051,11,predicted_amplification,last,8,16,random2,0.122121534,,,,
+fixed,test,F06,P026,Q0051,11,predicted_amplification,last,8,32,random2,0.00846418989,,,,
+fixed,test,F06,P026,Q0051,11,predicted_amplification,last,8,16,random3,0.121963821,,,,
+fixed,test,F06,P026,Q0051,11,predicted_amplification,last,8,32,random3,0.00808589223,,,,
+fixed,test,F07,P031,Q0061,11,sigma_max,last,8,9,,6.57905102,12,0.004717147909104824,True,
+fixed,test,F07,P031,Q0061,11,sigma_max,full,8,9,,9.36071301,15,0.005060640163719654,True,
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,8,9,rank1,1.00940441,63,2.5996856337127e-06,True,real -1.0094 imag 0
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,8,9,rank2,0.813767097,63,0.0005631738293150789,True,real 0.0478274 imag 0.81236
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,8,9,rank3,0.813767097,63,0.0005631738293150789,True,real 0.0478274 imag -0.81236
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,8,9,rank1,1.00940416,198,2.4754237318286894e-06,True,real -1.0094 imag 0
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,8,9,rank2,0.819542023,198,0.0008959774782033085,True,real 0.64356 imag 0.507424
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,8,9,rank3,0.819542023,198,0.0008959774782033085,True,real 0.64356 imag -0.507424
+fixed,test,F07,P031,Q0061,11,sigma_max,last,16,17,,7.48405886,8,0.0019346827175468206,True,
+fixed,test,F07,P031,Q0061,11,sigma_max,full,16,17,,9.24459934,16,0.005865457467734814,True,
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,16,17,rank1,0.902462575,98,2.6303093488929985e-06,True,real -0.770292 imag -0.470201
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,16,17,rank2,0.902462575,98,2.6303093488929985e-06,True,real -0.770292 imag 0.470201
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,16,17,rank3,0.800991344,98,0.0005865729333351851,True,real 0.485649 imag -0.636971
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,16,17,rank1,0.902461992,336,2.653818820976432e-06,True,real -0.770291 imag -0.470201
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,16,17,rank2,0.902461992,336,2.653818820976432e-06,True,real -0.770291 imag 0.470201
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,16,17,rank3,0.815436219,336,0.00021410503471516707,True,real 0.649884 imag -0.492531
+fixed,test,F07,P031,Q0061,11,sigma_max,last,32,33,,7.51622677,10,0.0018269080901518464,True,
+fixed,test,F07,P031,Q0061,11,sigma_max,full,32,33,,9.27162647,16,0.006395718082785606,True,
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,32,33,rank1,0.898741911,99,2.6991845492737235e-06,True,real -0.78643 imag -0.435046
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,32,33,rank2,0.898741911,99,2.6991845492737235e-06,True,real -0.78643 imag 0.435046
+fixed,test,F07,P031,Q0061,11,eigenvalue,last,32,33,rank3,0.803618555,99,0.0005915150330252669,True,real 0.488604 imag -0.63802
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,32,33,rank1,0.898741764,203,2.6522852309142285e-06,True,real -0.78643 imag -0.435046
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,32,33,rank2,0.898741764,203,2.6522852309142285e-06,True,real -0.78643 imag 0.435046
+fixed,test,F07,P031,Q0061,11,eigenvalue,full,32,33,rank3,0.813220444,203,0.0006350242727767314,True,real 0.650145 imag -0.488507
+fixed,test,F07,P031,Q0061,11,fd_check,last,8,9,top,1.62350958e-05,,,,autodiff 6.57905 finite difference 6.57916 eps 0.001 of the state length
+fixed,test,F07,P031,Q0061,11,fd_check,last,8,9,random1,5.51968517e-05,,,,autodiff 0.656552 finite difference 0.656589 eps 0.001 of the state length
+fixed,test,F07,P031,Q0061,11,fd_check,last,8,9,random2,3.26312378e-05,,,,autodiff 0.648448 finite difference 0.648469 eps 0.001 of the state length
+fixed,test,F07,P031,Q0061,11,fd_check,last,8,9,random3,3.39114098e-05,,,,autodiff 0.66791 finite difference 0.667933 eps 0.001 of the state length
+fixed,test,F07,P031,Q0061,11,fd_check,last,16,17,top,0.000304296681,,,,autodiff 7.48406 finite difference 7.48178 eps 0.001 of the state length
+fixed,test,F07,P031,Q0061,11,fd_check,last,16,17,random1,4.61244297e-05,,,,autodiff 0.639668 finite difference 0.639697 eps 0.001 of the state length
+fixed,test,F07,P031,Q0061,11,fd_check,last,16,17,random2,2.58248837e-06,,,,autodiff 0.646249 finite difference 0.646247 eps 0.001 of the state length
+fixed,test,F07,P031,Q0061,11,fd_check,last,16,17,random3,1.89493659e-06,,,,autodiff 0.660549 finite difference 0.660547 eps 0.001 of the state length
+fixed,test,F07,P031,Q0061,11,sigma_max_product,last,8,16,,8.12845612,6,0.0013037562603130937,True,
+fixed,test,F07,P031,Q0061,11,gain_of_top_direction,last,8,16,top of J_8,4.57328033,,,,
+fixed,test,F07,P031,Q0061,11,sigma_max_product,last,8,32,,1.33968079,6,0.0006370907067321241,True,
+fixed,test,F07,P031,Q0061,11,gain_of_top_direction,last,8,32,top of J_8,0.650888264,,,,
+fixed,test,F07,P031,Q0061,11,predicted_amplification,last,8,16,random1,0.199716898,,,,
+fixed,test,F07,P031,Q0061,11,predicted_amplification,last,8,32,random1,0.0202985818,,,,
+fixed,test,F07,P031,Q0061,11,predicted_amplification,last,8,16,random2,0.102148031,,,,
+fixed,test,F07,P031,Q0061,11,predicted_amplification,last,8,32,random2,0.0136225367,,,,
+fixed,test,F07,P031,Q0061,11,predicted_amplification,last,8,16,random3,0.162860396,,,,
+fixed,test,F07,P031,Q0061,11,predicted_amplification,last,8,32,random3,0.0243189229,,,,
+fixed,test,F09,P041,Q0081,11,sigma_max,last,8,9,,7.7663641,12,0.004327263683080673,True,
+fixed,test,F09,P041,Q0081,11,sigma_max,full,8,9,,8.52964497,22,0.006501014810055494,True,
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,8,9,rank1,1.2009092,133,2.314723319150097e-06,True,real -1.20091 imag 0
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,8,9,rank2,0.833875212,133,2.890219076988207e-06,True,real -0.833875 imag 0
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,8,9,rank3,0.761545144,133,0.0008316235042160658,True,real 0.386736 imag -0.656038
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,8,9,rank1,1.20090794,115,2.3683305746144796e-06,True,real -1.20091 imag 0
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,8,9,rank2,0.833874179,115,0.0004898568994415177,True,real -0.833874 imag 0
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,8,9,rank3,0.821962432,115,0.000261512090262472,True,real 0.116325 imag -0.81369
+fixed,test,F09,P041,Q0081,11,sigma_max,last,16,17,,6.72760582,15,0.00456667598336935,True,
+fixed,test,F09,P041,Q0081,11,sigma_max,full,16,17,,9.29234505,37,0.006926721893250942,True,
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,16,17,rank1,0.783547043,119,2.8371229850089986e-06,True,real -0.768331 imag -0.153667
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,16,17,rank2,0.783547043,119,2.8371229850089986e-06,True,real -0.768331 imag 0.153667
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,16,17,rank3,0.742389799,119,0.00059640566739889,True,real -0.400676 imag -0.624981
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,16,17,rank1,0.855985769,120,2.7885905448693246e-06,True,real 0.144448 imag -0.84371
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,16,17,rank2,0.855985769,120,2.7885905448693246e-06,True,real 0.144448 imag 0.84371
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,16,17,rank3,0.809017435,120,0.0001654847461748065,True,real -0.0699754 imag -0.805986
+fixed,test,F09,P041,Q0081,11,sigma_max,last,32,33,,6.80417538,14,0.005224674940109253,True,
+fixed,test,F09,P041,Q0081,11,sigma_max,full,32,33,,9.27947235,39,0.007389865815639496,True,
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,32,33,rank1,0.78551437,83,3.081068806381149e-06,True,real -0.718091 imag -0.318399
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,32,33,rank2,0.78551437,83,3.081068806381149e-06,True,real -0.718091 imag 0.318399
+fixed,test,F09,P041,Q0081,11,eigenvalue,last,32,33,rank3,0.777072502,83,2.958616240924437e-05,True,real -0.762232 imag -0.151144
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,32,33,rank1,0.862447794,121,2.7073667928438938e-06,True,real 0.133048 imag -0.852123
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,32,33,rank2,0.862447794,121,2.7073667928438938e-06,True,real 0.133048 imag 0.852123
+fixed,test,F09,P041,Q0081,11,eigenvalue,full,32,33,rank3,0.808476622,121,0.0002497692788921299,True,real -0.0754424 imag -0.804949
+fixed,test,F09,P041,Q0081,11,fd_check,last,8,9,top,0.000410014069,,,,autodiff 7.76636 finite difference 7.76955 eps 0.001 of the state length
+fixed,test,F09,P041,Q0081,11,fd_check,last,8,9,random1,3.56933637e-06,,,,autodiff 0.667963 finite difference 0.667961 eps 0.001 of the state length
+fixed,test,F09,P041,Q0081,11,fd_check,last,8,9,random2,7.23995537e-05,,,,autodiff 0.64874 finite difference 0.648787 eps 0.001 of the state length
+fixed,test,F09,P041,Q0081,11,fd_check,last,8,9,random3,3.54223188e-05,,,,autodiff 0.661296 finite difference 0.661272 eps 0.001 of the state length
+fixed,test,F09,P041,Q0081,11,fd_check,last,16,17,top,0.000214688522,,,,autodiff 6.72761 finite difference 6.72616 eps 0.001 of the state length
+fixed,test,F09,P041,Q0081,11,fd_check,last,16,17,random1,4.88594943e-05,,,,autodiff 0.647777 finite difference 0.647809 eps 0.001 of the state length
+fixed,test,F09,P041,Q0081,11,fd_check,last,16,17,random2,1.01716141e-05,,,,autodiff 0.627009 finite difference 0.627003 eps 0.001 of the state length
+fixed,test,F09,P041,Q0081,11,fd_check,last,16,17,random3,5.33416983e-06,,,,autodiff 0.636925 finite difference 0.636921 eps 0.001 of the state length
+fixed,test,F09,P041,Q0081,11,sigma_max_product,last,8,16,,2.37471676,20,0.015049776062369347,True,
+fixed,test,F09,P041,Q0081,11,gain_of_top_direction,last,8,16,top of J_8,1.53478968,,,,
+fixed,test,F09,P041,Q0081,11,sigma_max_product,last,8,32,,0.0472539589,6,0.01060028187930584,True,
+fixed,test,F09,P041,Q0081,11,gain_of_top_direction,last,8,32,top of J_8,0.0309264213,,,,
+fixed,test,F09,P041,Q0081,11,predicted_amplification,last,8,16,random1,0.0753841554,,,,
+fixed,test,F09,P041,Q0081,11,predicted_amplification,last,8,32,random1,0.000735094227,,,,
+fixed,test,F09,P041,Q0081,11,predicted_amplification,last,8,16,random2,0.0738909876,,,,
+fixed,test,F09,P041,Q0081,11,predicted_amplification,last,8,32,random2,0.00111085987,,,,
+fixed,test,F09,P041,Q0081,11,predicted_amplification,last,8,16,random3,0.0577580027,,,,
+fixed,test,F09,P041,Q0081,11,predicted_amplification,last,8,32,random3,0.000716613086,,,,
+fixed,test,F16,P076,Q0151,11,sigma_max,last,8,9,,5.89963961,13,0.006413981784135103,True,
+fixed,test,F16,P076,Q0151,11,sigma_max,full,8,9,,9.38364506,13,0.0038233306258916855,True,
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,8,9,rank1,0.748411258,101,0.0002301654087415609,True,real 0.331161 imag -0.671157
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,8,9,rank2,0.748411258,101,0.0002301654087415609,True,real 0.331161 imag 0.671157
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,8,9,rank3,0.746792722,101,2.79084560028983e-06,True,real -0.486507 imag -0.566578
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,8,9,rank1,1.03010251,220,2.2693728409269285e-06,True,real 1.0301 imag 0
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,8,9,rank2,0.785310839,220,0.0005035121254008034,True,real -0.599255 imag 0.50755
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,8,9,rank3,0.785310839,220,0.0005035121254008034,True,real -0.599255 imag -0.50755
+fixed,test,F16,P076,Q0151,11,sigma_max,last,16,17,,6.19594669,11,0.005787375383079052,True,
+fixed,test,F16,P076,Q0151,11,sigma_max,full,16,17,,9.50936127,13,0.004617745988070965,True,
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,16,17,rank1,0.775794802,135,2.763680535585311e-06,True,real -0.534061 imag -0.562705
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,16,17,rank2,0.775794802,135,2.763680535585311e-06,True,real -0.534061 imag 0.562705
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,16,17,rank3,0.738279491,135,0.0006376214525225229,True,real 0.503648 imag -0.539811
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,16,17,rank1,0.856483582,103,7.845442366415831e-05,True,real -0.339181 imag -0.786461
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,16,17,rank2,0.856483582,103,7.845442366415831e-05,True,real -0.339181 imag 0.786461
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,16,17,rank3,0.838219575,103,0.00026404057627555847,True,real 0.490945 imag -0.679401
+fixed,test,F16,P076,Q0151,11,sigma_max,last,32,33,,6.19777918,13,0.0055718133226037025,True,
+fixed,test,F16,P076,Q0151,11,sigma_max,full,32,33,,9.41007805,13,0.0040944237262010574,True,
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,32,33,rank1,0.787551344,153,2.8287736572020025e-06,True,real -0.55349 imag -0.560255
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,32,33,rank2,0.787551344,153,2.8287736572020025e-06,True,real -0.55349 imag 0.560255
+fixed,test,F16,P076,Q0151,11,eigenvalue,last,32,33,rank3,0.744139698,153,0.0003654103791714707,True,real 0.506822 imag -0.544863
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,32,33,rank1,0.875523956,85,0.00021388518058096384,True,real -0.345344 imag -0.804537
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,32,33,rank2,0.875523956,85,0.00021388518058096384,True,real -0.345344 imag 0.804537
+fixed,test,F16,P076,Q0151,11,eigenvalue,full,32,33,rank3,0.84468672,85,0.0005668415227926269,True,real 0.470092 imag -0.70179
+fixed,test,F16,P076,Q0151,11,fd_check,last,8,9,top,0.000163993508,,,,autodiff 5.89964 finite difference 5.89867 eps 0.001 of the state length
+fixed,test,F16,P076,Q0151,11,fd_check,last,8,9,random1,4.50657988e-05,,,,autodiff 0.650726 finite difference 0.650755 eps 0.001 of the state length
+fixed,test,F16,P076,Q0151,11,fd_check,last,8,9,random2,7.97630106e-05,,,,autodiff 0.626214 finite difference 0.626264 eps 0.001 of the state length
+fixed,test,F16,P076,Q0151,11,fd_check,last,8,9,random3,2.00522774e-05,,,,autodiff 0.6153 finite difference 0.615287 eps 0.001 of the state length
+fixed,test,F16,P076,Q0151,11,fd_check,last,16,17,top,0.000236188804,,,,autodiff 6.19595 finite difference 6.19448 eps 0.001 of the state length
+fixed,test,F16,P076,Q0151,11,fd_check,last,16,17,random1,2.44406209e-05,,,,autodiff 0.660902 finite difference 0.660918 eps 0.001 of the state length
+fixed,test,F16,P076,Q0151,11,fd_check,last,16,17,random2,7.39754192e-05,,,,autodiff 0.630891 finite difference 0.630844 eps 0.001 of the state length
+fixed,test,F16,P076,Q0151,11,fd_check,last,16,17,random3,6.84305072e-05,,,,autodiff 0.617556 finite difference 0.617599 eps 0.001 of the state length
+fixed,test,F16,P076,Q0151,11,sigma_max_product,last,8,16,,3.20506883,11,0.014100872911512852,True,
+fixed,test,F16,P076,Q0151,11,gain_of_top_direction,last,8,16,top of J_8,1.1497786,,,,
+fixed,test,F16,P076,Q0151,11,sigma_max_product,last,8,32,,0.0519126952,6,0.011116418987512589,True,
+fixed,test,F16,P076,Q0151,11,gain_of_top_direction,last,8,32,top of J_8,0.0115028471,,,,
+fixed,test,F16,P076,Q0151,11,predicted_amplification,last,8,16,random1,0.0902169415,,,,
+fixed,test,F16,P076,Q0151,11,predicted_amplification,last,8,32,random1,0.000670092934,,,,
+fixed,test,F16,P076,Q0151,11,predicted_amplification,last,8,16,random2,0.0532389312,,,,
+fixed,test,F16,P076,Q0151,11,predicted_amplification,last,8,32,random2,0.000900939378,,,,
+fixed,test,F16,P076,Q0151,11,predicted_amplification,last,8,16,random3,0.0682920505,,,,
+fixed,test,F16,P076,Q0151,11,predicted_amplification,last,8,32,random3,0.000836679528,,,,
+fixed,test,F22,P106,Q0211,11,sigma_max,last,8,9,,6.5877223,13,0.003748668823391199,True,
+fixed,test,F22,P106,Q0211,11,sigma_max,full,8,9,,10.2703094,17,0.004441173281520605,True,
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,8,9,rank1,0.773963274,177,2.7848022119382017e-06,True,real -0.146964 imag -0.759882
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,8,9,rank2,0.773963274,177,2.7848022119382017e-06,True,real -0.146964 imag 0.759882
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,8,9,rank3,0.74917492,177,0.000724120061136582,True,real -0.261654 imag -0.701997
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,8,9,rank1,0.953324499,67,0.0002450492844929331,True,real 0.953324 imag 0
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,8,9,rank2,0.901022425,67,0.0003284266934763272,True,real -0.268946 imag 0.859947
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,8,9,rank3,0.901022425,67,0.0003284266934763272,True,real -0.268946 imag -0.859947
+fixed,test,F22,P106,Q0211,11,sigma_max,last,16,17,,7.16798735,12,0.0044600991532206535,True,
+fixed,test,F22,P106,Q0211,11,sigma_max,full,16,17,,9.25271416,37,0.007989470846951008,True,
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,16,17,rank1,0.817850255,137,2.6205518541991552e-06,True,real -0.232753 imag -0.784031
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,16,17,rank2,0.817850255,137,2.6205518541991552e-06,True,real -0.232753 imag 0.784031
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,16,17,rank3,0.783473342,137,0.0003958839265314859,True,real 0.681513 imag -0.386486
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,16,17,rank1,0.920953162,67,4.992596041268682e-05,True,real -0.920953 imag 0
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,16,17,rank2,0.905104405,67,0.00023124685532150517,True,real -0.400449 imag 0.811699
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,16,17,rank3,0.905104405,67,0.00023124685532150517,True,real -0.400449 imag -0.811699
+fixed,test,F22,P106,Q0211,11,sigma_max,last,32,33,,7.15579176,13,0.003578334813937545,True,
+fixed,test,F22,P106,Q0211,11,sigma_max,full,32,33,,9.25471878,31,0.007145005278289318,True,
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,32,33,rank1,0.811016849,137,2.6988204271409264e-06,True,real -0.239415 imag -0.774874
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,32,33,rank2,0.811016849,137,2.6988204271409264e-06,True,real -0.239415 imag 0.774874
+fixed,test,F22,P106,Q0211,11,eigenvalue,last,32,33,rank3,0.788987627,137,0.0002824185732900533,True,real 0.688327 imag -0.385627
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,32,33,rank1,0.928382576,85,6.860461539678081e-05,True,real 0.928383 imag 0
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,32,33,rank2,0.906503373,85,1.132304296140674e-05,True,real -0.392747 imag 0.817006
+fixed,test,F22,P106,Q0211,11,eigenvalue,full,32,33,rank3,0.906503373,85,1.132304296140674e-05,True,real -0.392747 imag -0.817006
+fixed,test,F22,P106,Q0211,11,fd_check,last,8,9,top,0.000123991573,,,,autodiff 6.58772 finite difference 6.58691 eps 0.001 of the state length
+fixed,test,F22,P106,Q0211,11,fd_check,last,8,9,random1,0.000147175444,,,,autodiff 0.641505 finite difference 0.641599 eps 0.001 of the state length
+fixed,test,F22,P106,Q0211,11,fd_check,last,8,9,random2,4.15979656e-05,,,,autodiff 0.663421 finite difference 0.663393 eps 0.001 of the state length
+fixed,test,F22,P106,Q0211,11,fd_check,last,8,9,random3,2.66697405e-05,,,,autodiff 0.666005 finite difference 0.666023 eps 0.001 of the state length
+fixed,test,F22,P106,Q0211,11,fd_check,last,16,17,top,0.000270084023,,,,autodiff 7.16799 finite difference 7.16605 eps 0.001 of the state length
+fixed,test,F22,P106,Q0211,11,fd_check,last,16,17,random1,9.16684703e-05,,,,autodiff 0.641117 finite difference 0.641058 eps 0.001 of the state length
+fixed,test,F22,P106,Q0211,11,fd_check,last,16,17,random2,8.51198619e-06,,,,autodiff 0.658229 finite difference 0.658235 eps 0.001 of the state length
+fixed,test,F22,P106,Q0211,11,fd_check,last,16,17,random3,6.54908521e-05,,,,autodiff 0.661658 finite difference 0.661702 eps 0.001 of the state length
+fixed,test,F22,P106,Q0211,11,sigma_max_product,last,8,16,,2.85074997,19,0.017707616090774536,True,
+fixed,test,F22,P106,Q0211,11,gain_of_top_direction,last,8,16,top of J_8,1.55951846,,,,
+fixed,test,F22,P106,Q0211,11,sigma_max_product,last,8,32,,0.090518944,8,0.00644540973007679,True,
+fixed,test,F22,P106,Q0211,11,gain_of_top_direction,last,8,32,top of J_8,0.0312431511,,,,
+fixed,test,F22,P106,Q0211,11,predicted_amplification,last,8,16,random1,0.0879490493,,,,
+fixed,test,F22,P106,Q0211,11,predicted_amplification,last,8,32,random1,0.00171395569,,,,
+fixed,test,F22,P106,Q0211,11,predicted_amplification,last,8,16,random2,0.093585089,,,,
+fixed,test,F22,P106,Q0211,11,predicted_amplification,last,8,32,random2,0.00172469659,,,,
+fixed,test,F22,P106,Q0211,11,predicted_amplification,last,8,16,random3,0.100433283,,,,
+fixed,test,F22,P106,Q0211,11,predicted_amplification,last,8,32,random3,0.00195571629,,,,
+fixed,test,F24,P116,Q0231,11,sigma_max,last,8,9,,6.27671003,13,0.0069894553162157536,True,
+fixed,test,F24,P116,Q0231,11,sigma_max,full,8,9,,7.94631052,40,0.007242548745125532,True,
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,8,9,rank1,0.873260828,153,2.582569471231733e-06,True,real -0.838847 imag -0.242736
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,8,9,rank2,0.873260828,153,2.582569471231733e-06,True,real -0.838847 imag 0.242736
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,8,9,rank3,0.754461043,153,0.0006340264115787525,True,real 0.484931 imag -0.577974
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,8,9,rank1,0.873260599,119,2.601553284272804e-06,True,real -0.838847 imag -0.242736
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,8,9,rank2,0.873260599,119,2.601553284272804e-06,True,real -0.838847 imag 0.242736
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,8,9,rank3,0.832563792,119,0.0003432931715689684,True,real 0.300585 imag -0.776409
+fixed,test,F24,P116,Q0231,11,sigma_max,last,16,17,,6.24880886,14,0.007672105450183153,True,
+fixed,test,F24,P116,Q0231,11,sigma_max,full,16,17,,8.49472332,22,0.00597137026488781,True,
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,16,17,rank1,0.779137971,67,0.00044082494527527817,True,real -0.768098 imag 0.130698
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,16,17,rank2,0.779137971,67,0.00044082494527527817,True,real -0.768098 imag -0.130698
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,16,17,rank3,0.761063271,67,0.00026059039781776354,True,real 0.761063 imag 0
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,16,17,rank1,0.836382204,167,7.927606966767595e-06,True,real -0.836382 imag 0
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,16,17,rank2,0.789313711,167,0.00044128698482589536,True,real 0.555393 imag 0.560852
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,16,17,rank3,0.789313711,167,0.00044128698482589536,True,real 0.555393 imag -0.560852
+fixed,test,F24,P116,Q0231,11,sigma_max,last,32,33,,6.24488306,28,0.009143408387899399,True,
+fixed,test,F24,P116,Q0231,11,sigma_max,full,32,33,,8.40577412,26,0.005443801637738943,True,
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,32,33,rank1,0.800528856,66,0.00024264759490452622,True,real -0.793865 imag -0.103077
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,32,33,rank2,0.800528856,66,0.00024264759490452622,True,real -0.793865 imag 0.103077
+fixed,test,F24,P116,Q0231,11,eigenvalue,last,32,33,rank3,0.774965341,66,4.693704268107324e-05,True,real -0.435088 imag -0.641303
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,32,33,rank1,0.872852885,122,2.6742531499238382e-06,True,real -0.872853 imag 0
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,32,33,rank2,0.845794703,122,5.247006395766992e-06,True,real -0.845795 imag 0
+fixed,test,F24,P116,Q0231,11,eigenvalue,full,32,33,rank3,0.800471353,122,8.656524333621469e-05,True,real -0.793818 imag -0.102996
+fixed,test,F24,P116,Q0231,11,fd_check,last,8,9,top,0.000101950777,,,,autodiff 6.27671 finite difference 6.27607 eps 0.001 of the state length
+fixed,test,F24,P116,Q0231,11,fd_check,last,8,9,random1,0.000212654941,,,,autodiff 0.667926 finite difference 0.668069 eps 0.001 of the state length
+fixed,test,F24,P116,Q0231,11,fd_check,last,8,9,random2,4.76523702e-05,,,,autodiff 0.682949 finite difference 0.682981 eps 0.001 of the state length
+fixed,test,F24,P116,Q0231,11,fd_check,last,8,9,random3,4.69919146e-05,,,,autodiff 0.627859 finite difference 0.62783 eps 0.001 of the state length
+fixed,test,F24,P116,Q0231,11,fd_check,last,16,17,top,4.67771034e-05,,,,autodiff 6.24881 finite difference 6.24852 eps 0.001 of the state length
+fixed,test,F24,P116,Q0231,11,fd_check,last,16,17,random1,0.000185314533,,,,autodiff 0.663223 finite difference 0.6631 eps 0.001 of the state length
+fixed,test,F24,P116,Q0231,11,fd_check,last,16,17,random2,3.85976942e-05,,,,autodiff 0.670206 finite difference 0.670232 eps 0.001 of the state length
+fixed,test,F24,P116,Q0231,11,fd_check,last,16,17,random3,1.13364667e-05,,,,autodiff 0.61516 finite difference 0.615153 eps 0.001 of the state length
+fixed,test,F24,P116,Q0231,11,sigma_max_product,last,8,16,,4.49586868,8,0.004622309468686581,True,
+fixed,test,F24,P116,Q0231,11,gain_of_top_direction,last,8,16,top of J_8,1.62720287,,,,
+fixed,test,F24,P116,Q0231,11,sigma_max_product,last,8,32,,0.140287742,7,0.0005341306678019464,True,
+fixed,test,F24,P116,Q0231,11,gain_of_top_direction,last,8,32,top of J_8,0.0398178957,,,,
+fixed,test,F24,P116,Q0231,11,predicted_amplification,last,8,16,random1,0.102225918,,,,
+fixed,test,F24,P116,Q0231,11,predicted_amplification,last,8,32,random1,0.00151935264,,,,
+fixed,test,F24,P116,Q0231,11,predicted_amplification,last,8,16,random2,0.0697769193,,,,
+fixed,test,F24,P116,Q0231,11,predicted_amplification,last,8,32,random2,0.00150932518,,,,
+fixed,test,F24,P116,Q0231,11,predicted_amplification,last,8,16,random3,0.0622567152,,,,
+fixed,test,F24,P116,Q0231,11,predicted_amplification,last,8,32,random3,0.000627333876,,,,
+fixed,test,F26,P126,Q0251,11,sigma_max,last,8,9,,6.33240557,9,0.0069105480797588825,True,
+fixed,test,F26,P126,Q0251,11,sigma_max,full,8,9,,10.3916788,17,0.004522325936704874,True,
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,8,9,rank1,0.890295332,46,0.00023199584768438328,True,real -0.890295 imag 0
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,8,9,rank2,0.847557473,46,0.00020771518657631286,True,real -0.636983 imag 0.559112
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,8,9,rank3,0.847557473,46,0.00020771518657631286,True,real -0.636983 imag -0.559112
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,8,9,rank1,0.890302056,120,2.659551117216109e-06,True,real -0.890302 imag 0
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,8,9,rank2,0.880220862,120,8.031321135565778e-05,True,real 0.880221 imag 0
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,8,9,rank3,0.847548384,120,5.641563143781742e-05,True,real -0.636961 imag -0.559124
+fixed,test,F26,P126,Q0251,11,sigma_max,last,16,17,,6.57403564,19,0.006718984339386225,True,
+fixed,test,F26,P126,Q0251,11,sigma_max,full,16,17,,10.1138353,16,0.004350102972239256,True,
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,16,17,rank1,0.850739781,102,2.6701939535052508e-06,True,real -0.618347 imag 0.584299
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,16,17,rank2,0.850739781,102,2.6701939535052508e-06,True,real -0.618347 imag -0.584299
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,16,17,rank3,0.798464009,102,0.0003569505048500953,True,real 0.798464 imag 0
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,16,17,rank1,0.922874094,102,2.664209513513532e-06,True,real -0.609751 imag -0.692749
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,16,17,rank2,0.922874094,102,2.664209513513532e-06,True,real -0.609751 imag 0.692749
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,16,17,rank3,0.864995306,102,0.00014138018200463468,True,real -0.522108 imag -0.689652
+fixed,test,F26,P126,Q0251,11,sigma_max,last,32,33,,6.72647047,16,0.005587021354585886,True,
+fixed,test,F26,P126,Q0251,11,sigma_max,full,32,33,,10.0786562,17,0.0028669671155512333,True,
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,32,33,rank1,0.846834929,64,0.0006809836224869673,True,real 0.846835 imag 0
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,32,33,rank2,0.844622561,64,3.3595471621585323e-06,True,real -0.597386 imag 0.597091
+fixed,test,F26,P126,Q0251,11,eigenvalue,last,32,33,rank3,0.844622561,64,3.3595471621585323e-06,True,real -0.597386 imag -0.597091
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,32,33,rank1,0.935382189,122,2.6580648758625474e-06,True,real -0.635444 imag -0.686404
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,32,33,rank2,0.935382189,122,2.6580648758625474e-06,True,real -0.635444 imag 0.686404
+fixed,test,F26,P126,Q0251,11,eigenvalue,full,32,33,rank3,0.852384972,122,0.0005966172466437277,True,real -0.520129 imag -0.675297
+fixed,test,F26,P126,Q0251,11,fd_check,last,8,9,top,6.91264175e-05,,,,autodiff 6.33241 finite difference 6.33197 eps 0.001 of the state length
+fixed,test,F26,P126,Q0251,11,fd_check,last,8,9,random1,2.39668221e-05,,,,autodiff 0.673967 finite difference 0.673951 eps 0.001 of the state length
+fixed,test,F26,P126,Q0251,11,fd_check,last,8,9,random2,2.1727314e-05,,,,autodiff 0.641933 finite difference 0.641947 eps 0.001 of the state length
+fixed,test,F26,P126,Q0251,11,fd_check,last,8,9,random3,1.10374626e-06,,,,autodiff 0.648026 finite difference 0.648025 eps 0.001 of the state length
+fixed,test,F26,P126,Q0251,11,fd_check,last,16,17,top,0.000272653051,,,,autodiff 6.57404 finite difference 6.57224 eps 0.001 of the state length
+fixed,test,F26,P126,Q0251,11,fd_check,last,16,17,random1,2.42310991e-05,,,,autodiff 0.669077 finite difference 0.66906 eps 0.001 of the state length
+fixed,test,F26,P126,Q0251,11,fd_check,last,16,17,random2,4.17460884e-05,,,,autodiff 0.633939 finite difference 0.633912 eps 0.001 of the state length
+fixed,test,F26,P126,Q0251,11,fd_check,last,16,17,random3,6.40343269e-05,,,,autodiff 0.638545 finite difference 0.638504 eps 0.001 of the state length
+fixed,test,F26,P126,Q0251,11,sigma_max_product,last,8,16,,3.99684644,12,0.023322751745581627,True,
+fixed,test,F26,P126,Q0251,11,gain_of_top_direction,last,8,16,top of J_8,1.63183844,,,,
+fixed,test,F26,P126,Q0251,11,sigma_max_product,last,8,32,,0.241991043,12,0.016648737713694572,True,
+fixed,test,F26,P126,Q0251,11,gain_of_top_direction,last,8,32,top of J_8,0.0641300082,,,,
+fixed,test,F26,P126,Q0251,11,predicted_amplification,last,8,16,random1,0.10789956,,,,
+fixed,test,F26,P126,Q0251,11,predicted_amplification,last,8,32,random1,0.00473328606,,,,
+fixed,test,F26,P126,Q0251,11,predicted_amplification,last,8,16,random2,0.102082283,,,,
+fixed,test,F26,P126,Q0251,11,predicted_amplification,last,8,32,random2,0.00505812569,,,,
+fixed,test,F26,P126,Q0251,11,predicted_amplification,last,8,16,random3,0.072425116,,,,
+fixed,test,F26,P126,Q0251,11,predicted_amplification,last,8,32,random3,0.00168019482,,,,
+fixed,test,F27,P131,Q0261,11,sigma_max,last,8,9,,6.3769393,11,0.0044028665870428085,True,
+fixed,test,F27,P131,Q0261,11,sigma_max,full,8,9,,8.16193104,19,0.007395689841359854,True,
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,8,9,rank1,0.777772556,103,0.00024960154175459335,True,real 0.652832 imag -0.422777
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,8,9,rank2,0.777772556,103,0.00024960154175459335,True,real 0.652832 imag 0.422777
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,8,9,rank3,0.774781183,103,7.17117503676011e-05,True,real 0.725596 imag -0.271655
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,8,9,rank1,0.817384501,322,1.12549981313438e-05,True,real 0.460378 imag 0.675403
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,8,9,rank2,0.817384501,322,1.12549981313438e-05,True,real 0.460378 imag -0.675403
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,8,9,rank3,0.798431991,322,0.0003087429451563673,True,real 0.798432 imag 0
+fixed,test,F27,P131,Q0261,11,sigma_max,last,16,17,,6.5369873,11,0.005015900358557701,True,
+fixed,test,F27,P131,Q0261,11,sigma_max,full,16,17,,8.70583725,17,0.006544553209096193,True,
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,16,17,rank1,0.832903036,83,1.2851838340339089e-05,True,real 0.411729 imag -0.724021
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,16,17,rank2,0.832903036,83,1.2851838340339089e-05,True,real 0.411729 imag 0.724021
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,16,17,rank3,0.824388065,83,0.0006885599512065854,True,real 0.742962 imag -0.357244
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,16,17,rank1,0.832899449,143,6.093019409643586e-05,True,real 0.411733 imag -0.724015
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,16,17,rank2,0.832899449,143,6.093019409643586e-05,True,real 0.411733 imag 0.724015
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,16,17,rank3,0.824255086,143,0.0007506444967048321,True,real 0.742915 imag -0.357035
+fixed,test,F27,P131,Q0261,11,sigma_max,last,32,33,,6.45573425,12,0.0062372698448598385,True,
+fixed,test,F27,P131,Q0261,11,sigma_max,full,32,33,,8.72362614,15,0.005725768860429525,True,
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,32,33,rank1,0.836673797,83,0.0002538673077840252,True,real 0.748596 imag -0.373667
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,32,33,rank2,0.836673797,83,0.0002538673077840252,True,real 0.748596 imag 0.373667
+fixed,test,F27,P131,Q0261,11,eigenvalue,last,32,33,rank3,0.828782937,83,1.659043131753682e-05,True,real 0.424987 imag -0.711525
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,32,33,rank1,0.836707568,125,0.0005892801160044816,True,real 0.748586 imag -0.373763
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,32,33,rank2,0.836707568,125,0.0005892801160044816,True,real 0.748586 imag 0.373763
+fixed,test,F27,P131,Q0261,11,eigenvalue,full,32,33,rank3,0.828718865,125,0.0006246331041437235,True,real 0.425017 imag -0.711432
+fixed,test,F27,P131,Q0261,11,fd_check,last,8,9,top,7.65698444e-05,,,,autodiff 6.37694 finite difference 6.37743 eps 0.001 of the state length
+fixed,test,F27,P131,Q0261,11,fd_check,last,8,9,random1,5.28368522e-05,,,,autodiff 0.630601 finite difference 0.630568 eps 0.001 of the state length
+fixed,test,F27,P131,Q0261,11,fd_check,last,8,9,random2,3.38773471e-05,,,,autodiff 0.640431 finite difference 0.640409 eps 0.001 of the state length
+fixed,test,F27,P131,Q0261,11,fd_check,last,8,9,random3,2.00513607e-05,,,,autodiff 0.612355 finite difference 0.612368 eps 0.001 of the state length
+fixed,test,F27,P131,Q0261,11,fd_check,last,16,17,top,0.000223720729,,,,autodiff 6.53699 finite difference 6.53552 eps 0.001 of the state length
+fixed,test,F27,P131,Q0261,11,fd_check,last,16,17,random1,9.22655921e-05,,,,autodiff 0.651826 finite difference 0.651886 eps 0.001 of the state length
+fixed,test,F27,P131,Q0261,11,fd_check,last,16,17,random2,5.47996737e-05,,,,autodiff 0.659136 finite difference 0.659099 eps 0.001 of the state length
+fixed,test,F27,P131,Q0261,11,fd_check,last,16,17,random3,8.73435772e-05,,,,autodiff 0.633964 finite difference 0.63402 eps 0.001 of the state length
+fixed,test,F27,P131,Q0261,11,sigma_max_product,last,8,16,,2.4964304,25,0.027594612911343575,False,
+fixed,test,F27,P131,Q0261,11,gain_of_top_direction,last,8,16,top of J_8,1.1852777,,,,
+fixed,test,F27,P131,Q0261,11,sigma_max_product,last,8,32,,0.157101244,14,0.014813886024057865,True,
+fixed,test,F27,P131,Q0261,11,gain_of_top_direction,last,8,32,top of J_8,0.0219580978,,,,
+fixed,test,F27,P131,Q0261,11,predicted_amplification,last,8,16,random1,0.0663673353,,,,
+fixed,test,F27,P131,Q0261,11,predicted_amplification,last,8,32,random1,0.00283916758,,,,
+fixed,test,F27,P131,Q0261,11,predicted_amplification,last,8,16,random2,0.0789568943,,,,
+fixed,test,F27,P131,Q0261,11,predicted_amplification,last,8,32,random2,0.00366389194,,,,
+fixed,test,F27,P131,Q0261,11,predicted_amplification,last,8,16,random3,0.0910522279,,,,
+fixed,test,F27,P131,Q0261,11,predicted_amplification,last,8,32,random3,0.00388855961,,,,
+fixed,test,F29,P141,Q0281,11,sigma_max,last,8,9,,9.0207386,8,0.0018209392437711358,True,
+fixed,test,F29,P141,Q0281,11,sigma_max,full,8,9,,14.0383129,9,0.0014522605342790484,True,
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,8,9,rank1,1.06825879,46,2.5603163797414076e-06,True,real -1.06826 imag 0
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,8,9,rank2,0.864188917,46,5.7539248072683366e-05,True,real -0.824971 imag 0.257383
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,8,9,rank3,0.864188917,46,5.7539248072683366e-05,True,real -0.824971 imag -0.257383
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,8,9,rank1,1.06825908,65,2.710839654253333e-06,True,real -1.06826 imag 0
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,8,9,rank2,0.9733692,65,0.00016833383822388717,True,real -0.960981 imag 0.154801
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,8,9,rank3,0.9733692,65,0.00016833383822388717,True,real -0.960981 imag -0.154801
+fixed,test,F29,P141,Q0281,11,sigma_max,last,16,17,,9.39555836,8,0.0015983921475708485,True,
+fixed,test,F29,P141,Q0281,11,sigma_max,full,16,17,,14.6066694,9,0.001521999016404152,True,
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,16,17,rank1,0.972798894,46,3.1947076591924e-06,True,real -0.931576 imag 0.280184
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,16,17,rank2,0.972798894,46,3.1947076591924e-06,True,real -0.931576 imag -0.280184
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,16,17,rank3,0.857075553,46,0.0006662526029542332,True,real -0.857076 imag 0
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,16,17,rank1,1.59111395,63,2.1511216721897577e-06,True,real -1.59111 imag 0
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,16,17,rank2,0.972818897,63,0.00010322153933232951,True,real -0.931597 imag 0.280184
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,16,17,rank3,0.972818897,63,0.00010322153933232951,True,real -0.931597 imag -0.280184
+fixed,test,F29,P141,Q0281,11,sigma_max,last,32,33,,9.35406494,8,0.0021349710877984762,True,
+fixed,test,F29,P141,Q0281,11,sigma_max,full,32,33,,14.8883934,9,0.0011995051754638553,True,
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,32,33,rank1,0.964218645,65,2.767495110663649e-06,True,real -0.924262 imag 0.274696
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,32,33,rank2,0.964218645,65,2.767495110663649e-06,True,real -0.924262 imag -0.274696
+fixed,test,F29,P141,Q0281,11,eigenvalue,last,32,33,rank3,0.838350103,65,5.8009991280707204e-05,True,real -0.83835 imag 0
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,32,33,rank1,1.08195708,63,3.0932818113543917e-06,True,real -1.03841 imag -0.303877
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,32,33,rank2,1.08195708,63,3.0932818113543917e-06,True,real -1.03841 imag 0.303877
+fixed,test,F29,P141,Q0281,11,eigenvalue,full,32,33,rank3,0.964149123,63,0.0008173136399151452,True,real -0.924178 imag -0.274734
+fixed,test,F29,P141,Q0281,11,fd_check,last,8,9,top,0.000740992903,,,,autodiff 9.02074 finite difference 9.01405 eps 0.001 of the state length
+fixed,test,F29,P141,Q0281,11,fd_check,last,8,9,random1,7.07520475e-05,,,,autodiff 0.625094 finite difference 0.625138 eps 0.001 of the state length
+fixed,test,F29,P141,Q0281,11,fd_check,last,8,9,random2,8.90073594e-05,,,,autodiff 0.617426 finite difference 0.617481 eps 0.001 of the state length
+fixed,test,F29,P141,Q0281,11,fd_check,last,8,9,random3,1.28099533e-05,,,,autodiff 0.642113 finite difference 0.642121 eps 0.001 of the state length
+fixed,test,F29,P141,Q0281,11,fd_check,last,16,17,top,0.000615918238,,,,autodiff 9.39556 finite difference 9.38977 eps 0.001 of the state length
+fixed,test,F29,P141,Q0281,11,fd_check,last,16,17,random1,6.62017345e-05,,,,autodiff 0.650952 finite difference 0.650909 eps 0.001 of the state length
+fixed,test,F29,P141,Q0281,11,fd_check,last,16,17,random2,7.34962509e-05,,,,autodiff 0.643114 finite difference 0.643067 eps 0.001 of the state length
+fixed,test,F29,P141,Q0281,11,fd_check,last,16,17,random3,1.55425342e-05,,,,autodiff 0.663444 finite difference 0.663434 eps 0.001 of the state length
+fixed,test,F29,P141,Q0281,11,sigma_max_product,last,8,16,,12.3353672,8,0.0018872370710596442,True,
+fixed,test,F29,P141,Q0281,11,gain_of_top_direction,last,8,16,top of J_8,3.48674965,,,,
+fixed,test,F29,P141,Q0281,11,sigma_max_product,last,8,32,,3.17119098,4,8.306179552164394e-06,True,
+fixed,test,F29,P141,Q0281,11,gain_of_top_direction,last,8,32,top of J_8,1.38318467,,,,
+fixed,test,F29,P141,Q0281,11,predicted_amplification,last,8,16,random1,0.120634817,,,,
+fixed,test,F29,P141,Q0281,11,predicted_amplification,last,8,32,random1,0.00471334018,,,,
+fixed,test,F29,P141,Q0281,11,predicted_amplification,last,8,16,random2,0.120096792,,,,
+fixed,test,F29,P141,Q0281,11,predicted_amplification,last,8,32,random2,0.0365483275,,,,
+fixed,test,F29,P141,Q0281,11,predicted_amplification,last,8,16,random3,0.17872968,,,,
+fixed,test,F29,P141,Q0281,11,predicted_amplification,last,8,32,random3,0.0231664319,,,,
+fixed,test,F35,P171,Q0341,11,sigma_max,last,8,9,,7.57811499,12,0.003296353155747056,True,
+fixed,test,F35,P171,Q0341,11,sigma_max,full,8,9,,8.39163208,27,0.006612399127334356,True,
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,8,9,rank1,0.821649452,65,0.0002826612856911014,True,real -0.415354 imag -0.708935
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,8,9,rank2,0.821649452,65,0.0002826612856911014,True,real -0.415354 imag 0.708935
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,8,9,rank3,0.769774696,65,0.0006328753581253852,True,real -0.517012 imag -0.570308
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,8,9,rank1,0.840405382,141,0.00042210071421815767,True,real 0.633758 imag -0.551935
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,8,9,rank2,0.840405382,141,0.00042210071421815767,True,real 0.633758 imag 0.551935
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,8,9,rank3,0.826741084,141,2.0161485559449797e-05,True,real 0.275459 imag -0.779502
+fixed,test,F35,P171,Q0341,11,sigma_max,last,16,17,,7.70280933,13,0.0025729702319949865,True,
+fixed,test,F35,P171,Q0341,11,sigma_max,full,16,17,,8.49991035,24,0.006632351316511631,True,
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,16,17,rank1,0.822168329,62,0.0001322684229182383,True,real -0.419865 imag -0.706876
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,16,17,rank2,0.822168329,62,0.0001322684229182383,True,real -0.419865 imag 0.706876
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,16,17,rank3,0.802536462,62,4.5831451166998355e-05,True,real -0.580442 imag -0.554213
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,16,17,rank1,0.845341499,138,2.8879442889017056e-06,True,real -0.776133 imag -0.334991
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,16,17,rank2,0.845341499,138,2.8879442889017056e-06,True,real -0.776133 imag 0.334991
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,16,17,rank3,0.822137156,138,0.0002989609671146664,True,real -0.419841 imag -0.706854
+fixed,test,F35,P171,Q0341,11,sigma_max,last,32,33,,7.56455183,13,0.002554661128669977,True,
+fixed,test,F35,P171,Q0341,11,sigma_max,full,32,33,,8.42794609,25,0.006226349156349897,True,
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,32,33,rank1,0.818495925,65,0.0004212362532891099,True,real -0.430047 imag -0.696416
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,32,33,rank2,0.818495925,65,0.0004212362532891099,True,real -0.430047 imag 0.696416
+fixed,test,F35,P171,Q0341,11,eigenvalue,last,32,33,rank3,0.795105379,65,0.0001876490129928753,True,real -0.574289 imag -0.549895
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,32,33,rank1,0.844859592,120,2.880638865196005e-06,True,real -0.774633 imag -0.337242
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,32,33,rank2,0.844859592,120,2.880638865196005e-06,True,real -0.774633 imag 0.337242
+fixed,test,F35,P171,Q0341,11,eigenvalue,full,32,33,rank3,0.818526841,120,0.0004525736985256543,True,real -0.430135 imag -0.696398
+fixed,test,F35,P171,Q0341,11,fd_check,last,8,9,top,0.000387731062,,,,autodiff 7.57811 finite difference 7.57518 eps 0.001 of the state length
+fixed,test,F35,P171,Q0341,11,fd_check,last,8,9,random1,1.66831435e-05,,,,autodiff 0.664531 finite difference 0.66452 eps 0.001 of the state length
+fixed,test,F35,P171,Q0341,11,fd_check,last,8,9,random2,7.1308434e-05,,,,autodiff 0.661174 finite difference 0.661221 eps 0.001 of the state length
+fixed,test,F35,P171,Q0341,11,fd_check,last,8,9,random3,2.09338933e-05,,,,autodiff 0.646332 finite difference 0.646319 eps 0.001 of the state length
+fixed,test,F35,P171,Q0341,11,fd_check,last,16,17,top,0.00036715451,,,,autodiff 7.70281 finite difference 7.69998 eps 0.001 of the state length
+fixed,test,F35,P171,Q0341,11,fd_check,last,16,17,random1,5.73523484e-05,,,,autodiff 0.65578 finite difference 0.655743 eps 0.001 of the state length
+fixed,test,F35,P171,Q0341,11,fd_check,last,16,17,random2,1.18769652e-05,,,,autodiff 0.652406 finite difference 0.652398 eps 0.001 of the state length
+fixed,test,F35,P171,Q0341,11,fd_check,last,16,17,random3,8.35605507e-05,,,,autodiff 0.634847 finite difference 0.634794 eps 0.001 of the state length
+fixed,test,F35,P171,Q0341,11,sigma_max_product,last,8,16,,4.84543848,10,0.00889313779771328,True,
+fixed,test,F35,P171,Q0341,11,gain_of_top_direction,last,8,16,top of J_8,1.02273738,,,,
+fixed,test,F35,P171,Q0341,11,sigma_max_product,last,8,32,,0.134079307,7,0.002093010349199176,True,
+fixed,test,F35,P171,Q0341,11,gain_of_top_direction,last,8,32,top of J_8,0.00921050832,,,,
+fixed,test,F35,P171,Q0341,11,predicted_amplification,last,8,16,random1,0.0794894255,,,,
+fixed,test,F35,P171,Q0341,11,predicted_amplification,last,8,32,random1,0.00203860236,,,,
+fixed,test,F35,P171,Q0341,11,predicted_amplification,last,8,16,random2,0.0758130361,,,,
+fixed,test,F35,P171,Q0341,11,predicted_amplification,last,8,32,random2,0.00141892136,,,,
+fixed,test,F35,P171,Q0341,11,predicted_amplification,last,8,16,random3,0.137938859,,,,
+fixed,test,F35,P171,Q0341,11,predicted_amplification,last,8,32,random3,0.00443444137,,,,
+fixed,test,F38,P186,Q0371,11,sigma_max,last,8,9,,8.10346222,18,0.004099617246538401,True,
+fixed,test,F38,P186,Q0371,11,sigma_max,full,8,9,,11.1128063,13,0.0027591928374022245,True,
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,8,9,rank1,1.00494319,99,2.5593768641732444e-06,True,real -1.00494 imag 0
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,8,9,rank2,0.80696837,99,2.8733847522893287e-06,True,real -0.806968 imag 0
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,8,9,rank3,0.793437308,99,0.0005005718109081308,True,real 0.543022 imag -0.578507
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,8,9,rank1,1.00494341,122,2.57188317261187e-06,True,real -1.00494 imag 0
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,8,9,rank2,0.870902182,122,3.23008500833576e-06,True,real -0.870902 imag 0
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,8,9,rank3,0.846215538,122,0.00015833684579103955,True,real -0.846216 imag 0
+fixed,test,F38,P186,Q0371,11,sigma_max,last,16,17,,7.59159946,18,0.004858248867094517,True,
+fixed,test,F38,P186,Q0371,11,sigma_max,full,16,17,,10.7234535,13,0.003770900424569845,True,
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,16,17,rank1,0.782683942,81,2.9724350966489263e-06,True,real -0.777832 imag -0.0870154
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,16,17,rank2,0.782683942,81,2.9724350966489263e-06,True,real -0.777832 imag 0.0870154
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,16,17,rank3,0.775136571,81,0.0006379341407902862,True,real 0.539563 imag -0.556514
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,16,17,rank1,0.900577081,270,2.6853785432939547e-06,True,real -0.900577 imag 0
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,16,17,rank2,0.801694646,270,4.4303289428366245e-06,True,real -0.801695 imag 0
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,16,17,rank3,0.782709358,270,0.00019941038941841664,True,real -0.777861 imag -0.0869871
+fixed,test,F38,P186,Q0371,11,sigma_max,last,32,33,,7.45764732,22,0.0047158487141132355,True,
+fixed,test,F38,P186,Q0371,11,sigma_max,full,32,33,,10.7321615,13,0.003677056171000004,True,
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,32,33,rank1,0.770691565,84,0.0005689725746499024,True,real 0.537337 imag -0.55248
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,32,33,rank2,0.770691565,84,0.0005689725746499024,True,real 0.537337 imag 0.55248
+fixed,test,F38,P186,Q0371,11,eigenvalue,last,32,33,rank3,0.754962967,84,1.0689250826763372e-05,True,real -0.753256 imag -0.0507439
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,32,33,rank1,0.913817189,231,2.6791050971533067e-06,True,real -0.913817 imag 0
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,32,33,rank2,0.802278955,231,1.0745520236917476e-05,True,real -0.802279 imag 0
+fixed,test,F38,P186,Q0371,11,eigenvalue,full,32,33,rank3,0.778898428,231,0.0006862231122880423,True,real -0.778898 imag 0
+fixed,test,F38,P186,Q0371,11,fd_check,last,8,9,top,0.000439915002,,,,autodiff 8.10346 finite difference 8.0999 eps 0.001 of the state length
+fixed,test,F38,P186,Q0371,11,fd_check,last,8,9,random1,2.05457468e-06,,,,autodiff 0.667246 finite difference 0.667245 eps 0.001 of the state length
+fixed,test,F38,P186,Q0371,11,fd_check,last,8,9,random2,4.01514232e-05,,,,autodiff 0.672477 finite difference 0.672504 eps 0.001 of the state length
+fixed,test,F38,P186,Q0371,11,fd_check,last,8,9,random3,4.50201042e-05,,,,autodiff 0.687133 finite difference 0.687164 eps 0.001 of the state length
+fixed,test,F38,P186,Q0371,11,fd_check,last,16,17,top,0.000597459741,,,,autodiff 7.5916 finite difference 7.58706 eps 0.001 of the state length
+fixed,test,F38,P186,Q0371,11,fd_check,last,16,17,random1,2.91280875e-05,,,,autodiff 0.64049 finite difference 0.640509 eps 0.001 of the state length
+fixed,test,F38,P186,Q0371,11,fd_check,last,16,17,random2,9.67216841e-05,,,,autodiff 0.640283 finite difference 0.640345 eps 0.001 of the state length
+fixed,test,F38,P186,Q0371,11,fd_check,last,16,17,random3,2.02386234e-05,,,,autodiff 0.656756 finite difference 0.656769 eps 0.001 of the state length
+fixed,test,F38,P186,Q0371,11,sigma_max_product,last,8,16,,2.16766167,25,0.028816860169172287,False,
+fixed,test,F38,P186,Q0371,11,gain_of_top_direction,last,8,16,top of J_8,1.06276619,,,,
+fixed,test,F38,P186,Q0371,11,sigma_max_product,last,8,32,,0.0660805404,5,0.00014859654766041785,True,
+fixed,test,F38,P186,Q0371,11,gain_of_top_direction,last,8,32,top of J_8,0.00874057878,,,,
+fixed,test,F38,P186,Q0371,11,predicted_amplification,last,8,16,random1,0.0598283279,,,,
+fixed,test,F38,P186,Q0371,11,predicted_amplification,last,8,32,random1,0.000418791667,,,,
+fixed,test,F38,P186,Q0371,11,predicted_amplification,last,8,16,random2,0.0544026416,,,,
+fixed,test,F38,P186,Q0371,11,predicted_amplification,last,8,32,random2,0.00042032363,,,,
+fixed,test,F38,P186,Q0371,11,predicted_amplification,last,8,16,random3,0.0788827546,,,,
+fixed,test,F38,P186,Q0371,11,predicted_amplification,last,8,32,random3,0.00103928968,,,,
+extreme_low,test,F06,P029,Q0058,11,step_ratio_64_over_48,full,48,64,,0.0257803262,,,,
+extreme_low,test,F06,P029,Q0058,11,sigma_max,last,32,33,,7.52925158,9,0.0011130766943097115,True,
+extreme_low,test,F06,P029,Q0058,11,sigma_max,full,32,33,,8.96815395,18,0.005462407134473324,True,
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,last,32,33,rank1,0.778295983,194,2.234719763030394e-06,True,real 0.773106 imag -0.0897337
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,last,32,33,rank2,0.778295983,194,2.234719763030394e-06,True,real 0.773106 imag 0.0897337
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,last,32,33,rank3,0.748573931,194,0.0005820559999639422,True,real 0.0775525 imag -0.744546
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,full,32,33,rank1,0.847882655,121,0.0006710002496248587,True,real 0.847883 imag 0
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,full,32,33,rank2,0.821543896,121,3.2767659693897027e-06,True,real -0.821544 imag 0
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,full,32,33,rank3,0.810044752,121,4.6846529349325324e-05,True,real 0.174066 imag -0.791122
+extreme_low,test,F06,P029,Q0058,11,eigenvalue_two_loops,full,32,34,rank1,0.704378179,100,1.0416722599247135e-05,True,real 0.704378 imag 0
+extreme_low,test,F06,P029,Q0058,11,eigenvalue_two_loops,full,32,34,rank2,0.673478113,100,0.00021486880556712416,True,real 0.673478 imag 0
+extreme_low,test,F06,P029,Q0058,11,eigenvalue_two_loops,full,32,34,rank3,0.656052146,100,3.0253143863339605e-06,True,real -0.595687 imag -0.274883
+extreme_low,test,F06,P029,Q0058,11,sigma_max,last,48,49,,7.48919201,9,0.0012155963340774179,True,
+extreme_low,test,F06,P029,Q0058,11,sigma_max,full,48,49,,8.94942856,17,0.005335988011211157,True,
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,last,48,49,rank1,0.759822068,159,0.00046965947971800397,True,real 0.590413 imag -0.478269
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,last,48,49,rank2,0.759822068,159,0.00046965947971800397,True,real 0.590413 imag 0.478269
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,last,48,49,rank3,0.758000494,159,2.487978969784916e-06,True,real 0.0576269 imag -0.755807
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,full,48,49,rank1,0.807817311,106,9.67521644583654e-05,True,real -0.807817 imag 0
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,full,48,49,rank2,0.802961347,106,0.0006924247391617762,True,real 0.168554 imag 0.785071
+extreme_low,test,F06,P029,Q0058,11,eigenvalue,full,48,49,rank3,0.802961347,106,0.0006924247391617762,True,real 0.168554 imag -0.785071
+extreme_low,test,F06,P029,Q0058,11,eigenvalue_two_loops,full,48,50,rank1,0.652408739,158,0.0001957023667350705,True,real 0.652409 imag 0
+extreme_low,test,F06,P029,Q0058,11,eigenvalue_two_loops,full,48,50,rank2,0.644681753,158,3.1085228543580854e-06,True,real -0.587862 imag 0.264638
+extreme_low,test,F06,P029,Q0058,11,eigenvalue_two_loops,full,48,50,rank3,0.644681753,158,3.1085228543580854e-06,True,real -0.587862 imag -0.264638
+extreme_low,test,F27,P135,Q0269,11,step_ratio_64_over_48,full,48,64,,0.0525365942,,,,
+extreme_low,test,F27,P135,Q0269,11,sigma_max,last,32,33,,6.51249456,9,0.0031858189031481743,True,
+extreme_low,test,F27,P135,Q0269,11,sigma_max,full,32,33,,8.37194157,16,0.0061050779186189175,True,
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,last,32,33,rank1,0.827071216,209,2.4867640152222086e-06,True,real 0.721642 imag -0.404078
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,last,32,33,rank2,0.827071216,209,2.4867640152222086e-06,True,real 0.721642 imag 0.404078
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,last,32,33,rank3,0.762113107,209,0.0008450896100720072,True,real 0.470995 imag -0.59915
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,full,32,33,rank1,0.82707146,307,2.5066781031088267e-06,True,real 0.721643 imag -0.404078
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,full,32,33,rank2,0.82707146,307,2.5066781031088267e-06,True,real 0.721643 imag 0.404078
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,full,32,33,rank3,0.823344095,307,0.0009908306957921629,True,real 0.651336 imag -0.503644
+extreme_low,test,F27,P135,Q0269,11,eigenvalue_two_loops,full,32,34,rank1,0.684097307,123,5.589938115107789e-05,True,real 0.357348 imag -0.583345
+extreme_low,test,F27,P135,Q0269,11,eigenvalue_two_loops,full,32,34,rank2,0.684097307,123,5.589938115107789e-05,True,real 0.357348 imag 0.583345
+extreme_low,test,F27,P135,Q0269,11,eigenvalue_two_loops,full,32,34,rank3,0.677886658,123,0.0005292107317169631,True,real 0.17069 imag -0.656045
+extreme_low,test,F27,P135,Q0269,11,sigma_max,last,48,49,,6.51442099,9,0.0031640443485230207,True,
+extreme_low,test,F27,P135,Q0269,11,sigma_max,full,48,49,,8.36766148,16,0.006142761558294296,True,
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,last,48,49,rank1,0.82707695,209,2.4745527225106785e-06,True,real 0.721432 imag -0.404465
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,last,48,49,rank2,0.82707695,209,2.4745527225106785e-06,True,real 0.721432 imag 0.404465
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,last,48,49,rank3,0.762052641,209,0.0007724135495249793,True,real 0.470866 imag -0.599174
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,full,48,49,rank1,0.827076376,307,2.5164788089698952e-06,True,real 0.721432 imag -0.404464
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,full,48,49,rank2,0.827076376,307,2.5164788089698952e-06,True,real 0.721432 imag 0.404464
+extreme_low,test,F27,P135,Q0269,11,eigenvalue,full,48,49,rank3,0.82313059,307,0.0006028197662308329,True,real 0.65108 imag -0.503625
+extreme_low,test,F27,P135,Q0269,11,eigenvalue_two_loops,full,48,50,rank1,0.684067036,123,5.669877142479784e-05,True,real 0.356869 imag -0.583603
+extreme_low,test,F27,P135,Q0269,11,eigenvalue_two_loops,full,48,50,rank2,0.684067036,123,5.669877142479784e-05,True,real 0.356869 imag 0.583603
+extreme_low,test,F27,P135,Q0269,11,eigenvalue_two_loops,full,48,50,rank3,0.677485596,123,0.0005308246985061104,True,real 0.170212 imag -0.655755
+extreme_low,test,F26,P128,Q0255,11,step_ratio_64_over_48,full,48,64,,0.0567331314,,,,
+extreme_low,test,F26,P128,Q0255,11,sigma_max,last,32,33,,6.91772079,11,0.0024913642555475235,True,
+extreme_low,test,F26,P128,Q0255,11,sigma_max,full,32,33,,9.59827518,16,0.005398028530180454,True,
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,last,32,33,rank1,0.838245365,99,2.7765470847916676e-06,True,real -0.798965 imag -0.253596
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,last,32,33,rank2,0.838245365,99,2.7765470847916676e-06,True,real -0.798965 imag 0.253596
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,last,32,33,rank3,0.77548157,99,0.0001756971101741836,True,real 0.122003 imag -0.765824
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,full,32,33,rank1,0.838245481,121,3.686936943600653e-06,True,real -0.798965 imag -0.253596
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,full,32,33,rank2,0.838245481,121,3.686936943600653e-06,True,real -0.798965 imag 0.253596
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,full,32,33,rank3,0.826552999,121,0.0002623506395739012,True,real 0.297141 imag -0.771296
+extreme_low,test,F26,P128,Q0255,11,eigenvalue_two_loops,full,32,34,rank1,0.702904421,83,0.00020235999766941832,True,real 0.574882 imag -0.404456
+extreme_low,test,F26,P128,Q0255,11,eigenvalue_two_loops,full,32,34,rank2,0.702904421,83,0.00020235999766941832,True,real 0.574882 imag 0.404456
+extreme_low,test,F26,P128,Q0255,11,eigenvalue_two_loops,full,32,34,rank3,0.683093166,83,1.7726500238654596e-05,True,real -0.506417 imag -0.45843
+extreme_low,test,F26,P128,Q0255,11,sigma_max,last,48,49,,6.92664766,11,0.002469816245138645,True,
+extreme_low,test,F26,P128,Q0255,11,sigma_max,full,48,49,,9.59667206,16,0.005488588009029627,True,
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,last,48,49,rank1,0.838668068,99,2.744715605650359e-06,True,real -0.799449 imag -0.253466
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,last,48,49,rank2,0.838668068,99,2.744715605650359e-06,True,real -0.799449 imag 0.253466
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,last,48,49,rank3,0.775838101,99,0.00019652620201382107,True,real 0.121195 imag -0.766314
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,full,48,49,rank1,0.838667934,121,3.5121304989971857e-06,True,real -0.799449 imag -0.253466
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,full,48,49,rank2,0.838667934,121,3.5121304989971857e-06,True,real -0.799449 imag 0.253466
+extreme_low,test,F26,P128,Q0255,11,eigenvalue,full,48,49,rank3,0.825965214,121,0.000581774908748359,True,real 0.295607 imag -0.771255
+extreme_low,test,F26,P128,Q0255,11,eigenvalue_two_loops,full,48,50,rank1,0.703416522,83,0.00020171696025141417,True,real 0.574965 imag -0.405228
+extreme_low,test,F26,P128,Q0255,11,eigenvalue_two_loops,full,48,50,rank2,0.703416522,83,0.00020171696025141417,True,real 0.574965 imag 0.405228
+extreme_low,test,F26,P128,Q0255,11,eigenvalue_two_loops,full,48,50,rank3,0.682212255,83,1.8618686805352987e-05,True,real -0.50745 imag -0.455969
+extreme_low,test,F06,P029,Q0057,11,step_ratio_64_over_48,full,48,64,,0.0567618438,,,,
+extreme_low,test,F06,P029,Q0057,11,sigma_max,last,32,33,,7.60072851,9,0.0012085404014214873,True,
+extreme_low,test,F06,P029,Q0057,11,sigma_max,full,32,33,,8.7599268,16,0.0071863136254251,True,
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,last,32,33,rank1,0.759760763,180,0.00014789889043657095,True,real 0.539512 imag -0.534942
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,last,32,33,rank2,0.759760763,180,0.00014789889043657095,True,real 0.539512 imag 0.534942
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,last,32,33,rank3,0.744341431,180,0.0002990282525088265,True,real 0.348535 imag -0.657699
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,full,32,33,rank1,0.847959779,182,1.671396299599576e-05,True,real 0.84796 imag 0
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,full,32,33,rank2,0.823262688,182,0.0005440135413543048,True,real 0.823263 imag 0
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,full,32,33,rank3,0.821543425,182,2.459473718263994e-06,True,real -0.821543 imag 0
+extreme_low,test,F06,P029,Q0057,11,eigenvalue_two_loops,full,32,34,rank1,0.704376411,120,2.9278310247409603e-06,True,real 0.704376 imag 0
+extreme_low,test,F06,P029,Q0057,11,eigenvalue_two_loops,full,32,34,rank2,0.677404107,120,5.710234762536602e-05,True,real 0.677404 imag 0
+extreme_low,test,F06,P029,Q0057,11,eigenvalue_two_loops,full,32,34,rank3,0.673467995,120,0.00045579415229091353,True,real 0.673468 imag 0
+extreme_low,test,F06,P029,Q0057,11,sigma_max,last,48,49,,7.55783033,9,0.0014199994038790464,True,
+extreme_low,test,F06,P029,Q0057,11,sigma_max,full,48,49,,8.7316494,16,0.0067448802292346954,True,
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,last,48,49,rank1,0.764913173,160,0.0003506270141565538,True,real 0.550967 imag -0.530592
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,last,48,49,rank2,0.764913173,160,0.0003506270141565538,True,real 0.550967 imag 0.530592
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,last,48,49,rank3,0.737130514,160,5.193478542174899e-06,True,real 0.732082 imag -0.0861228
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,full,48,49,rank1,0.807811218,144,5.183532488671359e-06,True,real -0.807811 imag 0
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,full,48,49,rank2,0.802981367,144,0.00020895451042000836,True,real 0.168595 imag 0.785083
+extreme_low,test,F06,P029,Q0057,11,eigenvalue,full,48,49,rank3,0.802981367,144,0.00020895451042000836,True,real 0.168595 imag -0.785083
+extreme_low,test,F06,P029,Q0057,11,eigenvalue_two_loops,full,48,50,rank1,0.652411403,140,0.0005350689698163035,True,real 0.652411 imag 0
+extreme_low,test,F06,P029,Q0057,11,eigenvalue_two_loops,full,48,50,rank2,0.644681736,140,3.1739877889130767e-06,True,real -0.587862 imag 0.264638
+extreme_low,test,F06,P029,Q0057,11,eigenvalue_two_loops,full,48,50,rank3,0.644681736,140,3.1739877889130767e-06,True,real -0.587862 imag -0.264638
+extreme_high,test,F29,P143,Q0286,11,step_ratio_64_over_48,full,48,64,,1.42674593,,,,
+extreme_high,test,F29,P143,Q0286,11,sigma_max,last,32,33,,9.09646511,11,0.0014093717327341437,True,
+extreme_high,test,F29,P143,Q0286,11,sigma_max,full,32,33,,14.5749559,11,0.0013949492713436484,True,
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,last,32,33,rank1,0.847106466,45,0.0009517444958087001,True,real -0.844698 imag -0.0638273
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,last,32,33,rank2,0.847106466,45,0.0009517444958087001,True,real -0.844698 imag 0.0638273
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,last,32,33,rank3,0.843971174,45,0.0003015350623633363,True,real -0.799132 imag -0.271433
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,full,32,33,rank1,1.02376866,98,2.6525736184800932e-06,True,real -0.973939 imag -0.315507
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,full,32,33,rank2,1.02376866,98,2.6525736184800932e-06,True,real -0.973939 imag 0.315507
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,full,32,33,rank3,0.874101809,98,0.0005530002451620923,True,real -0.315697 imag -0.815101
+extreme_high,test,F29,P143,Q0286,11,eigenvalue_two_loops,full,32,34,rank1,0.874786965,62,3.474634702917462e-06,True,real 0.710331 imag -0.51057
+extreme_high,test,F29,P143,Q0286,11,eigenvalue_two_loops,full,32,34,rank2,0.874786965,62,3.474634702917462e-06,True,real 0.710331 imag 0.51057
+extreme_high,test,F29,P143,Q0286,11,eigenvalue_two_loops,full,32,34,rank3,0.764815968,62,2.9350154950175404e-05,True,real -0.565509 imag -0.51492
+extreme_high,test,F29,P143,Q0286,11,sigma_max,last,48,49,,9.08851624,11,0.001345770200714469,True,
+extreme_high,test,F29,P143,Q0286,11,sigma_max,full,48,49,,14.5379448,11,0.001282387413084507,True,
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,last,48,49,rank1,0.852511178,45,0.0006624877599981704,True,real -0.84989 imag -0.0668036
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,last,48,49,rank2,0.852511178,45,0.0006624877599981704,True,real -0.84989 imag 0.0668036
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,last,48,49,rank3,0.836538085,45,0.00034809238134708974,True,real -0.790084 imag -0.274886
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,full,48,49,rank1,0.876297253,198,2.734673161655014e-06,True,real -0.316407 imag 0.81718
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,full,48,49,rank2,0.876297253,198,2.734673161655014e-06,True,real -0.316407 imag -0.81718
+extreme_high,test,F29,P143,Q0286,11,eigenvalue,full,48,49,rank3,0.875912274,198,0.0003443985142229905,True,real -0.875912 imag 0
+extreme_high,test,F29,P143,Q0286,11,eigenvalue_two_loops,full,48,50,rank1,0.860600382,62,3.594030858042042e-06,True,real 0.636392 imag -0.579343
+extreme_high,test,F29,P143,Q0286,11,eigenvalue_two_loops,full,48,50,rank2,0.860600382,62,3.594030858042042e-06,True,real 0.636392 imag 0.579343
+extreme_high,test,F29,P143,Q0286,11,eigenvalue_two_loops,full,48,50,rank3,0.767768249,62,2.325957440513565e-05,True,real -0.5676 imag -0.51701
+extreme_high,test,F29,P145,Q0289,11,step_ratio_64_over_48,full,48,64,,1.46605591,,,,
+extreme_high,test,F29,P145,Q0289,11,sigma_max,last,32,33,,9.05673599,8,0.001419944572262466,True,
+extreme_high,test,F29,P145,Q0289,11,sigma_max,full,32,33,,13.4488249,12,0.002114703180268407,True,
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,last,32,33,rank1,1.02488633,46,2.7141468238051447e-06,True,real -1.02489 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,last,32,33,rank2,0.820310579,46,0.0002704638923454586,True,real -0.765811 imag 0.294012
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,last,32,33,rank3,0.820310579,46,0.0002704638923454586,True,real -0.765811 imag -0.294012
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,full,32,33,rank1,1.02488647,99,2.598922771121369e-06,True,real -1.02489 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,full,32,33,rank2,0.98070482,99,2.4170823783328724e-06,True,real 0.980705 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,full,32,33,rank3,0.878022787,99,0.0001439408044423414,True,real -0.292761 imag -0.827777
+extreme_high,test,F29,P145,Q0289,11,eigenvalue_two_loops,full,32,34,rank1,1.0474755,63,3.1254416684432216e-06,True,real 1.04748 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue_two_loops,full,32,34,rank2,0.963303781,63,2.8768961093885413e-06,True,real 0.963304 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue_two_loops,full,32,34,rank3,0.766877536,63,0.00019197473372396153,True,real -0.597892 imag -0.480235
+extreme_high,test,F29,P145,Q0289,11,sigma_max,last,48,49,,9.07170486,8,0.0014149947091937065,True,
+extreme_high,test,F29,P145,Q0289,11,sigma_max,full,48,49,,13.4226904,12,0.002144698053598404,True,
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,last,48,49,rank1,1.0226632,46,2.777388480372841e-06,True,real -1.02266 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,last,48,49,rank2,0.819716446,46,0.0003005057216212189,True,real -0.765489 imag 0.293192
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,last,48,49,rank3,0.819716446,46,0.0003005057216212189,True,real -0.765489 imag -0.293192
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,full,48,49,rank1,1.02266342,99,2.6097663170243637e-06,True,real -1.02266 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,full,48,49,rank2,0.992249063,99,2.390214136371741e-06,True,real 0.992249 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue,full,48,49,rank3,0.879282775,99,0.00011686632059357191,True,real -0.292447 imag -0.829224
+extreme_high,test,F29,P145,Q0289,11,eigenvalue_two_loops,full,48,50,rank1,1.0430805,63,3.1078061323868704e-06,True,real 1.04308 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue_two_loops,full,48,50,rank2,0.984669219,63,2.875457122880977e-06,True,real 0.984669 imag 0
+extreme_high,test,F29,P145,Q0289,11,eigenvalue_two_loops,full,48,50,rank3,0.77274967,63,3.3219108888540405e-05,True,real -0.602002 imag -0.484495
+extreme_high,test,F24,P120,Q0239,11,step_ratio_64_over_48,full,48,64,,1.73682972,,,,
+extreme_high,test,F24,P120,Q0239,11,sigma_max,last,32,33,,5.94642305,25,0.006844155490398407,True,
+extreme_high,test,F24,P120,Q0239,11,sigma_max,full,32,33,,9.44272423,15,0.005933721549808979,True,
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,last,32,33,rank1,0.75793876,116,0.0004047182237147956,True,real 0.49555 imag -0.573499
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,last,32,33,rank2,0.75793876,116,0.0004047182237147956,True,real 0.49555 imag 0.573499
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,last,32,33,rank3,0.742474924,116,2.9031114572791157e-06,True,real -0.623674 imag -0.402864
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,full,32,33,rank1,1.03600167,119,2.511510431753298e-06,True,real -1.036 imag 0
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,full,32,33,rank2,0.84638537,119,3.4480607656507957e-06,True,real -0.846385 imag 0
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,full,32,33,rank3,0.803166846,119,0.00039927442154397017,True,real 0.0828981 imag -0.798877
+extreme_high,test,F24,P120,Q0239,11,eigenvalue_two_loops,full,32,34,rank1,1.07993347,61,3.078419946788869e-06,True,real 1.07993 imag 0
+extreme_high,test,F24,P120,Q0239,11,eigenvalue_two_loops,full,32,34,rank2,0.717030224,61,2.6970580591374024e-05,True,real 0.71703 imag 0
+extreme_high,test,F24,P120,Q0239,11,eigenvalue_two_loops,full,32,34,rank3,0.645011602,61,0.0005366280027196028,True,real -0.631448 imag -0.131581
+extreme_high,test,F24,P120,Q0239,11,sigma_max,last,48,49,,5.94778824,25,0.006949435919523239,True,
+extreme_high,test,F24,P120,Q0239,11,sigma_max,full,48,49,,9.42585468,15,0.006228157784789801,True,
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,last,48,49,rank1,0.75814941,116,0.0003887447484338707,True,real 0.495585 imag -0.573747
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,last,48,49,rank2,0.75814941,116,0.0003887447484338707,True,real 0.495585 imag 0.573747
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,last,48,49,rank3,0.743278703,116,2.801356333449384e-06,True,real -0.624525 imag -0.403028
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,full,48,49,rank1,1.02123994,119,2.581812385162129e-06,True,real -1.02124 imag 0
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,full,48,49,rank2,0.846786817,119,3.7340609985654882e-06,True,real -0.846787 imag 0
+extreme_high,test,F24,P120,Q0239,11,eigenvalue,full,48,49,rank3,0.80325023,119,0.00038788278130854476,True,real 0.0826582 imag -0.798986
+extreme_high,test,F24,P120,Q0239,11,eigenvalue_two_loops,full,48,50,rank1,1.05333979,61,3.0718857164469175e-06,True,real 1.05334 imag 0
+extreme_high,test,F24,P120,Q0239,11,eigenvalue_two_loops,full,48,50,rank2,0.717092552,61,2.7720468939060704e-05,True,real 0.717093 imag 0
+extreme_high,test,F24,P120,Q0239,11,eigenvalue_two_loops,full,48,50,rank3,0.644892879,61,0.0005275871499840552,True,real -0.631478 imag -0.130853
+extreme_high,test,F24,P120,Q0240,11,step_ratio_64_over_48,full,48,64,,1.73912755,,,,
+extreme_high,test,F24,P120,Q0240,11,sigma_max,last,32,33,,6.08958149,53,0.009723244234919548,True,
+extreme_high,test,F24,P120,Q0240,11,sigma_max,full,32,33,,9.42989826,17,0.005163689609616995,True,
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,last,32,33,rank1,0.838709175,46,1.5143105511211898e-05,True,real -0.838709 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,last,32,33,rank2,0.772171901,46,0.0005816546011513353,True,real -0.663703 imag 0.394648
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,last,32,33,rank3,0.772171901,46,0.0005816546011513353,True,real -0.663703 imag -0.394648
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,full,32,33,rank1,1.03600142,101,2.5221219870711603e-06,True,real -1.036 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,full,32,33,rank2,0.846400984,101,0.0002686539895554255,True,real -0.846401 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,full,32,33,rank3,0.838694248,101,6.162204765691466e-05,True,real -0.838694 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue_two_loops,full,32,34,rank1,1.07993268,62,3.0447381240486655e-06,True,real 1.07993 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue_two_loops,full,32,34,rank2,0.717024893,62,0.000195743794329057,True,real 0.717025 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue_two_loops,full,32,34,rank3,0.681813245,62,0.00018218481783563328,True,real 0.681813 imag 0
+extreme_high,test,F24,P120,Q0240,11,sigma_max,last,48,49,,6.12284374,54,0.00934989657253027,True,
+extreme_high,test,F24,P120,Q0240,11,sigma_max,full,48,49,,9.41240406,17,0.005375439301133156,True,
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,last,48,49,rank1,0.848283624,46,1.0914474570040052e-05,True,real -0.848284 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,last,48,49,rank2,0.773060084,46,0.0005899072567425044,True,real -0.664961 imag 0.39427
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,last,48,49,rank3,0.773060084,46,0.0005899072567425044,True,real -0.664961 imag -0.39427
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,full,48,49,rank1,1.02123882,117,2.539132718391532e-06,True,real -1.02124 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,full,48,49,rank2,0.848272847,117,7.286123192236897e-05,True,real -0.848273 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue,full,48,49,rank3,0.846819237,117,8.564371290761707e-05,True,real -0.846819 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue_two_loops,full,48,50,rank1,1.05334028,62,3.0133577278892765e-06,True,real 1.05334 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue_two_loops,full,48,50,rank2,0.717085885,62,0.0001825923293235158,True,real 0.717086 imag 0
+extreme_high,test,F24,P120,Q0240,11,eigenvalue_two_loops,full,48,50,rank3,0.680733461,62,0.0001671790702910025,True,real 0.680733 imag 0

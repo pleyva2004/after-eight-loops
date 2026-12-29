@@ -1,0 +1,336 @@
+{
+  "compute": {
+    "cache": "use_cache=False",
+    "device": "mps",
+    "dtype": "float32",
+    "grad": "inference mode",
+    "torch_threads": 10
+  },
+  "machine": {
+    "chip": "Apple M4 Pro",
+    "cpu_cores": 14,
+    "memory_gb": 48
+  },
+  "model": {
+    "architecture": {
+      "coda_layers": 2,
+      "heads": 55,
+      "injection": "linear",
+      "prelude_layers": 2,
+      "recurrent_layers": 4,
+      "trained_mean_recurrence": 32,
+      "vocab": 65536,
+      "width": 5280
+    },
+    "files": {
+      "README.md": {
+        "bytes": 13691,
+        "cache_blob_name": "bdd81dab215385b4d21839d948a29a2f8118fd21",
+        "sha256": "66a7c428fc8aa7dd63ec0682009c1eee099fe86d251e704918bef642f4e755fa"
+      },
+      "config.json": {
+        "bytes": 1447,
+        "cache_blob_name": "f448f9b60b283751af64243818b5965d1cd7ab8c",
+        "sha256": "e9fe79df06a783ca33a76038c59a715b6a62f15c4a5b17b9681e697fea46c79c"
+      },
+      "generation_config.json": {
+        "bytes": 178,
+        "cache_blob_name": "5d625768ec0e6f0b4aacd266ca3fc0ed8a930cd5",
+        "sha256": "3ed2b71c39d566df6ab667a2b843322cbafd2dd7dace7a27bc39dc7c3c3627ee"
+      },
+      "model-00001-of-00004.safetensors": {
+        "bytes": 4771970936,
+        "cache_blob_name": "249c268a52e4f729da40cf5b3b909255738291e51924c107875d4b1775d37f02",
+        "sha256": "5b461584b74249e87eabec34b59a13e188791dd8a7ccf2c7be95bb7fa8383e43"
+      },
+      "model-00002-of-00004.safetensors": {
+        "bytes": 4744780096,
+        "cache_blob_name": "ac4c9e4a78f36a877ed9c76473b98ba19c1cdeac27c2b96b52501f215673ab55",
+        "sha256": "44bac332b204abb687b2820eb0fadcb5795fdb0cfc06b3b6f2ac5241eec5c591"
+      },
+      "model-00003-of-00004.safetensors": {
+        "bytes": 4744737616,
+        "cache_blob_name": "d3bcb0a670939cc083be191fe2123ffe49d7fc023336144dfa542adb9e1b25a2",
+        "sha256": "07160dce9da01918d0b0bf2159ffe11d007e1fbe661d687ad4a7b0e65bde4e84"
+      },
+      "model-00004-of-00004.safetensors": {
+        "bytes": 1384120448,
+        "cache_blob_name": "01b24f46efda9e1da98a1d3c278f7246939d8ffd042a1629e3051d7cec04a27a",
+        "sha256": "40ce4f159938857dbbfa1020962045e1b96303ff902cfa76051ce54d2d51dea4"
+      },
+      "model.safetensors.index.json": {
+        "bytes": 6188,
+        "cache_blob_name": "7dd127c3bcb85de38c60a4c13e1a687e340b4450",
+        "sha256": "a28061573e97ba3645b482c11d82ba903b40942de0113472b30afb5a3cf4c1eb"
+      },
+      "raven_config_minimal.py": {
+        "bytes": 3913,
+        "cache_blob_name": "3d02eb20e5e248bd3edfe2454bde0e4d448aaffe",
+        "sha256": "36a39939e76dc9e8f7563187c6498e012ca7f64a3d86b32ff1daa7f4c41a4278"
+      },
+      "raven_modeling_minimal.py": {
+        "bytes": 88021,
+        "cache_blob_name": "d57a41491acf24701e59b449fc457467d8b10c20",
+        "sha256": "a1d447da93c605a6dc11fbc17cbc7185663f4a41ae12335b34b5847edf0f84aa"
+      },
+      "special_tokens_map.json": {
+        "bytes": 435,
+        "cache_blob_name": "68ea7550618dcfd65a1faf6fdfb37336eeaa96f1",
+        "sha256": "1291ad5fcb7b7628c3885a2d973f165d006cb87530ca368db90374dc9942224e"
+      },
+      "tokenizer.json": {
+        "bytes": 2726482,
+        "cache_blob_name": "ba898bc0ca9d948ef26ad339d5bf041b2de604ef",
+        "sha256": "9cc201a5061b70aba0d227ef9766fcfe21e0989e0c0ba442b4d7732c4de12308"
+      },
+      "tokenizer_config.json": {
+        "bytes": 6624,
+        "cache_blob_name": "33657b7f5efddc9b9a71ce613d42b58cbad23306",
+        "sha256": "ff9e171e16f200e7865c27fa38e661722848ab665af1610d5bb2b62502d6cdcf"
+      }
+    },
+    "parameters": 3564976800,
+    "repo_id": "tomg-group-umd/huginn-0125",
+    "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+    "source_lines": {
+      "raven_config_minimal.py": 99,
+      "raven_modeling_minimal.py": 1903
+    },
+    "transformers_version_recorded": {
+      "config.json": "4.44.2",
+      "generation_config.json": "4.53.3"
+    },
+    "weights_match_hub_sha256": true
+  },
+  "pilot": {
+    "batch_seeds": [
+      101,
+      202,
+      303,
+      404,
+      505,
+      606
+    ],
+    "batch_top_token_agreement": "60/60",
+    "batch_vs_single_ordinary_max_abs_logit_diff": 6.699562072753906e-05,
+    "cpu_vs_device_max_abs_logit_diff": 4.00543212890625e-05,
+    "depths": [
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "excluded_from_main_set": {
+      "main_prompts": 400,
+      "name_overlap": [],
+      "prompt_overlap": []
+    },
+    "forecast": {
+      "hours_batched": 0.42866099532921137,
+      "hours_batched_slowest": 0.5452082986109114,
+      "hours_single": 1.5473110650730442,
+      "hours_single_slowest": 1.5912905276636593,
+      "length_max": 29,
+      "length_mean": 20.42,
+      "length_min": 15,
+      "pairs": 200,
+      "readout_rows": 6000,
+      "sequences": 1200,
+      "state_cache_gb_calculated": 0.811008
+    },
+    "hash_seconds": 5.900314707992948,
+    "load_seconds": 7.58005887499894,
+    "memory_gb": {
+      "gpu_peak_allocated_gb": 14.496649472,
+      "gpu_peak_driver_gb": 15.297363968,
+      "process_footprint_gb": 16.379856648,
+      "process_peak_footprint_gb": 16.395912968,
+      "process_peak_footprint_whole_run_gb": 30.377111384,
+      "process_peak_resident_gb": 1.041350656
+    },
+    "negative_control_cases": 20,
+    "negative_control_min_abs_logit_diff": 6.341934204101562e-05,
+    "negative_control_min_by_depth": {
+      "4": 4.5064802169799805,
+      "8": 1.6699402332305908,
+      "16": 0.3190250098705292,
+      "32": 0.0139007568359375,
+      "64": 6.341934204101562e-05
+    },
+    "parity_max_abs_logit_diff": 0.0,
+    "prompts": {
+      "pilot1": "The capital of France is",
+      "pilot2": "When Walter and Irene opened the shop, Walter passed the ledger to",
+      "pilot3": "After Philip and Nora parked the car, Nora tossed the keys to",
+      "pilot4": "Two plus two equals",
+      "pilot5": "The opposite of hot is",
+      "pilot6": "She opened the door and saw that the room was",
+      "pilot7": "In 1969, astronauts first walked on the",
+      "pilot8": "Water is made of hydrogen and"
+    },
+    "rerun": "./run.sh python src/p3_pilot.py",
+    "seed_dependence_max_abs_logit_diff_by_depth": {
+      "4": 2.664048671722412,
+      "8": 1.0372872352600098,
+      "16": 0.36882972717285156,
+      "32": 0.09737569093704224,
+      "64": 0.00674891471862793
+    },
+    "seed_dependence_top_token_agreement": "40/40",
+    "seeds": [
+      101,
+      202
+    ],
+    "state_shapes": {
+      "pilot1": [
+        1,
+        6,
+        5280
+      ],
+      "pilot2": [
+        1,
+        15,
+        5280
+      ],
+      "pilot3": [
+        1,
+        16,
+        5280
+      ],
+      "pilot4": [
+        1,
+        5,
+        5280
+      ],
+      "pilot5": [
+        1,
+        6,
+        5280
+      ],
+      "pilot6": [
+        1,
+        11,
+        5280
+      ],
+      "pilot7": [
+        1,
+        12,
+        5280
+      ],
+      "pilot8": [
+        1,
+        7,
+        5280
+      ]
+    },
+    "timing": [
+      {
+        "batch6_s": 6.893385083996691,
+        "n_tokens": 15,
+        "single_s": 4.495723375002854
+      },
+      {
+        "batch6_s": 7.39126341699739,
+        "n_tokens": 21,
+        "single_s": 4.7386258750048
+      },
+      {
+        "batch6_s": 9.813749374996405,
+        "n_tokens": 30,
+        "single_s": 4.773871582990978
+      }
+    ],
+    "timing_texts": [
+      "After Philip and Nora parked the car near the old stone bridge, Nora tossed the keys to",
+      "After Philip and Nora parked the car near the old stone bridge by the river on a cold grey morning, Nora quickly tossed the keys to"
+    ],
+    "tolerance": {
+      "repeat_call_max_abs_diff": 0.0,
+      "rule": "max(10 x repeat-call difference, 1e-05)",
+      "value": 1e-05
+    },
+    "trace_seconds": [
+      [
+        6,
+        2.286425375001272
+      ],
+      [
+        6,
+        2.2634037079988047
+      ],
+      [
+        15,
+        4.441155084001366
+      ],
+      [
+        15,
+        4.461141292005777
+      ],
+      [
+        16,
+        4.542304707996664
+      ],
+      [
+        16,
+        4.534936541997013
+      ],
+      [
+        5,
+        2.162015333000454
+      ],
+      [
+        5,
+        2.1523272919876035
+      ],
+      [
+        6,
+        2.3306737920065643
+      ],
+      [
+        6,
+        2.258723791994271
+      ],
+      [
+        11,
+        4.459633249993203
+      ],
+      [
+        11,
+        4.411194999993313
+      ],
+      [
+        12,
+        4.46135712499381
+      ],
+      [
+        12,
+        4.416249542002333
+      ],
+      [
+        7,
+        2.646159291994991
+      ],
+      [
+        7,
+        2.6193008339905646
+      ]
+    ]
+  },
+  "software": {
+    "machine": "arm64",
+    "numpy": "2.5.5",
+    "platform": "macOS-26.7.3-arm64-arm-64bit",
+    "python": "3.12.12",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.21.4",
+    "torch": "2.15.0",
+    "transformers": "4.53.3"
+  },
+  "state": {
+    "initialisation": "truncated normal, std = init_values['std'] = 0.00870388279778, cut at 3 std, times embedding scale 72.6636084983; seeded CPU generator, float32",
+    "loop_boundary": "output of the fourth recurrent layer, after its last normalisation; the readout then applies the final normalisation, the coda, the same normalisation again and the head",
+    "shape": "(batch, tokens, 5280)",
+    "test_time_noise": 0
+  }
+}
